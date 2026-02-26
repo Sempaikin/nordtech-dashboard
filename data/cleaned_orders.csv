@@ -1,0 +1,1201 @@
+Transaction_ID,Date,Customer_ID,Product_Category,Product_Name,Price,Quantity,Payment_Status,Price_old,Revenue,Return_ID,Refund_Amount,Status,Is_Returned,TX_ID_key
+100236,2023-11-24,C0012,Electronics,Smartphone Z,919.2,1,Paid,919.20,919.2,,,,False,100236
+100061,2023-11-17,C0002,Electronics,Laptop X,1598.23,1,Paid,"1598,23 EUR",1598.23,,,,False,100061
+101131,2023-12-14,C0008,Smart Home,NordPlug,23.86,1,Paid,23.86,23.86,,,,False,101131
+100391,,C0001,Smart Home,NordTherm,101.68,1,Paid,$101.68,101.68,,,,False,100391
+100319,2023-11-27,C0004,Accessories,Phone Case,35.72,1,Paid,"35,72 EUR",35.72,,,,False,100319
+100889,2023-12-09,C0001,Electronics,NoiseCancel Headphones,230.36,1,Paid,230.36,230.36,,,,False,100889
+100105,2023-11-19,C0056,Smart Home,NordCam Mini,82.4,1,Paid,"82,40 EUR",82.4,,,,False,100105
+100603,2023-12-04,C0002,Electronics,Laptop X,1771.94,1,Paid,"1771,94 EUR",1771.94,,,,False,100603
+101189,2023-11-28,C0001,Smart Home,NordLock Pro,210.88,1,Paid,210.88,210.88,,,,False,101189
+100563,2023-12-03,C0008,Electronics,Smartphone Z,855.14,1,Paid,855.14,855.14,R000001,855.14,Processed,True,100563
+100366,2023-11-28,C0004,Electronics,Smartphone Z,1024.64,1,Paid,1024.64,1024.64,,,,False,100366
+100996,2023-12-12,C0003,Smart Home,NordLock Pro,222.61,1,Paid,222.61,222.61,,,,False,100996
+100043,,C0002,Electronics,TV Pro,1164.3,1,Paid,$1164.30,1164.3,,,,False,100043
+100725,2023-12-06,C0003,Accessories,Laptop Sleeve,27.13,2,Paid,27.13,54.26,,,,False,100725
+100456,2023-11-30,C0001,Smart Home,NordTherm,105.45,1,Paid,"105,45 EUR",105.45,,,,False,100456
+100537,2023-12-02,C0030,Electronics,NoiseCancel Headphones,290.46,1,Paid,"290,46 EUR",290.46,,,,False,100537
+101176,2023-11-24,C0017,Accessories,Phone Case,34.84,1,Paid,"34,84 EUR",34.84,,,,False,101176
+101058,2023-12-13,C0001,Electronics,Laptop X,1504.82,1,Paid,"1504,82 EUR",1504.82,,,,False,101058
+100032,2023-11-16,C0094,Electronics,Laptop X,1585.05,1,Paid,$1585.05,1585.05,,,,False,100032
+100455,2023-11-30,C0117,Smart Home,NordLock Pro,205.04,2,Paid,205.04,410.08,,,,False,100455
+100354,2023-11-28,C0002,Smart Home,NordLock Pro,201.09,1,Paid,"201,09 EUR",201.09,,,,False,100354
+101181,,C0006,Accessories,Accessory Bundle,27.11,1,Paid,27.11,27.11,,,,False,101181
+100062,,C0001,Smart Home,NordLock Pro,221.97,1,Paid,221.97,221.97,,,,False,100062
+100858,,C0001,Electronics,TV Pro,1060.25,1,Failed,1060.25,1060.25,,,,False,100858
+101049,2023-12-13,C0001,Electronics,NoiseCancel Headphones,288.0,1,Paid,288,288.0,,,,False,101049
+100686,2023-12-05,C0059,Electronics,Tablet A,753.9,1,Paid,753.90,753.9,,,,False,100686
+100233,,C0278,Electronics,TV Pro,1041.16,1,Paid,1041.16,1041.16,,,,False,100233
+100094,2023-11-18,C0076,Accessories,Charger,28.32,3,Paid,"28,32 EUR",84.96000000000001,,,,False,100094
+100215,,C0063,Electronics,Smartphone Z,1077.99,1,Paid,1077.99,1077.99,,,,False,100215
+100310,2023-11-26,C0002,Electronics,TV Pro,1601.36,1,Paid,1601.36,1601.36,,,,False,100310
+100202,2023-11-23,C0002,Smart Home,NordLock Pro,186.48,1,Pending,$186.48,186.48,,,,False,100202
+100290,2023-11-25,C0002,Accessories,Phone Case,12.32,1,Paid,12.32,12.32,,,,False,100290
+100737,2023-12-06,C0015,Electronics,Tablet A,672.16,1,Paid,672.16,672.16,,,,False,100737
+100318,2023-11-27,C0005,Electronics,Smartphone Z,727.66,1,Paid,727.66,727.66,,,,False,100318
+101141,,C0038,Accessories,Accessory Bundle,55.24,3,Paid,55.24,165.72,,,,False,101141
+100891,2023-12-09,C0008,Smart Home,NordLock Pro,212.31,2,Paid,"212,31 EUR",424.62,,,,False,100891
+101188,2023-12-10,C0062,Accessories,Wireless Mouse,32.09,1,Paid,32.09,32.09,,,,False,101188
+100096,2023-11-18,C0001,Electronics,NoiseCancel Headphones,166.52,1,Paid,"166,52 EUR",166.52,,,,False,100096
+100880,2023-12-09,C0001,Smart Home,NordLock Pro,231.5,1,Paid,231.50,231.5,,,,False,100880
+100070,2023-11-17,C0124,Accessories,Accessory Bundle,86.79,1,Paid,"86,79 EUR",86.79,,,,False,100070
+100797,,C0097,Electronics,Tablet A,583.65,1,Paid,583.65,583.65,,,,False,100797
+100721,2023-12-06,C0085,Smart Home,NordLock Pro,200.26,1,Paid,"200,26 EUR",200.26,,,,False,100721
+100796,2023-12-07,C0145,Accessories,Wireless Mouse,43.57,1,Paid,"43,57 EUR",43.57,,,,False,100796
+100353,,C0010,Electronics,NoiseCancel Headphones,297.95,1,Failed,"297,95 EUR",297.95,,,,False,100353
+100352,2023-11-28,C0013,Electronics,Laptop X,1343.0,1,Paid,1343,1343.0,,,,False,100352
+100551,,C0200,Electronics,Tablet A,445.23,1,Paid,"445,23 EUR",445.23,,,,False,100551
+100404,2023-11-29,C0017,Smart Home,NordTherm,83.85,1,Paid,"83,85 EUR",83.85,,,,False,100404
+100715,,C0002,Electronics,NoiseCancel Headphones,330.75,1,Paid,"330,75 EUR",330.75,,,,False,100715
+100170,2023-11-22,C0199,Electronics,TV Pro,1050.2,1,Failed,"1 050,20 EUR",1050.2,,,,False,100170
+100431,,C0310,Smart Home,NordLock Pro,193.31,1,Paid,"193,31 EUR",193.31,,,,False,100431
+100608,2023-12-04,C0024,Smart Home,NordTherm,81.21,1,Paid,"81,21 EUR",81.21,,,,False,100608
+100648,2023-12-05,C0024,Electronics,Smartphone Z,834.38,1,Paid,834.38,834.38,,,,False,100648
+100623,,C0002,Accessories,Laptop Sleeve,43.96,2,Paid,"43,96 EUR",87.92,,,,False,100623
+100341,2023-11-27,C0006,Electronics,NoiseCancel Headphones,300.7,2,Paid,300.70,601.4,,,,False,100341
+100742,2023-12-07,C0001,Accessories,USB-C Cable,10.69,4,Paid,"10,69 EUR",42.76,,,,False,100742
+100873,2023-12-09,C0004,Electronics,Smartphone Z,863.18,1,Paid,"863,18 EUR",863.18,,,,False,100873
+100078,,C0007,Electronics,Tablet A,527.12,1,Paid,"527,12 EUR",527.12,,,,False,100078
+101143,2023-12-10,C0001,Electronics,TV Pro,970.6,1,Paid,"970,60 EUR",970.6,,,,False,101143
+100910,,C0006,Smart Home,NordLock Pro,181.92,1,Failed,181.92,181.92,,,,False,100910
+100432,2023-11-29,C0006,Smart Home,NordLock Pro,187.29,1,Failed,187.29,187.29,,,,False,100432
+100272,,C0003,Electronics,TV Pro,1118.62,1,Paid,1118.62,1118.62,,,,False,100272
+100081,,C0091,Electronics,Tablet A,372.51,1,Paid,372.51,372.51,,,,False,100081
+100280,2023-11-25,C0002,Accessories,Charger,39.36,1,Paid,"39,36 EUR",39.36,,,,False,100280
+100837,,C0006,Electronics,Tablet A,702.29,1,Paid,"702,29 EUR",702.29,,,,False,100837
+100506,2023-12-01,C0057,Accessories,Screen Protector,7.12,1,Paid,7.12,7.12,,,,False,100506
+100364,2023-11-28,C0003,Electronics,TV Pro,1094.93,1,Paid,$1094.93,1094.93,,,,False,100364
+101173,2023-12-07,C0002,Electronics,Tablet A,636.8,1,Paid,$636.80,636.8,,,,False,101173
+100612,2023-12-04,C0052,Accessories,Charger,35.09,3,Pending,"35,09 EUR",105.27000000000001,,,,False,100612
+100040,2023-11-16,C0238,Electronics,Laptop X,1653.4,1,Paid,1653.40,1653.4,,,,False,100040
+101085,2023-12-13,C0038,Smart Home,NordCam Mini,91.86,2,Paid,"91,86 EUR",183.72,,,,False,101085
+100412,,C0053,Electronics,TV Pro,1261.41,1,Paid,1261.41,1261.41,,,,False,100412
+100278,,C0181,Smart Home,NordLock Pro,247.91,1,Paid,"247,91 EUR",247.91,,,,False,100278
+101101,2023-12-14,C0004,Smart Home,NordLock Pro,211.15,1,Paid,211.15,211.15,,,,False,101101
+100565,2023-12-03,C0005,Smart Home,NordLock Pro,185.0,1,Paid,185,185.0,,,,False,100565
+100827,2023-12-08,C0013,Electronics,Tablet A,665.07,1,Paid,$665.07,665.07,R000002,665.07,Processed,True,100827
+100561,,C0002,Electronics,Tablet A,771.78,1,Paid,"771,78 EUR",771.78,,,,False,100561
+101183,,C0170,Accessories,Charger,30.35,2,Paid,30.35,60.7,,,,False,101183
+100426,2023-11-29,C0031,Accessories,Screen Protector,8.99,2,Failed,$8.99,17.98,,,,False,100426
+100345,2023-11-27,C0250,Electronics,TV Pro,1536.64,1,Paid,1536.64,1536.64,,,,False,100345
+100998,,C0001,Accessories,Laptop Sleeve,23.36,1,Failed,"23,36 EUR",23.36,,,,False,100998
+101047,2023-12-13,C0023,Electronics,Tablet A,441.24,1,Paid,441.24,441.24,,,,False,101047
+100471,2023-11-30,C0019,Smart Home,NordLock Pro,180.99,1,Paid,$180.99,180.99,,,,False,100471
+100303,2023-11-26,C0003,Smart Home,NordLock Pro,224.82,1,Paid,224.82,224.82,,,,False,100303
+101002,,C0008,Electronics,Tablet A,318.91,1,Paid,318.91,318.91,,,,False,101002
+100570,2023-12-03,C0001,Accessories,Laptop Sleeve,19.23,1,Paid,"19,23 EUR",19.23,,,,False,100570
+100058,2023-11-17,C0031,Electronics,TV Pro,914.97,1,Paid,"914,97 EUR",914.97,,,,False,100058
+100395,2023-11-29,C0169,Electronics,NoiseCancel Headphones,180.76,1,Paid,"180,76 EUR",180.76,,,,False,100395
+100093,2023-11-18,C0004,Electronics,Smartphone Z,894.13,1,Paid,894.13,894.13,,,,False,100093
+100798,2023-12-08,C0004,Accessories,Laptop Sleeve,41.56,1,Paid,41.56,41.56,,,,False,100798
+100573,2023-12-03,C0008,Electronics,Laptop X,1597.38,1,Paid,1597.38,1597.38,,,,False,100573
+100484,2023-12-01,C0137,Smart Home,NordCam Mini,80.0,1,Paid,80,80.0,,,,False,100484
+100261,2023-11-25,C0010,Electronics,NoiseCancel Headphones,258.75,1,Paid,258.75,258.75,R000003,258.75,Processed,True,100261
+100084,2023-11-18,C0001,Accessories,Wireless Mouse,56.31,1,Paid,"56,31 EUR",56.31,,,,False,100084
+100592,2023-12-03,C0024,Smart Home,NordLock Pro,189.75,1,Paid,"189,75 EUR",189.75,,,,False,100592
+100003,2023-11-15,C0059,Electronics,Laptop X,1446.04,1,Paid,1446.04,1446.04,,,,False,100003
+100042,2023-11-16,C0002,Accessories,Charger,18.8,3,Paid,"18,80 EUR",56.400000000000006,,,,False,100042
+100327,2023-11-27,C0002,Electronics,Laptop X,1437.5,1,Paid,$1437.50,1437.5,,,,False,100327
+100087,,C0002,Accessories,Accessory Bundle,32.79,1,Paid,32.79,32.79,,,,False,100087
+100457,,C0010,Accessories,Screen Protector,5.0,1,Paid,5,5.0,,,,False,100457
+100965,2023-12-11,C0279,Accessories,Screen Protector,12.26,1,Paid,"12,26 EUR",12.26,,,,False,100965
+101028,2023-12-12,C0044,Accessories,Wireless Mouse,31.71,1,Paid,"31,71 EUR",31.71,,,,False,101028
+100731,,C0002,Electronics,TV Pro,1405.31,2,Paid,"1405,31 EUR",2810.62,,,,False,100731
+100852,,C0113,Accessories,USB-C Cable,18.62,2,Paid,"18,62 EUR",37.24,,,,False,100852
+100916,2023-12-10,C0003,Electronics,Laptop X,1608.63,1,Paid,"1608,63 EUR",1608.63,,,,False,100916
+101071,2023-12-13,C0013,Accessories,Wireless Mouse,26.47,2,Paid,26.47,52.94,,,,False,101071
+101160,2023-11-25,C0004,Accessories,Phone Case,19.93,2,Paid,"19,93 EUR",39.86,,,,False,101160
+100108,,C0008,Smart Home,NordPlug,24.89,1,Paid,$24.89,24.89,,,,False,100108
+100690,2023-12-06,C0003,Smart Home,NordLock Pro,192.91,1,Paid,$192.91,192.91,,,,False,100690
+100986,2023-12-11,C0178,Accessories,Charger,45.19,4,Paid,45.19,180.76,,,,False,100986
+100747,,C0006,Accessories,Screen Protector,11.32,4,Paid,$11.32,45.28,,,,False,100747
+101059,2023-12-13,C0002,Smart Home,NordLock Pro,202.54,1,Paid,202.54,202.54,,,,False,101059
+101184,2023-11-28,C0001,Smart Home,NordLock Pro,210.88,1,Paid,210.88,210.88,,,,False,101184
+100165,,C0001,Electronics,Smartphone Z,771.06,1,Paid,$771.06,771.06,,,,False,100165
+100779,2023-12-07,C0001,Electronics,TV Pro,916.41,1,Paid,916.41,916.41,,,,False,100779
+100039,2023-11-16,C0003,Accessories,Accessory Bundle,91.93,2,Paid,"91,93 EUR",183.86,,,,False,100039
+100149,2023-11-21,C0001,Electronics,Tablet A,475.44,1,Paid,"475,44 EUR",475.44,,,,False,100149
+100068,,C0004,Accessories,Accessory Bundle,84.63,2,Paid,84.63,169.26,,,,False,100068
+100260,2023-11-25,C0003,Electronics,Smartphone Z,706.61,2,Paid,"706,61 EUR",1413.22,,,,False,100260
+100558,,C0008,Electronics,Tablet A,356.42,1,Paid,$356.42,356.42,,,,False,100558
+100184,,C0028,Smart Home,NordLock Pro,210.27,2,Paid,"210,27 EUR",420.54,,,,False,100184
+101079,,C0003,Accessories,Charger,40.81,1,Paid,"40,81 EUR",40.81,,,,False,101079
+101094,2023-12-14,C0030,Electronics,Laptop X,1326.3,2,Paid,"1326,30 EUR",2652.6,,,,False,101094
+100944,2023-12-11,C0289,Electronics,NoiseCancel Headphones,157.39,1,Paid,157.39,157.39,,,,False,100944
+100054,2023-11-17,C0011,Electronics,Laptop X,1798.82,1,Paid,"1 798,82 EUR",1798.82,,,,False,100054
+100617,2023-12-04,C0002,Electronics,Tablet A,351.21,1,Paid,$351.21,351.21,,,,False,100617
+100136,,C0256,Smart Home,NordTherm,85.0,2,Paid,85,170.0,,,,False,100136
+100974,2023-12-11,C0031,Accessories,Accessory Bundle,68.13,3,Paid,68.13,204.39,,,,False,100974
+100955,2023-12-11,C0002,Accessories,Screen Protector,5.43,1,Paid,"5,43 EUR",5.43,,,,False,100955
+100221,2023-11-24,C0001,Electronics,TV Pro,1386.66,1,Paid,"1 386,66 EUR",1386.66,,,,False,100221
+101060,2023-12-13,C0001,Electronics,TV Pro,1293.65,1,Paid,1293.65,1293.65,,,,False,101060
+100726,2023-12-06,C0001,Electronics,NoiseCancel Headphones,302.52,1,Paid,$302.52,302.52,,,,False,100726
+101151,2023-12-11,C0007,Accessories,Accessory Bundle,44.45,1,Paid,"44,45 EUR",44.45,,,,False,101151
+100861,2023-12-09,C0046,Smart Home,NordLock Pro,201.0,1,Paid,201,201.0,,,,False,100861
+100329,2023-11-27,C0001,Accessories,Phone Case,12.21,2,Paid,"12,21 EUR",24.42,,,,False,100329
+100835,,C0023,Electronics,Laptop X,1517.2,1,Paid,"1 517,20 EUR",1517.2,,,,False,100835
+100312,,C0148,Electronics,Laptop X,1691.9,1,Paid,$1691.90,1691.9,,,,False,100312
+100377,2023-11-28,C0009,Accessories,USB-C Cable,19.51,1,Paid,"19,51 EUR",19.51,,,,False,100377
+100639,,C0042,Smart Home,NordLock Pro,223.67,2,Paid,"223,67 EUR",447.34,,,,False,100639
+101098,2023-12-14,C0001,Accessories,Charger,22.04,1,Paid,"22,04 EUR",22.04,,,,False,101098
+100173,,C0008,Electronics,Smartphone Z,1043.81,1,Paid,"1043,81 EUR",1043.81,,,,False,100173
+100883,2023-12-09,C0002,Electronics,Laptop X,1389.38,1,Paid,1389.38,1389.38,,,,False,100883
+100560,,C0196,Electronics,Smartphone Z,840.55,1,Paid,$840.55,840.55,,,,False,100560
+100289,2023-11-25,C0005,Smart Home,NordLock Pro,249.63,2,Paid,249.63,499.26,,,,False,100289
+100294,,C0002,Accessories,USB-C Cable,13.57,2,Paid,13.57,27.14,,,,False,100294
+100435,2023-11-29,C0008,Accessories,Screen Protector,8.41,3,Paid,8.41,25.23,,,,False,100435
+101154,2023-12-11,C0015,Smart Home,NordLock Pro,241.95,1,Paid,"241,95 EUR",241.95,,,,False,101154
+100666,,C0001,Accessories,Laptop Sleeve,22.57,4,Paid,22.57,90.28,,,,False,100666
+100270,,C0031,Accessories,Laptop Sleeve,17.02,2,Paid,$17.02,34.04,,,,False,100270
+101087,2023-12-14,C0009,Electronics,Tablet A,484.26,1,Paid,484.26,484.26,,,,False,101087
+100321,2023-11-27,C0004,Accessories,Accessory Bundle,51.76,1,Paid,"51,76 EUR",51.76,,,,False,100321
+100462,2023-11-30,C0009,Electronics,Laptop X,1389.57,1,Paid,"1389,57 EUR",1389.57,,,,False,100462
+100370,2023-11-28,C0217,Accessories,USB-C Cable,19.89,2,Failed,"19,89 EUR",39.78,,,,False,100370
+100218,2023-11-23,C0004,Electronics,Smartphone Z,989.29,2,Paid,"989,29 EUR",1978.58,,,,False,100218
+100083,,C0002,Smart Home,NordLock Pro,215.0,1,Paid,215,215.0,,,,False,100083
+100273,2023-11-25,C0002,Electronics,Laptop X,1374.89,1,Paid,"1374,89 EUR",1374.89,,,,False,100273
+100637,2023-12-04,C0003,Electronics,Smartphone Z,713.0,1,Paid,713,713.0,,,,False,100637
+101103,2023-12-14,C0103,Accessories,Accessory Bundle,63.95,1,Paid,63.95,63.95,,,,False,101103
+100178,2023-11-22,C0025,Electronics,NoiseCancel Headphones,252.35,1,Paid,"252,35 EUR",252.35,,,,False,100178
+100593,2023-12-03,C0297,Accessories,Laptop Sleeve,27.83,1,Paid,27.83,27.83,,,,False,100593
+100410,2023-11-29,C0026,Accessories,Accessory Bundle,35.78,1,Pending,"35,78 EUR",35.78,,,,False,100410
+100401,2023-11-29,C0017,Accessories,Phone Case,10.0,1,Paid,10,10.0,,,,False,100401
+100438,2023-11-30,C0010,Accessories,Charger,20.58,1,Paid,$20.58,20.58,,,,False,100438
+100600,,C0043,Accessories,Phone Case,32.88,1,Paid,"32,88 EUR",32.88,,,,False,100600
+100753,2023-12-07,C0040,Electronics,Tablet A,436.32,1,Paid,"436,32 EUR",436.32,,,,False,100753
+100765,2023-12-07,C0080,Electronics,Laptop X,1361.87,1,Paid,"1361,87 EUR",1361.87,,,,False,100765
+100782,2023-12-07,C0001,Smart Home,NordLock Pro,201.0,2,Paid,201,402.0,,,,False,100782
+101064,,C0002,Accessories,Phone Case,16.39,3,Paid,16.39,49.17,,,,False,101064
+100477,,C0001,Smart Home,NordLock Pro,195.76,1,Pending,$195.76,195.76,,,,False,100477
+100936,2023-12-11,C0151,Electronics,TV Pro,1641.8,1,Paid,"1641,80 EUR",1641.8,,,,False,100936
+100489,2023-12-01,C0015,Electronics,Tablet A,559.0,2,Paid,559,1118.0,,,,False,100489
+100238,2023-11-24,C0270,Accessories,USB-C Cable,17.0,1,Paid,17,17.0,,,,False,100238
+100026,,C0091,Electronics,NoiseCancel Headphones,192.39,1,Paid,"192,39 EUR",192.39,,,,False,100026
+100244,2023-11-24,C0002,Electronics,NoiseCancel Headphones,229.51,1,Paid,229.51,229.51,,,,False,100244
+100828,2023-12-08,C0001,Accessories,Screen Protector,13.81,2,Paid,"13,81 EUR",27.62,,,,False,100828
+100976,2023-12-11,C0008,Electronics,Tablet A,365.96,1,Paid,"365,96 EUR",365.96,,,,False,100976
+100427,2023-11-29,C0001,Electronics,TV Pro,1187.16,1,Paid,"1187,16 EUR",1187.16,,,,False,100427
+100023,,C0016,Accessories,Accessory Bundle,30.78,1,Paid,30.78,30.78,,,,False,100023
+100256,2023-11-24,C0002,Smart Home,NordLock Pro,235.74,1,Paid,$235.74,235.74,,,,False,100256
+100293,2023-11-25,C0001,Accessories,Charger,40.76,1,Paid,$40.76,40.76,,,,False,100293
+100811,2023-12-08,C0008,Electronics,NoiseCancel Headphones,161.34,1,Paid,"161,34 EUR",161.34,,,,False,100811
+100295,2023-11-25,C0001,Electronics,Smartphone Z,789.49,1,Paid,"789,49 EUR",789.49,,,,False,100295
+100785,2023-12-07,C0034,Electronics,Smartphone Z,1072.68,1,Paid,"1072,68 EUR",1072.68,,,,False,100785
+100122,2023-11-20,C0113,Accessories,Phone Case,33.56,1,Paid,33.56,33.56,,,,False,100122
+100807,2023-12-08,C0007,Accessories,USB-C Cable,12.72,1,Paid,"12,72 EUR",12.72,,,,False,100807
+100953,2023-12-11,C0015,Smart Home,NordLock Pro,241.95,1,Paid,"241,95 EUR",241.95,,,,False,100953
+101084,2023-12-13,C0225,Accessories,Laptop Sleeve,20.38,2,Paid,$20.38,40.76,,,,False,101084
+100317,2023-11-27,C0001,Electronics,Smartphone Z,724.77,1,Paid,"724,77 EUR",724.77,,,,False,100317
+100679,,C0001,Smart Home,NordLock Pro,197.29,1,Pending,197.29,197.29,,,,False,100679
+100503,2023-12-01,C0122,Smart Home,NordLock Pro,207.18,1,Paid,207.18,207.18,,,,False,100503
+100190,2023-11-22,C0215,Electronics,Smartphone Z,846.71,2,Paid,"846,71 EUR",1693.42,,,,False,100190
+100763,,C0001,Accessories,USB-C Cable,16.94,1,Paid,"16,94 EUR",16.94,,,,False,100763
+100171,2023-11-22,C0090,Accessories,Charger,28.87,4,Paid,$28.87,115.48,,,,False,100171
+100155,,C0003,Electronics,TV Pro,1019.81,1,Paid,"1019,81 EUR",1019.81,,,,False,100155
+100177,,C0002,Electronics,NoiseCancel Headphones,309.0,1,Paid,309,309.0,,,,False,100177
+100350,2023-11-27,C0038,Accessories,Charger,34.12,2,Paid,$34.12,68.24,,,,False,100350
+100991,2023-12-12,C0107,Electronics,Tablet A,427.39,1,Failed,$427.39,427.39,,,,False,100991
+101066,2023-12-13,C0007,Electronics,NoiseCancel Headphones,258.62,1,Pending,258.62,258.62,,,,False,101066
+100583,2023-12-03,C0001,Electronics,TV Pro,1181.73,1,Paid,"1181,73 EUR",1181.73,,,,False,100583
+101191,2023-11-15,C0002,Electronics,Tablet A,488.25,1,Paid,"488,25 EUR",488.25,,,,False,101191
+101035,2023-12-12,C0001,Smart Home,NordLock Pro,195.28,2,Paid,"195,28 EUR",390.56,,,,False,101035
+100578,2023-12-03,C0012,Accessories,Wireless Mouse,51.21,1,Pending,"51,21 EUR",51.21,,,,False,100578
+101031,,C0020,Smart Home,NordLock Pro,205.55,1,Paid,"205,55 EUR",205.55,,,,False,101031
+100524,2023-12-02,C0104,Accessories,Wireless Mouse,18.15,1,Paid,"18,15 EUR",18.15,,,,False,100524
+100777,2023-12-07,C0206,Accessories,Phone Case,16.43,1,Paid,"16,43 EUR",16.43,,,,False,100777
+101175,2023-12-07,C0004,Electronics,Smartphone Z,893.14,1,Paid,"893,14 EUR",893.14,,,,False,101175
+100607,2023-12-04,C0054,Electronics,Laptop X,1698.65,1,Paid,1698.65,1698.65,,,,False,100607
+100983,2023-12-11,C0038,Accessories,Laptop Sleeve,38.52,2,Paid,"38,52 EUR",77.04,,,,False,100983
+100562,,C0142,Accessories,USB-C Cable,17.33,1,Paid,"17,33 EUR",17.33,,,,False,100562
+100842,2023-12-08,C0007,Electronics,Laptop X,1714.94,1,Paid,"1714,94 EUR",1714.94,R000004,1714.94,Processed,True,100842
+101187,2023-11-29,C0017,Smart Home,NordTherm,83.85,1,Paid,"83,85 EUR",83.85,,,,False,101187
+100630,2023-12-04,C0069,Accessories,Wireless Mouse,13.89,1,Paid,13.89,13.89,,,,False,100630
+100898,2023-12-10,C0001,Smart Home,NordLock Pro,241.97,1,Paid,"241,97 EUR",241.97,,,,False,100898
+100067,2023-11-17,C0003,Accessories,Wireless Mouse,56.08,1,Paid,56.08,56.08,R000005,56.08,Processed,True,100067
+100714,,C0001,Accessories,Screen Protector,12.92,1,Paid,12.92,12.92,,,,False,100714
+100182,2023-11-22,C0001,Electronics,TV Pro,1046.88,1,Failed,$1046.88,1046.88,,,,False,100182
+100958,2023-12-11,C0001,Accessories,Charger,43.0,3,Paid,43,129.0,,,,False,100958
+100696,2023-12-06,C0135,Smart Home,NordLock Pro,225.0,2,Paid,225,450.0,,,,False,100696
+100334,2023-11-27,C0005,Electronics,Tablet A,322.05,1,Paid,322.05,322.05,,,,False,100334
+100938,,C0014,Electronics,Smartphone Z,782.74,1,Failed,"782,74 EUR",782.74,,,,False,100938
+100733,2023-12-06,C0050,Accessories,Charger,48.23,3,Paid,48.23,144.69,,,,False,100733
+100913,2023-12-10,C0001,Accessories,Wireless Mouse,19.15,1,Paid,"19,15 EUR",19.15,,,,False,100913
+100644,2023-12-04,C0301,Accessories,USB-C Cable,9.53,2,Paid,"9,53 EUR",19.06,,,,False,100644
+100541,2023-12-02,C0020,Accessories,Wireless Mouse,58.32,1,Paid,"58,32 EUR",58.32,,,,False,100541
+100621,,C0003,Electronics,Laptop X,1776.33,1,Paid,"1 776,33 EUR",1776.33,,,,False,100621
+100577,2023-12-03,C0002,Smart Home,NordLock Pro,213.5,2,Paid,$213.50,427.0,R000006,427.0,Processed,True,100577
+100045,2023-11-17,C0115,Electronics,TV Pro,1532.19,1,Paid,1532.19,1532.19,,,,False,100045
+100080,,C0002,Accessories,Accessory Bundle,35.86,2,Paid,"35,86 EUR",71.72,,,,False,100080
+100911,2023-12-10,C0003,Electronics,NoiseCancel Headphones,254.21,1,Paid,254.21,254.21,,,,False,100911
+100820,2023-12-08,C0001,Accessories,Accessory Bundle,61.58,3,Failed,61.58,184.74,,,,False,100820
+100990,2023-12-12,C0157,Electronics,NoiseCancel Headphones,328.41,2,Paid,"328,41 EUR",656.82,,,,False,100990
+100634,,C0002,Electronics,Smartphone Z,810.82,1,Paid,"810,82 EUR",810.82,,,,False,100634
+100118,2023-11-19,C0068,Accessories,Laptop Sleeve,38.0,1,Paid,38,38.0,,,,False,100118
+100906,,C0048,Electronics,NoiseCancel Headphones,158.01,1,Paid,$158.01,158.01,,,,False,100906
+100332,2023-11-27,C0002,Electronics,Laptop X,1608.06,1,Paid,1608.06,1608.06,,,,False,100332
+101117,2023-12-14,C0018,Accessories,Charger,27.0,2,Paid,27,54.0,,,,False,101117
+100755,2023-12-07,C0003,Accessories,Accessory Bundle,76.3,2,Paid,76.30,152.6,,,,False,100755
+100483,2023-12-01,C0001,Smart Home,NordLock Pro,216.17,1,Paid,"216,17 EUR",216.17,,,,False,100483
+100047,2023-11-17,C0006,Smart Home,NordLock Pro,208.67,1,Paid,208.67,208.67,,,,False,100047
+100605,2023-12-04,C0013,Smart Home,NordTherm,142.49,1,Paid,"142,49 EUR",142.49,,,,False,100605
+100124,2023-11-20,C0004,Electronics,NoiseCancel Headphones,233.73,1,Paid,"233,73 EUR",233.73,,,,False,100124
+100240,2023-11-24,C0018,Accessories,USB-C Cable,13.43,2,Paid,"13,43 EUR",26.86,,,,False,100240
+100027,,C0004,Electronics,NoiseCancel Headphones,170.89,1,Paid,170.89,170.89,,,,False,100027
+101168,,C0004,Smart Home,NordLock Pro,246.71,1,Paid,"246,71 EUR",246.71,,,,False,101168
+100057,2023-11-17,C0061,Electronics,TV Pro,1046.02,1,Paid,1046.02,1046.02,,,,False,100057
+101072,2023-12-13,C0001,Smart Home,NordLock Pro,212.32,1,Paid,212.32,212.32,,,,False,101072
+100709,2023-12-06,C0001,Accessories,Wireless Mouse,54.54,3,Paid,54.54,163.62,,,,False,100709
+101045,2023-12-13,C0027,Smart Home,NordPlug,32.53,2,Paid,"32,53 EUR",65.06,,,,False,101045
+100379,2023-11-28,C0001,Accessories,Accessory Bundle,67.03,2,Paid,67.03,134.06,,,,False,100379
+100316,2023-11-26,C0002,Electronics,Tablet A,597.79,1,Paid,597.79,597.79,,,,False,100316
+100907,,C0005,Electronics,TV Pro,1352.21,1,Paid,"1352,21 EUR",1352.21,,,,False,100907
+100180,2023-11-22,C0006,Electronics,NoiseCancel Headphones,228.54,1,Paid,"228,54 EUR",228.54,,,,False,100180
+101018,,C0002,Accessories,USB-C Cable,15.31,2,Paid,15.31,30.62,,,,False,101018
+101088,2023-12-14,C0006,Accessories,USB-C Cable,14.75,1,Paid,"14,75 EUR",14.75,,,,False,101088
+100515,,C0243,Electronics,Tablet A,533.0,1,Paid,533,533.0,,,,False,100515
+100693,2023-12-06,C0001,Accessories,Laptop Sleeve,26.83,2,Paid,26.83,53.66,,,,False,100693
+100682,2023-12-05,C0223,Accessories,Screen Protector,7.5,2,Paid,"7,50 EUR",15.0,,,,False,100682
+101037,2023-12-12,C0003,Electronics,NoiseCancel Headphones,308.13,1,Paid,"308,13 EUR",308.13,R000007,308.13,Processed,True,101037
+100106,,C0020,Accessories,USB-C Cable,14.99,2,Paid,14.99,29.98,,,,False,100106
+100786,2023-12-07,C0112,Smart Home,NordLock Pro,245.31,1,Paid,"245,31 EUR",245.31,R000008,245.31,Processed,True,100786
+100915,2023-12-10,C0028,Accessories,USB-C Cable,15.71,1,Failed,"15,71 EUR",15.71,,,,False,100915
+100821,,C0001,Accessories,Screen Protector,6.18,1,Paid,"6,18 EUR",6.18,,,,False,100821
+100268,2023-11-25,C0005,Electronics,TV Pro,1187.59,1,Pending,1187.59,1187.59,,,,False,100268
+101148,,C0220,Accessories,Phone Case,31.01,4,Paid,"31,01 EUR",124.04,,,,False,101148
+100789,2023-12-07,C0030,Electronics,Laptop X,1363.0,1,Paid,1363,1363.0,,,,False,100789
+100967,2023-12-11,C0002,Accessories,Screen Protector,14.65,2,Pending,"14,65 EUR",29.3,,,,False,100967
+100448,,C0001,Accessories,Screen Protector,13.04,2,Paid,13.04,26.08,,,,False,100448
+100041,2023-11-16,C0007,Accessories,Accessory Bundle,96.52,1,Paid,"96,52 EUR",96.52,,,,False,100041
+100533,2023-12-02,C0034,Accessories,Laptop Sleeve,32.3,3,Paid,"32,30 EUR",96.89999999999999,,,,False,100533
+100301,2023-11-26,C0046,Accessories,Charger,15.37,1,Paid,15.37,15.37,R000009,15.37,Processed,True,100301
+100434,2023-11-29,C0005,Electronics,NoiseCancel Headphones,344.0,1,Paid,$344.00,344.0,,,,False,100434
+100802,2023-12-08,C0183,Smart Home,NordLock Pro,200.86,1,Paid,"200,86 EUR",200.86,R000010,200.86,Processed,True,100802
+101126,,C0001,Smart Home,NordLock Pro,206.17,1,Paid,"206,17 EUR",206.17,,,,False,101126
+100269,2023-11-25,C0070,Electronics,Laptop X,1466.72,1,Pending,"1466,72 EUR",1466.72,,,,False,100269
+100619,,C0001,Electronics,TV Pro,1574.14,1,Paid,1574.14,1574.14,,,,False,100619
+100633,2023-12-04,C0040,Accessories,USB-C Cable,13.0,3,Paid,13,39.0,,,,False,100633
+101029,2023-12-12,C0001,Accessories,Laptop Sleeve,37.26,2,Paid,"37,26 EUR",74.52,,,,False,101029
+101081,2023-12-13,C0004,Smart Home,NordPlug,21.26,1,Paid,$21.26,21.26,,,,False,101081
+100297,,C0015,Smart Home,NordLock Pro,248.0,1,Paid,248,248.0,,,,False,100297
+101155,,C0042,Electronics,Laptop X,1620.72,1,Paid,1620.72,1620.72,,,,False,101155
+100703,,C0001,Smart Home,NordLock Pro,225.82,1,Paid,225.82,225.82,,,,False,100703
+100594,2023-12-03,C0147,Electronics,Tablet A,724.89,1,Paid,"724,89 EUR",724.89,,,,False,100594
+100971,2023-12-11,C0002,Electronics,TV Pro,1667.73,1,Paid,1667.73,1667.73,,,,False,100971
+100299,2023-11-26,C0018,Electronics,NoiseCancel Headphones,281.5,1,Paid,281.50,281.5,,,,False,100299
+101095,2023-12-14,C0002,Smart Home,NordLock Pro,238.51,1,Paid,"238,51 EUR",238.51,,,,False,101095
+100905,2023-12-10,C0311,Electronics,TV Pro,1080.0,1,Paid,1080,1080.0,,,,False,100905
+100208,,C0002,Accessories,USB-C Cable,11.04,1,Paid,$11.04,11.04,,,,False,100208
+100704,,C0010,Smart Home,NordLock Pro,241.0,1,Paid,241,241.0,,,,False,100704
+100896,2023-12-10,C0001,Accessories,USB-C Cable,18.6,1,Paid,"18,60 EUR",18.6,,,,False,100896
+101132,2023-12-14,C0001,Electronics,Tablet A,589.01,1,Paid,$589.01,589.01,,,,False,101132
+100144,2023-11-21,C0001,Accessories,Laptop Sleeve,31.36,3,Paid,31.36,94.08,,,,False,100144
+100251,,C0001,Accessories,Charger,41.99,3,Paid,41.99,125.97,,,,False,100251
+100514,,C0095,Electronics,Laptop X,1623.0,1,Paid,1623,1623.0,,,,False,100514
+100978,2023-12-11,C0003,Electronics,NoiseCancel Headphones,279.88,1,Paid,279.88,279.88,,,,False,100978
+100824,2023-12-08,C0007,Electronics,Tablet A,524.82,1,Paid,524.82,524.82,,,,False,100824
+101082,2023-12-13,C0014,Smart Home,NordLock Pro,231.99,1,Paid,"231,99 EUR",231.99,,,,False,101082
+100717,2023-12-06,C0001,Accessories,Phone Case,39.48,1,Paid,"39,48 EUR",39.48,,,,False,100717
+100732,2023-12-06,C0001,Electronics,TV Pro,1144.44,1,Paid,$1144.44,1144.44,,,,False,100732
+100164,2023-11-22,C0015,Electronics,Smartphone Z,845.23,1,Paid,"845,23 EUR",845.23,,,,False,100164
+100501,2023-12-01,C0002,Electronics,NoiseCancel Headphones,255.15,1,Paid,$255.15,255.15,,,,False,100501
+100264,2023-11-25,C0316,Smart Home,NordLock Pro,208.11,1,Paid,"208,11 EUR",208.11,,,,False,100264
+100082,2023-11-18,C0001,Electronics,Laptop X,1457.02,2,Paid,1457.02,2914.04,,,,False,100082
+101142,2023-11-17,C0061,Electronics,TV Pro,1046.02,1,Paid,1046.02,1046.02,,,,False,101142
+100768,2023-12-07,C0001,Accessories,Accessory Bundle,55.24,1,Paid,"55,24 EUR",55.24,,,,False,100768
+100325,2023-11-27,C0125,Smart Home,NordLock Pro,220.55,1,Paid,220.55,220.55,,,,False,100325
+100473,2023-11-30,C0004,Electronics,NoiseCancel Headphones,316.19,1,Paid,"316,19 EUR",316.19,,,,False,100473
+100564,2023-12-03,C0001,Smart Home,NordLock Pro,223.08,1,Paid,223.08,223.08,,,,False,100564
+100145,,C0170,Accessories,Charger,30.35,2,Paid,30.35,60.7,,,,False,100145
+100663,2023-12-05,C0066,Smart Home,NordLock Pro,200.01,1,Paid,200.01,200.01,R000011,200.01,Processed,True,100663
+100814,,C0001,Smart Home,NordLock Pro,181.89,1,Paid,"181,89 EUR",181.89,,,,False,100814
+100275,2023-11-25,C0004,Accessories,Phone Case,19.93,2,Paid,"19,93 EUR",39.86,,,,False,100275
+100972,,C0005,Smart Home,NordLock Pro,216.12,2,Pending,216.12,432.24,,,,False,100972
+100673,2023-12-05,C0016,Electronics,Tablet A,507.23,1,Paid,507.23,507.23,,,,False,100673
+100793,,C0083,Accessories,USB-C Cable,19.69,2,Paid,19.69,39.38,,,,False,100793
+100752,2023-12-07,C0271,Smart Home,NordLock Pro,212.22,2,Paid,212.22,424.44,,,,False,100752
+100730,2023-12-06,C0115,Accessories,Wireless Mouse,58.87,1,Paid,58.87,58.87,,,,False,100730
+100609,2023-12-04,C0004,Smart Home,NordCam Mini,62.0,1,Paid,62,62.0,,,,False,100609
+100825,,C0021,Electronics,Tablet A,652.84,1,Paid,652.84,652.84,,,,False,100825
+100088,2023-11-18,C0027,Accessories,Charger,20.2,1,Paid,"20,20 EUR",20.2,,,,False,100088
+100945,2023-12-11,C0012,Electronics,Tablet A,736.42,2,Paid,"736,42 EUR",1472.84,,,,False,100945
+100853,,C0042,Electronics,Smartphone Z,1004.0,1,Paid,1004,1004.0,,,,False,100853
+100307,2023-11-26,C0003,Electronics,Smartphone Z,912.54,1,Paid,912.54,912.54,,,,False,100307
+100552,2023-12-02,C0145,Electronics,TV Pro,1419.0,1,Paid,1419,1419.0,,,,False,100552
+100188,2023-11-22,C0001,Electronics,Smartphone Z,851.41,1,Paid,"851,41 EUR",851.41,,,,False,100188
+100892,2023-12-10,C0009,Accessories,Wireless Mouse,25.68,1,Paid,25.68,25.68,,,,False,100892
+100288,2023-11-25,C0003,Accessories,Charger,29.37,1,Paid,$29.37,29.37,,,,False,100288
+100871,2023-12-09,C0075,Smart Home,NordLock Pro,185.47,1,Paid,185.47,185.47,,,,False,100871
+100668,2023-12-05,C0030,Electronics,Laptop X,1686.77,1,Paid,$1686.77,1686.77,,,,False,100668
+101001,,C0004,Smart Home,NordLock Pro,186.38,1,Pending,$186.38,186.38,,,,False,101001
+101061,2023-12-13,C0001,Accessories,Screen Protector,8.08,2,Paid,8.08,16.16,,,,False,101061
+100756,2023-12-07,C0001,Accessories,Charger,43.27,1,Paid,43.27,43.27,,,,False,100756
+100372,2023-11-28,C0005,Accessories,Accessory Bundle,36.7,2,Paid,$36.70,73.4,,,,False,100372
+100050,2023-11-17,C0003,Electronics,Tablet A,336.05,2,Paid,336.05,672.1,,,,False,100050
+100454,2023-11-30,C0006,Electronics,Smartphone Z,1061.74,1,Paid,$1061.74,1061.74,,,,False,100454
+100549,,C0001,Smart Home,NordLock Pro,190.1,1,Paid,190.10,190.1,,,,False,100549
+100248,2023-11-24,C0001,Accessories,Wireless Mouse,26.62,1,Paid,26.62,26.62,,,,False,100248
+101195,2023-11-23,C0002,Electronics,Laptop X,1577.0,1,Paid,1577,1577.0,,,,False,101195
+100398,2023-11-29,C0019,Smart Home,NordLock Pro,201.64,1,Paid,201.64,201.64,,,,False,100398
+100865,2023-12-09,C0055,Electronics,Tablet A,772.98,1,Paid,"772,98 EUR",772.98,,,,False,100865
+100601,2023-12-04,C0001,Accessories,Wireless Mouse,32.0,1,Pending,32,32.0,,,,False,100601
+100662,2023-12-05,C0004,Smart Home,NordLock Pro,238.67,1,Paid,"238,67 EUR",238.67,,,,False,100662
+100833,2023-12-08,C0027,Electronics,NoiseCancel Headphones,248.37,1,Paid,"248,37 EUR",248.37,,,,False,100833
+101124,,C0197,Accessories,Screen Protector,12.14,1,Paid,"12,14 EUR",12.14,,,,False,101124
+100838,2023-12-08,C0003,Smart Home,NordLock Pro,188.83,1,Paid,$188.83,188.83,R000012,0.0,Rejected,True,100838
+100034,,C0001,Accessories,Accessory Bundle,34.22,2,Paid,$34.22,68.44,,,,False,100034
+100089,2023-11-18,C0002,Accessories,Screen Protector,12.91,1,Paid,12.91,12.91,,,,False,100089
+100357,2023-11-28,C0208,Electronics,Smartphone Z,1034.43,1,Paid,1034.43,1034.43,,,,False,100357
+100567,2023-12-03,C0001,Electronics,Tablet A,631.82,1,Paid,631.82,631.82,,,,False,100567
+100918,2023-12-10,C0035,Accessories,Accessory Bundle,98.54,1,Paid,98.54,98.54,R000013,98.54,Processed,True,100918
+100517,,C0117,Accessories,Phone Case,33.43,1,Paid,33.43,33.43,,,,False,100517
+100085,,C0020,Accessories,Charger,45.43,2,Paid,$45.43,90.86,,,,False,100085
+100773,2023-12-07,C0004,Electronics,Smartphone Z,893.14,1,Paid,"893,14 EUR",893.14,,,,False,100773
+100347,,C0006,Electronics,TV Pro,937.66,2,Paid,937.66,1875.32,,,,False,100347
+100539,2023-12-02,C0008,Electronics,TV Pro,1441.81,1,Paid,$1441.81,1441.81,,,,False,100539
+100132,2023-11-20,C0001,Electronics,Laptop X,1612.31,2,Paid,"1612,31 EUR",3224.62,,,,False,100132
+100376,2023-11-28,C0006,Smart Home,NordLock Pro,224.2,1,Paid,224.20,224.2,,,,False,100376
+101034,,C0214,Accessories,Charger,15.36,2,Paid,15.36,30.72,,,,False,101034
+100616,2023-12-04,C0005,Accessories,Screen Protector,5.04,1,Failed,$5.04,5.04,,,,False,100616
+100822,2023-12-08,C0242,Smart Home,NordLock Pro,200.64,1,Paid,200.64,200.64,,,,False,100822
+100362,2023-11-28,C0004,Accessories,Charger,43.85,2,Paid,43.85,87.7,,,,False,100362
+100428,2023-11-29,C0027,Accessories,Accessory Bundle,69.78,1,Paid,"69,78 EUR",69.78,,,,False,100428
+101032,2023-12-12,C0125,Accessories,Phone Case,38.23,2,Paid,"38,23 EUR",76.46,,,,False,101032
+100342,2023-11-27,C0024,Accessories,Phone Case,36.96,2,Paid,"36,96 EUR",73.92,,,,False,100342
+100498,2023-12-01,C0013,Accessories,Screen Protector,9.2,1,Paid,9.20,9.2,,,,False,100498
+100758,2023-12-07,C0057,Smart Home,NordLock Pro,239.23,1,Paid,$239.23,239.23,,,,False,100758
+101020,,C0013,Accessories,Screen Protector,12.92,1,Paid,12.92,12.92,,,,False,101020
+101146,,C0002,Smart Home,NordLock Pro,192.26,1,Paid,"192,26 EUR",192.26,,,,False,101146
+100734,,C0009,Smart Home,NordTherm,106.57,1,Failed,106.57,106.57,,,,False,100734
+100063,,C0046,Electronics,TV Pro,1698.27,1,Paid,1698.27,1698.27,,,,False,100063
+100636,,C0008,Accessories,Accessory Bundle,37.42,4,Paid,37.42,149.68,,,,False,100636
+100914,2023-12-10,C0118,Accessories,USB-C Cable,14.98,1,Paid,"14,98 EUR",14.98,,,,False,100914
+100468,2023-11-30,C0001,Electronics,TV Pro,958.27,1,Paid,"958,27 EUR",958.27,,,,False,100468
+100220,2023-11-24,C0073,Accessories,Accessory Bundle,44.98,2,Paid,"44,98 EUR",89.96,,,,False,100220
+100443,,C0009,Electronics,Tablet A,487.7,1,Paid,487.70,487.7,,,,False,100443
+100153,2023-11-21,C0106,Electronics,Laptop X,1426.23,1,Paid,1426.23,1426.23,,,,False,100153
+100326,2023-11-27,C0019,Smart Home,NordLock Pro,238.66,1,Paid,"238,66 EUR",238.66,,,,False,100326
+100308,2023-11-26,C0301,Accessories,Charger,42.0,1,Paid,42,42.0,,,,False,100308
+100859,2023-12-09,C0047,Electronics,TV Pro,1295.1,1,Paid,1295.10,1295.1,,,,False,100859
+100613,2023-12-04,C0005,Electronics,Smartphone Z,701.94,1,Paid,"701,94 EUR",701.94,,,,False,100613
+100585,2023-12-03,C0067,Smart Home,NordTherm,84.35,1,Paid,84.35,84.35,,,,False,100585
+100606,2023-12-04,C0003,Accessories,Screen Protector,5.0,2,Paid,5,10.0,R000014,10.0,Processed,True,100606
+100204,,C0239,Electronics,NoiseCancel Headphones,204.43,1,Paid,204.43,204.43,,,,False,100204
+100772,,C0001,Accessories,Charger,43.23,1,Paid,43.23,43.23,,,,False,100772
+100399,,C0262,Electronics,NoiseCancel Headphones,186.48,1,Paid,186.48,186.48,,,,False,100399
+100005,,C0003,Electronics,Tablet A,553.75,1,Paid,"553,75 EUR",553.75,,,,False,100005
+101147,2023-11-24,C0276,Smart Home,NordLock Pro,205.21,1,Paid,205.21,205.21,R000015,205.21,Processed,True,101147
+100893,2023-12-10,C0224,Accessories,Accessory Bundle,47.39,1,Paid,47.39,47.39,,,,False,100893
+100900,2023-12-10,C0001,Accessories,USB-C Cable,11.88,1,Paid,"11,88 EUR",11.88,,,,False,100900
+100130,2023-11-20,C0271,Electronics,Laptop X,1394.09,1,Paid,"1 394,09 EUR",1394.09,,,,False,100130
+100701,,C0120,Accessories,USB-C Cable,17.86,2,Paid,"17,86 EUR",35.72,,,,False,100701
+100845,,C0001,Smart Home,NordLock Pro,202.58,1,Paid,"202,58 EUR",202.58,,,,False,100845
+100994,,C0023,Smart Home,NordLock Pro,192.7,1,Paid,$192.70,192.7,,,,False,100994
+100458,2023-11-30,C0030,Smart Home,NordLock Pro,214.91,1,Paid,$214.91,214.91,,,,False,100458
+100072,2023-11-18,C0001,Accessories,Phone Case,25.0,1,Paid,25,25.0,,,,False,100072
+101053,,C0004,Electronics,TV Pro,1346.87,1,Paid,"1 346,87 EUR",1346.87,,,,False,101053
+100672,2023-12-05,C0007,Electronics,NoiseCancel Headphones,196.0,1,Paid,196,196.0,,,,False,100672
+100656,,C0001,Smart Home,NordLock Pro,210.0,1,Paid,210,210.0,,,,False,100656
+101164,,C0296,Accessories,Accessory Bundle,52.01,2,Paid,"52,01 EUR",104.02,,,,False,101164
+100262,2023-11-25,C0033,Electronics,Smartphone Z,948.32,1,Paid,948.32,948.32,R000016,0.0,Processed,True,100262
+101043,,C0002,Accessories,Accessory Bundle,46.99,2,Paid,"46,99 EUR",93.98,,,,False,101043
+100538,,C0007,Accessories,Accessory Bundle,82.45,2,Paid,"82,45 EUR",164.9,,,,False,100538
+100203,,C0079,Accessories,USB-C Cable,11.15,1,Paid,11.15,11.15,,,,False,100203
+101152,2023-11-24,C0126,Accessories,USB-C Cable,9.1,1,Paid,"9,10 EUR",9.1,,,,False,101152
+100071,2023-11-17,C0035,Accessories,USB-C Cable,15.0,4,Paid,15,60.0,,,,False,100071
+101128,,C0283,Electronics,TV Pro,1490.5,1,Paid,1490.50,1490.5,,,,False,101128
+100954,2023-12-11,C0187,Accessories,Accessory Bundle,97.99,2,Paid,"97,99 EUR",195.98,,,,False,100954
+100128,2023-11-20,C0120,Accessories,Phone Case,33.65,1,Paid,33.65,33.65,,,,False,100128
+100371,,C0013,Electronics,Smartphone Z,922.19,1,Paid,"922,19 EUR",922.19,,,,False,100371
+100135,,C0098,Electronics,Laptop X,1417.96,1,Paid,1417.96,1417.96,,,,False,100135
+100485,,C0060,Electronics,NoiseCancel Headphones,327.51,1,Paid,327.51,327.51,,,,False,100485
+100816,2023-12-08,C0031,Smart Home,NordLock Pro,207.28,1,Paid,"207,28 EUR",207.28,R000017,207.28,Processed,True,100816
+100222,2023-11-24,C0070,Accessories,Wireless Mouse,39.86,1,Paid,"39,86 EUR",39.86,,,,False,100222
+101093,2023-12-14,C0001,Electronics,NoiseCancel Headphones,307.32,1,Paid,"307,32 EUR",307.32,,,,False,101093
+101050,,C0012,Electronics,NoiseCancel Headphones,223.42,1,Paid,"223,42 EUR",223.42,,,,False,101050
+101129,2023-12-14,C0001,Electronics,TV Pro,932.28,1,Paid,$932.28,932.28,,,,False,101129
+100697,,C0001,Electronics,TV Pro,1320.84,2,Paid,$1320.84,2641.68,,,,False,100697
+100657,2023-12-05,C0001,Smart Home,NordPlug,31.03,1,Failed,31.03,31.03,,,,False,100657
+100406,2023-11-29,C0143,Electronics,Tablet A,349.95,1,Paid,349.95,349.95,,,,False,100406
+100736,2023-12-06,C0002,Smart Home,NordTherm,85.29,1,Paid,"85,29 EUR",85.29,,,,False,100736
+100531,,C0004,Accessories,Wireless Mouse,23.82,1,Paid,23.82,23.82,,,,False,100531
+101090,,C0002,Smart Home,NordLock Pro,219.32,1,Paid,219.32,219.32,,,,False,101090
+100602,2023-12-04,C0007,Electronics,Tablet A,529.46,1,Paid,"529,46 EUR",529.46,,,,False,100602
+100211,2023-11-23,C0005,Electronics,Smartphone Z,988.0,1,Paid,988,988.0,,,,False,100211
+100388,,C0001,Electronics,Tablet A,599.27,2,Paid,$599.27,1198.54,,,,False,100388
+101158,2023-12-04,C0040,Accessories,USB-C Cable,13.0,3,Paid,13,39.0,,,,False,101158
+100711,2023-12-06,C0010,Accessories,Wireless Mouse,29.11,1,Paid,"29,11 EUR",29.11,,,,False,100711
+100848,2023-12-09,C0007,Accessories,Accessory Bundle,83.0,2,Paid,83,166.0,,,,False,100848
+100263,2023-11-25,C0001,Electronics,Smartphone Z,740.02,1,Paid,"740,02 EUR",740.02,,,,False,100263
+100305,2023-11-26,C0160,Accessories,Charger,17.05,3,Paid,17.05,51.150000000000006,,,,False,100305
+100283,,C0003,Electronics,NoiseCancel Headphones,343.43,1,Paid,$343.43,343.43,,,,False,100283
+100997,,C0001,Electronics,Smartphone Z,706.88,1,Paid,"706,88 EUR",706.88,,,,False,100997
+101119,,C0064,Smart Home,NordLock Pro,188.97,2,Paid,188.97,377.94,,,,False,101119
+100465,,C0081,Accessories,Accessory Bundle,62.27,1,Paid,62.27,62.27,,,,False,100465
+100340,,C0059,Accessories,Accessory Bundle,26.09,2,Paid,26.09,52.18,,,,False,100340
+100337,2023-11-27,C0009,Accessories,Screen Protector,6.38,1,Pending,"6,38 EUR",6.38,,,,False,100337
+100156,2023-11-21,C0003,Electronics,TV Pro,1131.22,1,Failed,1131.22,1131.22,,,,False,100156
+100513,2023-12-01,C0001,Smart Home,NordPlug,18.39,1,Paid,18.39,18.39,,,,False,100513
+100808,,C0028,Smart Home,NordLock Pro,193.67,1,Paid,"193,67 EUR",193.67,,,,False,100808
+100646,2023-12-04,C0102,Accessories,USB-C Cable,18.98,1,Paid,"18,98 EUR",18.98,,,,False,100646
+100540,,C0035,Electronics,TV Pro,978.66,1,Paid,978.66,978.66,,,,False,100540
+100074,2023-11-18,C0129,Smart Home,NordLock Pro,227.1,1,Paid,227.10,227.1,,,,False,100074
+100044,2023-11-16,C0003,Electronics,NoiseCancel Headphones,207.57,1,Paid,207.57,207.57,,,,False,100044
+101198,2023-12-13,C0013,Accessories,Wireless Mouse,26.47,2,Paid,26.47,52.94,,,,False,101198
+100776,2023-12-07,C0093,Accessories,Screen Protector,10.13,3,Paid,10.13,30.39,,,,False,100776
+100801,,C0318,Accessories,Phone Case,30.35,4,Paid,30.35,121.4,,,,False,100801
+100627,2023-12-04,C0022,Accessories,Screen Protector,8.38,1,Paid,8.38,8.38,,,,False,100627
+100795,2023-12-07,C0002,Accessories,USB-C Cable,9.83,1,Paid,"9,83 EUR",9.83,,,,False,100795
+100569,2023-12-03,C0001,Accessories,Charger,28.0,1,Paid,28,28.0,,,,False,100569
+100254,2023-11-24,C0084,Electronics,Smartphone Z,906.32,1,Paid,906.32,906.32,,,,False,100254
+101003,2023-12-12,C0003,Smart Home,NordLock Pro,217.71,2,Paid,217.71,435.42,,,,False,101003
+100097,,C0001,Smart Home,NordLock Pro,205.02,1,Paid,$205.02,205.02,,,,False,100097
+100279,,C0002,Electronics,Tablet A,791.92,1,Paid,"791,92 EUR",791.92,,,,False,100279
+100710,2023-12-06,C0181,Electronics,Laptop X,1439.35,1,Paid,$1439.35,1439.35,,,,False,100710
+100296,2023-11-26,C0028,Electronics,TV Pro,1020.82,1,Paid,1020.82,1020.82,,,,False,100296
+100723,2023-12-06,C0020,Accessories,Laptop Sleeve,15.59,2,Paid,"15,59 EUR",31.18,,,,False,100723
+100346,2023-11-27,C0001,Smart Home,NordLock Pro,210.9,1,Paid,210.90,210.9,,,,False,100346
+100655,2023-12-05,C0023,Accessories,Accessory Bundle,59.55,1,Paid,"59,55 EUR",59.55,R000018,0.0,Rejected,True,100655
+100099,2023-11-19,C0001,Electronics,TV Pro,926.93,1,Paid,$926.93,926.93,,,,False,100099
+100470,2023-11-30,C0200,Smart Home,NordLock Pro,189.66,1,Paid,"189,66 EUR",189.66,,,,False,100470
+100504,2023-12-01,C0037,Accessories,Charger,42.66,1,Paid,42.66,42.66,,,,False,100504
+100075,2023-11-18,C0022,Accessories,Wireless Mouse,44.32,2,Paid,"44,32 EUR",88.64,,,,False,100075
+100266,,C0007,Smart Home,NordCam Mini,94.6,1,Paid,"94,60 EUR",94.6,,,,False,100266
+101004,,C0030,Accessories,Charger,19.8,3,Paid,"19,80 EUR",59.400000000000006,,,,False,101004
+100131,,C0004,Accessories,Screen Protector,12.93,1,Paid,12.93,12.93,,,,False,100131
+100509,2023-12-01,C0015,Accessories,USB-C Cable,16.14,1,Paid,16.14,16.14,,,,False,100509
+100064,,C0012,Accessories,Phone Case,12.0,1,Paid,12,12.0,,,,False,100064
+100012,2023-11-15,C0005,Electronics,Laptop X,1546.0,2,Paid,1546,3092.0,,,,False,100012
+101192,2023-11-25,C0003,Electronics,Smartphone Z,1056.7,1,Paid,1056.70,1056.7,,,,False,101192
+100356,2023-11-28,C0037,Electronics,Tablet A,556.99,1,Paid,"556,99 EUR",556.99,,,,False,100356
+100028,2023-11-16,C0253,Accessories,Laptop Sleeve,29.42,1,Paid,29.42,29.42,,,,False,100028
+100923,2023-12-10,C0022,Electronics,Smartphone Z,711.15,1,Paid,"711,15 EUR",711.15,,,,False,100923
+100766,,C0034,Electronics,Tablet A,715.0,1,Paid,715,715.0,,,,False,100766
+100784,2023-12-07,C0019,Accessories,USB-C Cable,19.73,1,Paid,19.73,19.73,,,,False,100784
+100425,2023-11-29,C0002,Accessories,USB-C Cable,9.35,1,Pending,$9.35,9.35,,,,False,100425
+100025,,C0001,Electronics,TV Pro,929.16,1,Paid,"929,16 EUR",929.16,,,,False,100025
+100959,2023-12-11,C0028,Electronics,TV Pro,1060.75,1,Paid,1060.75,1060.75,,,,False,100959
+100331,2023-11-27,C0058,Electronics,TV Pro,1145.46,1,Paid,"1 145,46 EUR",1145.46,,,,False,100331
+101196,,C0003,Accessories,Laptop Sleeve,36.68,2,Paid,36.68,73.36,,,,False,101196
+100403,2023-11-29,C0025,Smart Home,NordLock Pro,190.38,1,Paid,190.38,190.38,,,,False,100403
+100192,2023-11-23,C0003,Accessories,Wireless Mouse,56.45,1,Paid,"56,45 EUR",56.45,,,,False,100192
+100626,,C0001,Electronics,Tablet A,503.52,1,Failed,"503,52 EUR",503.52,,,,False,100626
+100651,2023-12-05,C0002,Electronics,Smartphone Z,966.41,1,Paid,966.41,966.41,,,,False,100651
+100129,,C0051,Smart Home,NordLock Pro,247.01,1,Paid,$247.01,247.01,,,,False,100129
+100678,2023-12-05,C0033,Smart Home,NordLock Pro,229.79,1,Paid,229.79,229.79,,,,False,100678
+101133,,C0042,Electronics,TV Pro,1610.06,1,Paid,1610.06,1610.06,,,,False,101133
+100169,2023-11-22,C0006,Electronics,NoiseCancel Headphones,333.41,1,Paid,"333,41 EUR",333.41,,,,False,100169
+100287,,C0072,Accessories,Charger,17.47,1,Paid,$17.47,17.47,,,,False,100287
+100383,2023-11-28,C0237,Smart Home,NordLock Pro,208.61,2,Paid,$208.61,417.22,,,,False,100383
+100940,2023-12-11,C0002,Electronics,TV Pro,1465.79,1,Paid,"1 465,79 EUR",1465.79,,,,False,100940
+100924,2023-12-10,C0087,Accessories,Accessory Bundle,77.62,2,Paid,"77,62 EUR",155.24,,,,False,100924
+101102,,C0002,Electronics,NoiseCancel Headphones,227.69,1,Paid,"227,69 EUR",227.69,,,,False,101102
+100857,2023-12-09,C0001,Electronics,NoiseCancel Headphones,150.3,1,Paid,150.30,150.3,,,,False,100857
+101086,2023-12-14,C0007,Smart Home,NordLock Pro,220.54,1,Paid,220.54,220.54,,,,False,101086
+100536,2023-12-02,C0001,Accessories,USB-C Cable,14.0,1,Paid,14,14.0,,,,False,100536
+100015,,C0013,Accessories,Laptop Sleeve,28.15,1,Paid,"28,15 EUR",28.15,,,,False,100015
+100420,2023-11-29,C0001,Accessories,Phone Case,18.25,4,Paid,"18,25 EUR",73.0,,,,False,100420
+100189,,C0001,Electronics,Laptop X,1507.54,2,Paid,1507.54,3015.08,,,,False,100189
+101107,,C0003,Electronics,NoiseCancel Headphones,183.96,1,Paid,183.96,183.96,,,,False,101107
+101024,2023-12-12,C0003,Smart Home,NordLock Pro,226.2,1,Paid,226.20,226.2,,,,False,101024
+100437,2023-11-30,C0008,Electronics,Tablet A,355.2,1,Paid,$355.20,355.2,,,,False,100437
+101025,,C0120,Accessories,Charger,29.0,1,Paid,29,29.0,,,,False,101025
+100769,,C0050,Electronics,NoiseCancel Headphones,282.69,1,Paid,"282,69 EUR",282.69,,,,False,100769
+100375,2023-11-28,C0009,Accessories,Phone Case,35.08,3,Paid,"35,08 EUR",105.24,,,,False,100375
+100373,2023-11-28,C0024,Accessories,USB-C Cable,17.66,1,Paid,$17.66,17.66,,,,False,100373
+100591,2023-12-03,C0017,Smart Home,NordLock Pro,239.52,1,Paid,"239,52 EUR",239.52,R000019,239.52,Processed,True,100591
+100675,,C0002,Accessories,Charger,46.6,1,Paid,46.60,46.6,,,,False,100675
+100417,2023-11-29,C0078,Accessories,Screen Protector,6.53,1,Paid,"6,53 EUR",6.53,,,,False,100417
+100195,,C0037,Smart Home,NordLock Pro,181.85,1,Paid,"181,85 EUR",181.85,,,,False,100195
+100450,,C0002,Accessories,Screen Protector,11.57,2,Paid,11.57,23.14,,,,False,100450
+100810,,C0002,Smart Home,NordLock Pro,180.92,1,Paid,180.92,180.92,,,,False,100810
+100775,2023-12-07,C0001,Accessories,USB-C Cable,13.71,1,Paid,"13,71 EUR",13.71,,,,False,100775
+100962,2023-12-11,C0006,Smart Home,NordLock Pro,190.08,1,Paid,190.08,190.08,R000020,0.0,Rejected,True,100962
+101039,2023-12-12,C0001,Smart Home,NordLock Pro,219.18,1,Paid,"219,18 EUR",219.18,,,,False,101039
+100408,,C0005,Accessories,Laptop Sleeve,44.52,3,Paid,44.52,133.56,,,,False,100408
+100397,,C0007,Smart Home,NordLock Pro,199.29,1,Pending,199.29,199.29,,,,False,100397
+100615,,C0011,Electronics,NoiseCancel Headphones,262.06,1,Paid,$262.06,262.06,,,,False,100615
+100963,2023-12-11,C0024,Smart Home,NordLock Pro,206.0,1,Paid,206,206.0,R000021,206.0,Processed,True,100963
+100749,,C0256,Accessories,Phone Case,14.51,4,Paid,"14,51 EUR",58.04,,,,False,100749
+100863,,C0011,Smart Home,NordLock Pro,192.18,1,Paid,"192,18 EUR",192.18,,,,False,100863
+100193,,C0010,Electronics,Tablet A,752.45,1,Paid,"752,45 EUR",752.45,,,,False,100193
+100150,2023-11-21,C0002,Electronics,NoiseCancel Headphones,227.04,1,Paid,"227,04 EUR",227.04,,,,False,100150
+100688,,C0006,Electronics,Tablet A,644.02,1,Paid,"644,02 EUR",644.02,,,,False,100688
+100791,2023-12-07,C0002,Electronics,Tablet A,636.8,1,Paid,$636.80,636.8,,,,False,100791
+100740,,C0047,Electronics,Smartphone Z,712.48,1,Paid,712.48,712.48,,,,False,100740
+100300,2023-11-26,C0009,Accessories,Phone Case,18.67,3,Paid,"18,67 EUR",56.010000000000005,,,,False,100300
+100708,2023-12-06,C0003,Electronics,Tablet A,612.79,1,Paid,"612,79 EUR",612.79,,,,False,100708
+100950,2023-12-11,C0258,Electronics,NoiseCancel Headphones,200.27,1,Paid,"200,27 EUR",200.27,,,,False,100950
+100241,2023-11-24,C0065,Smart Home,NordPlug,32.73,1,Paid,32.73,32.73,,,,False,100241
+100200,2023-11-23,C0063,Electronics,Tablet A,714.86,1,Paid,714.86,714.86,,,,False,100200
+100046,2023-11-17,C0009,Electronics,TV Pro,1312.23,1,Paid,$1312.23,1312.23,,,,False,100046
+100713,2023-12-06,C0030,Smart Home,NordLock Pro,239.0,1,Paid,239,239.0,R000022,239.0,Processed,True,100713
+100588,2023-12-03,C0016,Accessories,Wireless Mouse,40.0,1,Paid,40,40.0,,,,False,100588
+100138,,C0001,Accessories,Wireless Mouse,59.52,1,Paid,"59,52 EUR",59.52,,,,False,100138
+101099,2023-12-14,C0008,Electronics,Laptop X,1431.88,1,Pending,1431.88,1431.88,,,,False,101099
+100534,2023-12-02,C0018,Accessories,Screen Protector,14.1,1,Paid,$14.10,14.1,,,,False,100534
+100661,2023-12-05,C0029,Smart Home,NordLock Pro,247.0,2,Paid,247,494.0,,,,False,100661
+100781,2023-12-07,C0003,Accessories,Charger,36.62,2,Paid,$36.62,73.24,,,,False,100781
+100665,2023-12-05,C0004,Accessories,Screen Protector,5.76,1,Paid,"5,76 EUR",5.76,,,,False,100665
+101120,2023-12-14,C0001,Smart Home,NordLock Pro,226.0,1,Paid,226,226.0,,,,False,101120
+100382,,C0147,Accessories,Charger,39.53,2,Paid,"39,53 EUR",79.06,,,,False,100382
+100642,2023-12-04,C0022,Accessories,Phone Case,19.39,3,Paid,"19,39 EUR",58.17,,,,False,100642
+101182,2023-11-30,C0303,Accessories,Wireless Mouse,23.0,1,Paid,23,23.0,,,,False,101182
+100449,2023-11-30,C0003,Smart Home,NordLock Pro,239.22,1,Paid,239.22,239.22,,,,False,100449
+100511,2023-12-01,C0001,Accessories,Laptop Sleeve,42.01,2,Paid,"42,01 EUR",84.02,,,,False,100511
+100424,2023-11-29,C0006,Accessories,USB-C Cable,8.8,1,Paid,"8,80 EUR",8.8,,,,False,100424
+100007,,C0003,Accessories,Phone Case,28.53,1,Paid,28.53,28.53,,,,False,100007
+100098,2023-11-19,C0019,Electronics,TV Pro,1266.38,1,Paid,$1266.38,1266.38,,,,False,100098
+100411,2023-11-29,C0065,Electronics,Tablet A,440.32,1,Pending,"440,32 EUR",440.32,,,,False,100411
+100159,2023-11-21,C0012,Electronics,Tablet A,394.06,1,Paid,"394,06 EUR",394.06,,,,False,100159
+100919,2023-12-10,C0001,Electronics,TV Pro,970.6,1,Paid,"970,60 EUR",970.6,,,,False,100919
+100653,2023-12-05,C0020,Accessories,Screen Protector,9.37,2,Paid,9.37,18.74,,,,False,100653
+100033,2023-11-16,C0007,Electronics,Tablet A,615.0,1,Paid,615,615.0,,,,False,100033
+100799,2023-12-08,C0011,Smart Home,NordPlug,24.63,1,Paid,"24,63 EUR",24.63,,,,False,100799
+100760,2023-12-07,C0002,Electronics,Tablet A,520.14,1,Paid,"520,14 EUR",520.14,,,,False,100760
+100522,2023-12-02,C0003,Accessories,Charger,39.36,1,Paid,"39,36 EUR",39.36,,,,False,100522
+100335,2023-11-27,C0040,Electronics,Smartphone Z,1004.81,1,Paid,1004.81,1004.81,,,,False,100335
+100491,,C0001,Accessories,Accessory Bundle,45.49,2,Paid,45.49,90.98,,,,False,100491
+100259,2023-11-24,C0013,Electronics,Smartphone Z,718.54,1,Paid,718.54,718.54,,,,False,100259
+100172,2023-11-22,C0007,Accessories,Laptop Sleeve,39.84,1,Paid,39.84,39.84,,,,False,100172
+101108,2023-12-14,C0024,Accessories,Laptop Sleeve,19.89,4,Pending,"19,89 EUR",79.56,,,,False,101108
+100548,2023-12-02,C0001,Electronics,TV Pro,1184.65,1,Paid,"1184,65 EUR",1184.65,,,,False,100548
+100237,2023-11-24,C0301,Accessories,Laptop Sleeve,38.99,1,Paid,38.99,38.99,,,,False,100237
+100385,2023-11-28,C0015,Accessories,Laptop Sleeve,24.0,3,Paid,"24,00 EUR",72.0,,,,False,100385
+100659,2023-12-05,C0008,Accessories,Charger,40.01,1,Paid,"40,01 EUR",40.01,,,,False,100659
+100024,2023-11-16,C0002,Accessories,Charger,25.01,1,Paid,"25,01 EUR",25.01,,,,False,100024
+100809,2023-12-08,C0158,Electronics,Laptop X,1730.99,1,Paid,"1 730,99 EUR",1730.99,,,,False,100809
+101012,2023-12-12,C0001,Electronics,Laptop X,1535.84,1,Failed,"1535,84 EUR",1535.84,,,,False,101012
+100885,,C0010,Electronics,TV Pro,947.14,1,Paid,"947,14 EUR",947.14,,,,False,100885
+100546,,C0079,Accessories,USB-C Cable,9.98,1,Paid,"9,98 EUR",9.98,,,,False,100546
+100641,,C0015,Accessories,Laptop Sleeve,33.86,3,Paid,33.86,101.58,,,,False,100641
+100478,2023-11-30,C0003,Electronics,TV Pro,1393.62,1,Paid,"1393,62 EUR",1393.62,,,,False,100478
+101178,2023-12-13,C0001,Accessories,Charger,46.12,2,Paid,46.12,92.24,,,,False,101178
+100680,2023-12-05,C0001,Electronics,Laptop X,1719.0,1,Paid,1719,1719.0,,,,False,100680
+100830,2023-12-08,C0016,Accessories,Laptop Sleeve,39.0,1,Paid,39,39.0,,,,False,100830
+100154,,C0014,Accessories,Accessory Bundle,46.0,1,Paid,46.00,46.0,,,,False,100154
+100123,2023-11-20,C0314,Accessories,Laptop Sleeve,33.17,1,Paid,"33,17 EUR",33.17,,,,False,100123
+100698,2023-12-06,C0001,Electronics,TV Pro,1205.0,1,Paid,1205,1205.0,,,,False,100698
+100121,,C0113,Smart Home,NordPlug,23.36,2,Paid,"23,36 EUR",46.72,,,,False,100121
+100904,,C0149,Electronics,TV Pro,1184.42,1,Paid,1184.42,1184.42,,,,False,100904
+100464,2023-11-30,C0001,Accessories,Laptop Sleeve,20.0,2,Paid,20,40.0,,,,False,100464
+101121,,C0067,Electronics,TV Pro,928.65,1,Paid,"928,65 EUR",928.65,,,,False,101121
+100628,2023-12-04,C0187,Accessories,Wireless Mouse,19.96,1,Paid,"19,96 EUR",19.96,,,,False,100628
+101075,2023-12-13,C0002,Smart Home,NordCam Mini,62.13,1,Paid,"62,13 EUR",62.13,,,,False,101075
+100985,2023-12-11,C0086,Electronics,Tablet A,783.57,1,Paid,"783,57 EUR",783.57,,,,False,100985
+100520,2023-12-02,C0021,Accessories,USB-C Cable,10.0,1,Paid,10.00,10.0,,,,False,100520
+100951,,C0054,Accessories,Accessory Bundle,96.87,2,Paid,"96,87 EUR",193.74,,,,False,100951
+100966,2023-12-11,C0035,Accessories,Phone Case,16.3,1,Paid,"16,30 EUR",16.3,,,,False,100966
+101177,2023-11-28,C0037,Electronics,Tablet A,556.99,1,Paid,"556,99 EUR",556.99,,,,False,101177
+100587,2023-12-03,C0001,Accessories,Screen Protector,10.14,2,Paid,$10.14,20.28,,,,False,100587
+101046,,C0273,Accessories,Charger,34.08,1,Paid,"34,08 EUR",34.08,,,,False,101046
+100787,2023-12-07,C0003,Electronics,NoiseCancel Headphones,273.02,1,Pending,"273,02 EUR",273.02,,,,False,100787
+100523,2023-12-02,C0025,Electronics,Smartphone Z,940.92,1,Paid,940.92,940.92,,,,False,100523
+100358,2023-11-28,C0001,Accessories,Wireless Mouse,56.52,1,Paid,56.52,56.52,,,,False,100358
+100949,,C0046,Smart Home,NordLock Pro,204.69,1,Paid,204.69,204.69,,,,False,100949
+101041,,C0002,Smart Home,NordLock Pro,219.45,1,Paid,219.45,219.45,,,,False,101041
+100151,2023-11-21,C0002,Electronics,Smartphone Z,752.21,1,Paid,"752,21 EUR",752.21,,,,False,100151
+100529,2023-12-02,C0017,Electronics,Tablet A,326.0,1,Paid,326,326.0,,,,False,100529
+100181,2023-11-22,C0001,Electronics,NoiseCancel Headphones,185.9,1,Pending,185.90,185.9,,,,False,100181
+100292,2023-11-25,C0082,Electronics,NoiseCancel Headphones,258.19,2,Paid,"258,19 EUR",516.38,,,,False,100292
+100650,2023-12-05,C0054,Smart Home,NordLock Pro,213.11,1,Paid,213.11,213.11,R000023,213.11,Processed,True,100650
+100867,2023-12-09,C0029,Smart Home,NordLock Pro,209.05,1,Paid,"209,05 EUR",209.05,,,,False,100867
+100175,2023-11-22,C0002,Accessories,Laptop Sleeve,27.74,1,Paid,"27,74 EUR",27.74,,,,False,100175
+100743,2023-12-07,C0097,Accessories,Laptop Sleeve,20.81,1,Paid,20.81,20.81,,,,False,100743
+100258,2023-11-24,C0099,Smart Home,NordLock Pro,214.74,1,Paid,"214,74 EUR",214.74,,,,False,100258
+100692,2023-12-06,C0206,Electronics,Laptop X,1379.55,1,Paid,"1 379,55 EUR",1379.55,,,,False,100692
+100862,2023-12-09,C0003,Accessories,USB-C Cable,17.87,1,Paid,"17,87 EUR",17.87,,,,False,100862
+100022,2023-11-16,C0003,Electronics,NoiseCancel Headphones,176.57,1,Paid,"176,57 EUR",176.57,,,,False,100022
+101013,2023-12-12,C0001,Accessories,USB-C Cable,13.0,3,Paid,13,39.0,,,,False,101013
+101149,,C0009,Smart Home,NordTherm,106.57,1,Failed,106.57,106.57,,,,False,101149
+100783,2023-12-07,C0211,Smart Home,NordLock Pro,183.6,1,Pending,"183,60 EUR",183.6,,,,False,100783
+100482,,C0007,Electronics,NoiseCancel Headphones,176.13,1,Paid,"176,13 EUR",176.13,,,,False,100482
+100475,2023-11-30,C0222,Electronics,NoiseCancel Headphones,254.73,1,Paid,"254,73 EUR",254.73,,,,False,100475
+100804,2023-12-08,C0006,Accessories,Laptop Sleeve,29.83,3,Paid,"29,83 EUR",89.49,,,,False,100804
+100119,2023-11-19,C0001,Accessories,Accessory Bundle,27.0,2,Paid,27,54.0,,,,False,100119
+100179,2023-11-22,C0004,Electronics,Laptop X,1755.32,2,Paid,1755.32,3510.64,,,,False,100179
+101159,2023-12-12,C0003,Electronics,NoiseCancel Headphones,308.13,1,Paid,"308,13 EUR",308.13,,,,False,101159
+100338,,C0003,Electronics,NoiseCancel Headphones,321.06,1,Paid,"321,06 EUR",321.06,,,,False,100338
+101019,,C0002,Accessories,Accessory Bundle,75.0,2,Paid,75,150.0,,,,False,101019
+100298,2023-11-26,C0006,Electronics,NoiseCancel Headphones,236.41,1,Paid,236.41,236.41,,,,False,100298
+101200,2023-12-11,C0024,Smart Home,NordLock Pro,206.0,1,Paid,206,206.0,,,,False,101200
+101118,2023-12-14,C0001,Accessories,Accessory Bundle,78.76,2,Paid,"78,76 EUR",157.52,,,,False,101118
+100110,2023-11-19,C0001,Electronics,Smartphone Z,1007.22,1,Paid,"1007,22 EUR",1007.22,,,,False,100110
+100414,2023-11-29,C0001,Accessories,Screen Protector,8.16,3,Paid,8.16,24.48,,,,False,100414
+101111,2023-12-14,C0002,Smart Home,NordLock Pro,227.0,1,Paid,227,227.0,,,,False,101111
+100543,,C0270,Smart Home,NordLock Pro,190.15,1,Paid,"190,15 EUR",190.15,,,,False,100543
+100888,2023-12-09,C0001,Electronics,Smartphone Z,897.04,1,Paid,"897,04 EUR",897.04,,,,False,100888
+100306,2023-11-26,C0012,Smart Home,NordCam Mini,75.0,2,Paid,75,150.0,,,,False,100306
+100968,2023-12-11,C0106,Electronics,Laptop X,1406.83,1,Paid,1406.83,1406.83,,,,False,100968
+100921,,C0002,Smart Home,NordPlug,16.05,1,Paid,16.05,16.05,,,,False,100921
+100021,2023-11-15,C0006,Smart Home,NordTherm,138.07,1,Paid,138.07,138.07,,,,False,100021
+100981,,C0014,Electronics,Tablet A,543.89,1,Paid,543.89,543.89,,,,False,100981
+100671,2023-12-05,C0010,Smart Home,NordLock Pro,228.29,1,Paid,$228.29,228.29,,,,False,100671
+101130,,C0002,Accessories,Laptop Sleeve,19.0,1,Paid,19,19.0,,,,False,101130
+100102,2023-11-19,C0010,Accessories,Laptop Sleeve,24.31,1,Paid,"24,31 EUR",24.31,,,,False,100102
+100140,2023-11-21,C0199,Smart Home,NordLock Pro,222.11,1,Paid,"222,11 EUR",222.11,R000024,222.11,Processed,True,100140
+100224,2023-11-24,C0001,Electronics,TV Pro,1442.67,1,Paid,"1 442,67 EUR",1442.67,,,,False,100224
+100922,,C0053,Accessories,Charger,35.94,3,Paid,35.94,107.82,,,,False,100922
+100553,2023-12-02,C0019,Smart Home,NordLock Pro,188.09,1,Paid,188.09,188.09,,,,False,100553
+100394,,C0016,Electronics,TV Pro,1256.68,1,Paid,"1256,68 EUR",1256.68,,,,False,100394
+100461,2023-11-30,C0076,Electronics,Smartphone Z,989.24,2,Paid,989.24,1978.48,,,,False,100461
+100856,2023-12-09,C0001,Accessories,Accessory Bundle,40.96,1,Paid,40.96,40.96,,,,False,100856
+100720,2023-12-06,C0002,Smart Home,NordLock Pro,208.0,1,Failed,208,208.0,,,,False,100720
+100206,2023-11-23,C0002,Electronics,Laptop X,1577.0,1,Paid,1577,1577.0,,,,False,100206
+100912,,C0001,Electronics,Tablet A,342.14,1,Paid,342.14,342.14,,,,False,100912
+100589,,C0320,Accessories,USB-C Cable,12.34,1,Paid,"12,34 EUR",12.34,,,,False,100589
+100038,2023-11-16,C0002,Accessories,Phone Case,12.88,2,Paid,$12.88,25.76,,,,False,100038
+101017,,C0002,Accessories,Laptop Sleeve,21.14,1,Failed,$21.14,21.14,,,,False,101017
+100361,,C0004,Smart Home,NordLock Pro,246.71,1,Paid,"246,71 EUR",246.71,,,,False,100361
+101069,2023-12-13,C0004,Accessories,Accessory Bundle,82.41,1,Paid,"82,41 EUR",82.41,,,,False,101069
+100574,2023-12-03,C0071,Electronics,Smartphone Z,819.94,1,Paid,819.94,819.94,,,,False,100574
+101089,2023-12-14,C0107,Electronics,TV Pro,1209.6,1,Paid,"1 209,60 EUR",1209.6,,,,False,101089
+100596,2023-12-04,C0158,Accessories,Charger,19.56,1,Paid,19.56,19.56,,,,False,100596
+100125,,C0001,Accessories,Accessory Bundle,52.5,2,Paid,"52,50 EUR",105.0,,,,False,100125
+100624,2023-12-04,C0001,Smart Home,NordCam Mini,91.0,1,Paid,91,91.0,,,,False,100624
+100396,,C0296,Accessories,Accessory Bundle,52.01,2,Paid,"52,01 EUR",104.02,,,,False,100396
+100897,,C0110,Smart Home,NordLock Pro,245.24,1,Paid,$245.24,245.24,,,,False,100897
+100185,,C0001,Smart Home,NordTherm,127.55,1,Paid,127.55,127.55,,,,False,100185
+100056,,C0014,Accessories,Charger,15.88,3,Paid,"15,88 EUR",47.64,,,,False,100056
+100882,2023-12-09,C0003,Electronics,TV Pro,1195.36,1,Paid,$1195.36,1195.36,,,,False,100882
+101027,2023-12-12,C0001,Smart Home,NordLock Pro,244.0,1,Paid,244,244.0,,,,False,101027
+101112,,C0001,Accessories,Laptop Sleeve,23.93,1,Paid,23.93,23.93,,,,False,101112
+100166,2023-11-22,C0203,Accessories,USB-C Cable,16.3,3,Paid,16.30,48.900000000000006,,,,False,100166
+101014,,C0291,Smart Home,NordLock Pro,200.0,2,Paid,200,400.0,,,,False,101014
+100116,2023-11-19,C0009,Electronics,Smartphone Z,1065.43,1,Paid,"1065,43 EUR",1065.43,,,,False,100116
+100311,2023-11-26,C0191,Electronics,NoiseCancel Headphones,318.0,1,Paid,318,318.0,,,,False,100311
+100909,2023-12-10,C0080,Electronics,TV Pro,1355.85,1,Paid,"1355,85 EUR",1355.85,,,,False,100909
+100476,2023-11-30,C0016,Smart Home,NordLock Pro,223.28,1,Paid,"223,28 EUR",223.28,,,,False,100476
+100421,2023-11-29,C0003,Accessories,Screen Protector,14.39,1,Paid,"14,39 EUR",14.39,,,,False,100421
+100199,,C0003,Electronics,NoiseCancel Headphones,234.0,1,Paid,234,234.0,,,,False,100199
+100555,2023-12-02,C0038,Electronics,NoiseCancel Headphones,246.91,1,Paid,"246,91 EUR",246.91,,,,False,100555
+101174,2023-11-29,C0008,Accessories,Screen Protector,8.41,3,Paid,8.41,25.23,R000025,25.23,Processed,True,101174
+100219,2023-11-23,C0249,Electronics,Smartphone Z,903.0,1,Paid,903,903.0,,,,False,100219
+100212,2023-11-23,C0014,Accessories,Screen Protector,6.11,2,Paid,6.11,12.22,,,,False,100212
+100635,,C0003,Electronics,Laptop X,1648.66,1,Paid,$1648.66,1648.66,,,,False,100635
+100840,2023-12-08,C0004,Accessories,Wireless Mouse,18.18,1,Paid,18.18,18.18,,,,False,100840
+100727,2023-12-06,C0050,Electronics,Laptop X,1588.34,1,Paid,1588.34,1588.34,R000026,1588.34,Processed,True,100727
+100055,2023-11-17,C0002,Accessories,Accessory Bundle,94.78,1,Pending,"94,78 EUR",94.78,,,,False,100055
+100532,,C0078,Smart Home,NordLock Pro,185.66,2,Failed,185.66,371.32,,,,False,100532
+100815,2023-12-08,C0282,Smart Home,NordLock Pro,210.2,1,Paid,210.20,210.2,R000027,210.2,Processed,True,100815
+100649,2023-12-05,C0300,Accessories,Phone Case,16.63,1,Paid,16.63,16.63,,,,False,100649
+100908,2023-12-10,C0021,Accessories,Phone Case,17.63,1,Paid,17.63,17.63,,,,False,100908
+100571,2023-12-03,C0023,Electronics,Tablet A,370.25,2,Paid,$370.25,740.5,,,,False,100571
+100927,2023-12-10,C0062,Accessories,Wireless Mouse,32.09,1,Paid,32.09,32.09,,,,False,100927
+100330,2023-11-27,C0006,Smart Home,NordLock Pro,180.97,1,Paid,$180.97,180.97,,,,False,100330
+100493,2023-12-01,C0260,Accessories,Charger,36.46,2,Paid,"36,46 EUR",72.92,,,,False,100493
+100691,,C0003,Electronics,Smartphone Z,901.62,1,Paid,901.62,901.62,,,,False,100691
+100751,,C0001,Accessories,Phone Case,13.03,1,Paid,"13,03 EUR",13.03,,,,False,100751
+100832,,C0051,Accessories,Accessory Bundle,40.78,1,Paid,40.78,40.78,,,,False,100832
+100148,2023-11-21,C0001,Electronics,Smartphone Z,935.86,1,Pending,935.86,935.86,,,,False,100148
+100255,2023-11-24,C0034,Electronics,NoiseCancel Headphones,264.94,1,Paid,"264,94 EUR",264.94,,,,False,100255
+100829,2023-12-08,C0013,Smart Home,NordLock Pro,209.14,1,Paid,"209,14 EUR",209.14,,,,False,100829
+100566,2023-12-03,C0064,Electronics,Laptop X,1695.77,1,Paid,1695.77,1695.77,,,,False,100566
+100393,2023-11-28,C0238,Electronics,TV Pro,1338.77,1,Paid,"1338,77 EUR",1338.77,,,,False,100393
+100836,2023-12-08,C0181,Smart Home,NordCam Mini,53.95,1,Paid,"53,95 EUR",53.95,,,,False,100836
+101051,2023-12-13,C0002,Electronics,Laptop X,1696.76,1,Paid,$1696.76,1696.76,,,,False,101051
+100231,,C0001,Electronics,NoiseCancel Headphones,182.17,2,Paid,"182,17 EUR",364.34,,,,False,100231
+100147,2023-11-21,C0006,Electronics,TV Pro,1399.86,1,Paid,1399.86,1399.86,,,,False,100147
+101153,2023-11-30,C0004,Electronics,NoiseCancel Headphones,316.19,1,Paid,"316,19 EUR",316.19,,,,False,101153
+100168,2023-11-22,C0021,Accessories,USB-C Cable,7.78,1,Paid,"7,78 EUR",7.78,,,,False,100168
+101185,2023-11-25,C0033,Electronics,Smartphone Z,948.32,1,Paid,948.32,948.32,,,,False,101185
+100902,2023-12-10,C0004,Electronics,Smartphone Z,1084.69,1,Paid,$1084.69,1084.69,,,,False,100902
+100599,2023-12-04,C0001,Electronics,NoiseCancel Headphones,308.58,1,Paid,$308.58,308.58,R000028,308.58,Processed,True,100599
+101055,2023-12-13,C0002,Smart Home,NordLock Pro,246.13,1,Paid,"246,13 EUR",246.13,,,,False,101055
+101011,,C0002,Electronics,TV Pro,1098.61,1,Paid,$1098.61,1098.61,,,,False,101011
+100557,2023-12-03,C0003,Electronics,NoiseCancel Headphones,186.46,1,Paid,186.46,186.46,R000029,186.46,Processed,True,100557
+100687,,C0006,Accessories,Laptop Sleeve,33.29,2,Paid,"33,29 EUR",66.58,,,,False,100687
+100302,,C0057,Smart Home,NordCam Mini,96.99,1,Failed,$96.99,96.99,,,,False,100302
+100400,,C0003,Accessories,Laptop Sleeve,36.68,2,Paid,36.68,73.36,,,,False,100400
+100664,,C0012,Accessories,Charger,47.42,1,Paid,$47.42,47.42,,,,False,100664
+100817,,C0002,Accessories,Phone Case,16.73,2,Paid,16.73,33.46,,,,False,100817
+100652,2023-12-05,C0011,Electronics,Tablet A,314.93,1,Paid,"314,93 EUR",314.93,,,,False,100652
+100163,2023-11-22,C0004,Accessories,Screen Protector,10.08,2,Paid,10.08,20.16,,,,False,100163
+100469,2023-11-30,C0001,Electronics,NoiseCancel Headphones,260.09,1,Paid,260.09,260.09,,,,False,100469
+100762,2023-12-07,C0009,Electronics,NoiseCancel Headphones,225.04,1,Paid,"225,04 EUR",225.04,,,,False,100762
+100598,2023-12-04,C0070,Accessories,Wireless Mouse,22.02,1,Paid,"22,02 EUR",22.02,R000030,0.0,Rejected,True,100598
+101044,,C0001,Smart Home,NordLock Pro,185.8,1,Paid,"185,80 EUR",185.8,,,,False,101044
+100348,,C0220,Accessories,Phone Case,31.01,4,Paid,"31,01 EUR",124.04,,,,False,100348
+100572,,C0002,Smart Home,NordLock Pro,192.26,1,Paid,"192,26 EUR",192.26,,,,False,100572
+100281,2023-11-25,C0017,Smart Home,NordCam Mini,91.1,1,Paid,"91,10 EUR",91.1,,,,False,100281
+100899,2023-12-10,C0001,Accessories,USB-C Cable,8.25,1,Paid,$8.25,8.25,,,,False,100899
+101070,,C0023,Smart Home,NordLock Pro,216.4,1,Paid,216.40,216.4,,,,False,101070
+100716,,C0036,Accessories,Charger,44.54,4,Paid,"44,54 EUR",178.16,,,,False,100716
+100010,2023-11-15,C0001,Accessories,Charger,32.57,3,Paid,"32,57 EUR",97.71000000000001,,,,False,100010
+100764,2023-12-07,C0006,Electronics,Smartphone Z,998.04,1,Paid,"998,04 EUR",998.04,,,,False,100764
+100271,2023-11-25,C0008,Electronics,Laptop X,1718.34,1,Paid,1718.34,1718.34,,,,False,100271
+100984,,C0124,Electronics,NoiseCancel Headphones,247.73,1,Paid,"247,73 EUR",247.73,,,,False,100984
+100495,2023-12-01,C0004,Electronics,Smartphone Z,795.93,1,Paid,$795.93,795.93,,,,False,100495
+101022,2023-12-12,C0076,Electronics,Tablet A,565.36,1,Paid,"565,36 EUR",565.36,,,,False,101022
+100286,2023-11-25,C0007,Electronics,Tablet A,732.66,1,Paid,732.66,732.66,,,,False,100286
+100542,2023-12-02,C0077,Accessories,Laptop Sleeve,41.1,1,Pending,"41,10 EUR",41.1,,,,False,100542
+100977,2023-12-11,C0017,Smart Home,NordLock Pro,183.0,1,Paid,183,183.0,,,,False,100977
+100445,2023-11-30,C0001,Accessories,Accessory Bundle,34.98,1,Paid,"34,98 EUR",34.98,,,,False,100445
+101180,,C0015,Accessories,Laptop Sleeve,33.86,3,Paid,33.86,101.58,,,,False,101180
+100933,2023-12-11,C0003,Accessories,Laptop Sleeve,41.18,3,Paid,41.18,123.53999999999999,,,,False,100933
+101073,2023-12-13,C0015,Smart Home,NordLock Pro,214.13,1,Paid,"214,13 EUR",214.13,,,,False,101073
+100100,2023-11-19,C0143,Accessories,Charger,21.14,1,Paid,21.14,21.14,,,,False,100100
+100847,2023-12-09,C0136,Accessories,Laptop Sleeve,43.74,1,Paid,43.74,43.74,,,,False,100847
+100496,2023-12-01,C0032,Electronics,NoiseCancel Headphones,282.0,1,Paid,282,282.0,,,,False,100496
+100433,2023-11-29,C0027,Electronics,NoiseCancel Headphones,306.26,1,Paid,306.26,306.26,,,,False,100433
+100143,,C0002,Accessories,USB-C Cable,7.06,1,Paid,7.06,7.06,,,,False,100143
+101134,2023-12-14,C0002,Smart Home,NordLock Pro,200.59,2,Paid,"200,59 EUR",401.18,,,,False,101134
+101197,2023-11-24,C0065,Smart Home,NordPlug,32.73,1,Paid,32.73,32.73,,,,False,101197
+100167,2023-11-22,C0001,Electronics,Tablet A,499.07,1,Paid,"499,07 EUR",499.07,,,,False,100167
+100162,2023-11-22,C0081,Electronics,TV Pro,1615.87,1,Paid,1615.87,1615.87,,,,False,100162
+100643,2023-12-04,C0005,Smart Home,NordLock Pro,244.97,1,Paid,"244,97 EUR",244.97,,,,False,100643
+100137,,C0001,Electronics,NoiseCancel Headphones,260.84,2,Paid,260.84,521.68,,,,False,100137
+100878,,C0001,Accessories,Laptop Sleeve,36.99,1,Paid,"36,99 EUR",36.99,,,,False,100878
+100017,2023-11-15,C0003,Accessories,Charger,26.91,1,Paid,"26,91 EUR",26.91,,,,False,100017
+100114,2023-11-19,C0148,Electronics,Tablet A,457.81,1,Paid,"457,81 EUR",457.81,,,,False,100114
+100008,,C0001,Accessories,Charger,36.45,3,Paid,36.45,109.35000000000001,,,,False,100008
+100196,2023-11-23,C0001,Electronics,Smartphone Z,1016.16,1,Paid,"1016,16 EUR",1016.16,,,,False,100196
+100866,2023-12-09,C0102,Electronics,NoiseCancel Headphones,233.49,1,Paid,"233,49 EUR",233.49,,,,False,100866
+100174,2023-11-22,C0001,Smart Home,NordLock Pro,215.47,1,Paid,"215,47 EUR",215.47,,,,False,100174
+100447,2023-11-30,C0001,Accessories,Accessory Bundle,60.0,1,Paid,60,60.0,,,,False,100447
+100101,2023-11-19,C0001,Accessories,Accessory Bundle,49.17,1,Paid,"49,17 EUR",49.17,,,,False,100101
+101092,,C0244,Smart Home,NordTherm,83.17,1,Paid,"83,17 EUR",83.17,,,,False,101092
+100580,,C0092,Accessories,Screen Protector,7.07,2,Paid,"7,07 EUR",14.14,,,,False,100580
+100474,,C0002,Accessories,Charger,17.37,2,Paid,"17,37 EUR",34.74,,,,False,100474
+100205,2023-11-23,C0024,Electronics,Laptop X,1339.22,1,Paid,1339.22,1339.22,,,,False,100205
+100581,2023-12-03,C0027,Electronics,NoiseCancel Headphones,348.89,2,Paid,"348,89 EUR",697.78,,,,False,100581
+100157,2023-11-21,C0027,Electronics,Smartphone Z,787.19,2,Paid,$787.19,1574.38,,,,False,100157
+100894,,C0002,Smart Home,NordLock Pro,221.02,1,Paid,"221,02 EUR",221.02,,,,False,100894
+101040,2023-12-12,C0015,Smart Home,NordLock Pro,195.56,1,Paid,"195,56 EUR",195.56,,,,False,101040
+100486,2023-12-01,C0007,Smart Home,NordLock Pro,237.0,2,Paid,237,474.0,,,,False,100486
+100645,2023-12-04,C0076,Smart Home,NordLock Pro,200.03,1,Paid,200.03,200.03,R000031,200.03,Processed,True,100645
+101140,,C0042,Smart Home,NordLock Pro,223.67,2,Paid,"223,67 EUR",447.34,,,,False,101140
+100712,2023-12-06,C0007,Accessories,Phone Case,16.5,3,Paid,"16,50 EUR",49.5,,,,False,100712
+100928,2023-12-10,C0002,Smart Home,NordCam Mini,59.35,1,Paid,59.35,59.35,,,,False,100928
+101006,2023-12-12,C0187,Electronics,Tablet A,661.51,1,Paid,661.51,661.51,,,,False,101006
+100004,2023-11-15,C0019,Accessories,Phone Case,36.72,1,Paid,36.72,36.72,R000032,36.72,Processed,True,100004
+100378,,C0229,Accessories,Charger,16.51,1,Paid,16.51,16.51,,,,False,100378
+101021,2023-12-12,C0016,Smart Home,NordLock Pro,182.28,1,Paid,"182,28 EUR",182.28,,,,False,101021
+100359,2023-11-28,C0029,Electronics,TV Pro,1552.56,1,Paid,1552.56,1552.56,,,,False,100359
+100429,,C0001,Accessories,Laptop Sleeve,26.0,1,Paid,26,26.0,,,,False,100429
+100277,2023-11-25,C0008,Electronics,NoiseCancel Headphones,172.79,1,Paid,$172.79,172.79,,,,False,100277
+100267,2023-11-25,C0182,Smart Home,NordLock Pro,220.58,1,Paid,220.58,220.58,,,,False,100267
+100860,2023-12-09,C0009,Accessories,USB-C Cable,7.49,1,Paid,"7,49 EUR",7.49,,,,False,100860
+100943,,C0115,Accessories,Charger,15.61,1,Paid,15.61,15.61,,,,False,100943
+100230,,C0003,Smart Home,NordPlug,30.79,1,Paid,"30,79 EUR",30.79,,,,False,100230
+101038,,C0002,Electronics,Laptop X,1674.1,1,Paid,"1674,10 EUR",1674.1,,,,False,101038
+100719,2023-12-06,C0007,Electronics,NoiseCancel Headphones,224.64,1,Paid,"224,64 EUR",224.64,,,,False,100719
+101009,2023-12-12,C0001,Electronics,NoiseCancel Headphones,255.44,1,Pending,"255,44 EUR",255.44,,,,False,101009
+100446,2023-11-30,C0026,Smart Home,NordLock Pro,219.4,1,Paid,"219,40 EUR",219.4,,,,False,100446
+100761,2023-12-07,C0120,Accessories,Charger,49.62,3,Paid,"49,62 EUR",148.85999999999999,,,,False,100761
+100374,2023-11-28,C0001,Electronics,Tablet A,798.57,1,Paid,798.57,798.57,R000033,798.57,Processed,True,100374
+100826,,C0001,Smart Home,NordLock Pro,188.48,1,Paid,$188.48,188.48,,,,False,100826
+100695,,C0260,Electronics,Laptop X,1595.69,1,Paid,"1595,69 EUR",1595.69,,,,False,100695
+100870,2023-12-09,C0005,Smart Home,NordLock Pro,180.98,1,Paid,"180,98 EUR",180.98,,,,False,100870
+100117,,C0001,Electronics,Laptop X,1769.87,1,Pending,1769.87,1769.87,,,,False,100117
+100223,2023-11-24,C0114,Accessories,Laptop Sleeve,15.24,1,Paid,$15.24,15.24,,,,False,100223
+100459,2023-11-30,C0004,Accessories,Phone Case,13.42,1,Paid,13.42,13.42,,,,False,100459
+100618,2023-12-04,C0218,Accessories,Wireless Mouse,24.87,2,Paid,24.87,49.74,,,,False,100618
+101193,2023-12-12,C0187,Electronics,Tablet A,661.51,1,Paid,661.51,661.51,R000034,11.14,Rejected,True,101193
+100201,2023-11-23,C0030,Accessories,Phone Case,36.25,1,Paid,"36,25 EUR",36.25,,,,False,100201
+100550,2023-12-02,C0016,Accessories,Wireless Mouse,40.97,1,Paid,40.97,40.97,,,,False,100550
+100654,2023-12-05,C0019,Electronics,Tablet A,466.0,1,Paid,466,466.0,,,,False,100654
+100947,,C0177,Electronics,Laptop X,1501.09,1,Paid,"1 501,09 EUR",1501.09,,,,False,100947
+100343,,C0060,Accessories,USB-C Cable,20.0,4,Paid,20,80.0,,,,False,100343
+101083,,C0024,Accessories,USB-C Cable,7.31,2,Paid,7.31,14.62,,,,False,101083
+100632,2023-12-04,C0021,Electronics,Tablet A,331.45,1,Paid,331.45,331.45,,,,False,100632
+100006,2023-11-15,C0065,Electronics,Tablet A,728.62,1,Paid,"728,62 EUR",728.62,,,,False,100006
+100109,,C0001,Electronics,NoiseCancel Headphones,174.17,1,Paid,"174,17 EUR",174.17,,,,False,100109
+100502,,C0038,Accessories,Accessory Bundle,55.24,3,Paid,55.24,165.72,,,,False,100502
+100392,2023-11-28,C0026,Accessories,Charger,28.59,1,Paid,"28,59 EUR",28.59,,,,False,100392
+100942,2023-12-11,C0018,Smart Home,NordLock Pro,228.75,1,Paid,"228,75 EUR",228.75,R000035,228.75,Processed,True,100942
+100518,2023-12-02,C0003,Smart Home,NordTherm,114.81,1,Paid,$114.81,114.81,,,,False,100518
+100480,2023-11-30,C0001,Electronics,Laptop X,1688.15,1,Paid,"1688,15 EUR",1688.15,,,,False,100480
+100800,,C0130,Electronics,NoiseCancel Headphones,218.36,1,Paid,"218,36 EUR",218.36,,,,False,100800
+100035,2023-11-16,C0103,Electronics,Laptop X,1462.0,1,Paid,1462,1462.0,,,,False,100035
+100920,2023-12-10,C0013,Electronics,Smartphone Z,1052.91,2,Paid,"1052,91 EUR",2105.82,,,,False,100920
+100009,,C0001,Electronics,NoiseCancel Headphones,250.52,1,Paid,"250,52 EUR",250.52,,,,False,100009
+100790,2023-12-07,C0041,Accessories,Laptop Sleeve,25.0,1,Paid,25,25.0,,,,False,100790
+100527,2023-12-02,C0028,Smart Home,NordLock Pro,219.22,1,Failed,"219,22 EUR",219.22,,,,False,100527
+100232,,C0252,Smart Home,NordLock Pro,249.0,1,Paid,249,249.0,,,,False,100232
+100320,,C0001,Accessories,Laptop Sleeve,41.3,2,Failed,$41.30,82.6,,,,False,100320
+100441,2023-11-30,C0303,Accessories,Wireless Mouse,23.0,1,Paid,23,23.0,,,,False,100441
+100526,,C0010,Smart Home,NordLock Pro,196.94,1,Paid,196.94,196.94,,,,False,100526
+100625,2023-12-04,C0001,Accessories,Accessory Bundle,75.73,1,Paid,"75,73 EUR",75.73,,,,False,100625
+100611,2023-12-04,C0024,Accessories,Phone Case,10.55,3,Paid,"10,55 EUR",31.650000000000002,,,,False,100611
+100073,2023-11-18,C0001,Smart Home,NordLock Pro,230.39,1,Paid,"230,39 EUR",230.39,,,,False,100073
+100349,,C0044,Electronics,NoiseCancel Headphones,157.01,2,Paid,"157,01 EUR",314.02,,,,False,100349
+100973,2023-12-11,C0001,Smart Home,NordLock Pro,186.97,1,Paid,$186.97,186.97,,,,False,100973
+100095,,C0028,Accessories,Phone Case,27.74,1,Paid,"27,74 EUR",27.74,,,,False,100095
+100544,2023-12-02,C0001,Accessories,USB-C Cable,15.85,4,Paid,15.85,63.4,,,,False,100544
+101169,2023-11-30,C0001,Accessories,Wireless Mouse,49.02,1,Paid,49.02,49.02,,,,False,101169
+100210,,C0002,Electronics,Tablet A,367.82,1,Paid,367.82,367.82,,,,False,100210
+100176,2023-11-22,C0007,Electronics,NoiseCancel Headphones,163.31,1,Failed,$163.31,163.31,,,,False,100176
+100481,2023-11-30,C0003,Accessories,Laptop Sleeve,22.0,1,Paid,22,22.0,,,,False,100481
+100282,,C0035,Electronics,NoiseCancel Headphones,176.84,1,Paid,"176,84 EUR",176.84,,,,False,100282
+100107,2023-11-19,C0001,Accessories,Accessory Bundle,62.22,1,Paid,$62.22,62.22,,,,False,100107
+101005,2023-12-12,C0003,Accessories,Wireless Mouse,53.67,1,Paid,"53,67 EUR",53.67,,,,False,101005
+100834,2023-12-08,C0001,Accessories,Charger,39.15,2,Paid,"39,15 EUR",78.3,,,,False,100834
+100252,2023-11-24,C0312,Accessories,Charger,26.0,1,Paid,26,26.0,,,,False,100252
+101166,2023-11-17,C0003,Electronics,Tablet A,336.05,2,Paid,336.05,672.1,,,,False,101166
+100390,2023-11-28,C0002,Accessories,Charger,30.55,2,Paid,30.55,61.1,,,,False,100390
+100929,2023-12-10,C0083,Accessories,Phone Case,22.44,1,Paid,$22.44,22.44,,,,False,100929
+100939,2023-12-11,C0001,Accessories,USB-C Cable,11.22,1,Paid,$11.22,11.22,,,,False,100939
+100328,2023-11-27,C0001,Accessories,Phone Case,10.0,3,Paid,10.00,30.0,,,,False,100328
+100969,2023-12-11,C0006,Accessories,Screen Protector,13.28,1,Paid,$13.28,13.28,,,,False,100969
+100013,,C0261,Accessories,Laptop Sleeve,33.9,2,Paid,$33.90,67.8,,,,False,100013
+101026,2023-12-12,C0001,Electronics,Smartphone Z,829.05,1,Paid,"829,05 EUR",829.05,,,,False,101026
+100669,,C0002,Smart Home,NordPlug,31.3,2,Paid,"31,30 EUR",62.6,,,,False,100669
+101074,,C0048,Smart Home,NordLock Pro,235.67,1,Paid,235.67,235.67,,,,False,101074
+100937,,C0076,Electronics,Smartphone Z,889.83,1,Paid,$889.83,889.83,,,,False,100937
+101076,2023-12-13,C0005,Smart Home,NordLock Pro,187.08,1,Paid,$187.08,187.08,,,,False,101076
+100934,2023-12-11,C0002,Accessories,Charger,38.56,1,Paid,"38,56 EUR",38.56,,,,False,100934
+100989,,C0040,Smart Home,NordLock Pro,185.28,2,Paid,185.28,370.56,,,,False,100989
+100214,,C0002,Smart Home,NordLock Pro,212.69,1,Paid,$212.69,212.69,,,,False,100214
+100217,2023-11-23,C0001,Electronics,Smartphone Z,706.71,2,Paid,"706,71 EUR",1413.42,,,,False,100217
+100917,2023-12-10,C0007,Electronics,TV Pro,1563.41,1,Paid,$1563.41,1563.41,,,,False,100917
+100614,2023-12-04,C0002,Accessories,Wireless Mouse,28.43,1,Paid,"28,43 EUR",28.43,,,,False,100614
+100823,2023-12-08,C0001,Smart Home,NordLock Pro,229.47,1,Paid,"229,47 EUR",229.47,,,,False,100823
+100423,,C0021,Accessories,Screen Protector,14.89,2,Paid,14.89,29.78,,,,False,100423
+100999,2023-12-12,C0052,Smart Home,NordLock Pro,207.41,1,Paid,"207,41 EUR",207.41,,,,False,100999
+100568,2023-12-03,C0083,Smart Home,NordCam Mini,63.87,1,Paid,63.87,63.87,,,,False,100568
+100422,,C0001,Electronics,Laptop X,1419.85,1,Paid,1419.85,1419.85,,,,False,100422
+100069,2023-11-17,C0006,Accessories,Phone Case,34.42,2,Paid,34.42,68.84,,,,False,100069
+100554,2023-12-02,C0003,Accessories,Accessory Bundle,84.79,4,Paid,"84,79 EUR",339.16,,,,False,100554
+100086,,C0001,Electronics,TV Pro,1344.25,1,Paid,"1344,25 EUR",1344.25,,,,False,100086
+100247,2023-11-24,C0005,Smart Home,NordLock Pro,229.97,1,Paid,229.97,229.97,,,,False,100247
+100467,,C0001,Electronics,Tablet A,359.78,1,Paid,"359,78 EUR",359.78,,,,False,100467
+100430,,C0099,Electronics,Smartphone Z,1003.81,2,Paid,1003.81,2007.62,,,,False,100430
+100418,2023-11-29,C0002,Electronics,Smartphone Z,741.1,1,Paid,$741.10,741.1,,,,False,100418
+100413,2023-11-29,C0094,Electronics,NoiseCancel Headphones,245.0,1,Paid,245,245.0,,,,False,100413
+100647,2023-12-05,C0071,Electronics,Smartphone Z,796.55,1,Paid,"796,55 EUR",796.55,,,,False,100647
+100197,,C0001,Electronics,Tablet A,308.88,1,Paid,"308,88 EUR",308.88,,,,False,100197
+100226,2023-11-24,C0002,Electronics,TV Pro,1686.65,1,Paid,1686.65,1686.65,,,,False,100226
+100729,,C0003,Accessories,Charger,21.85,2,Paid,$21.85,43.7,,,,False,100729
+100285,2023-11-25,C0020,Electronics,TV Pro,1544.21,1,Paid,"1544,21 EUR",1544.21,,,,False,100285
+100660,2023-12-05,C0014,Smart Home,NordCam Mini,89.26,2,Paid,$89.26,178.52,,,,False,100660
+100879,,C0030,Smart Home,NordLock Pro,202.78,1,Paid,$202.78,202.78,,,,False,100879
+100112,2023-11-19,C0042,Smart Home,NordLock Pro,194.0,1,Paid,194,194.0,,,,False,100112
+100545,2023-12-02,C0032,Electronics,Laptop X,1364.71,1,Paid,"1364,71 EUR",1364.71,,,,False,100545
+101123,2023-12-14,C0002,Electronics,TV Pro,1327.0,1,Pending,1327,1327.0,,,,False,101123
+100993,2023-12-12,C0003,Electronics,Tablet A,654.25,1,Paid,654.25,654.25,,,,False,100993
+100685,,C0034,Electronics,TV Pro,1683.74,1,Paid,"1683,74 EUR",1683.74,,,,False,100685
+100818,2023-12-08,C0033,Electronics,Smartphone Z,900.82,1,Paid,900.82,900.82,,,,False,100818
+100381,2023-11-28,C0073,Electronics,Tablet A,565.48,1,Paid,"565,48 EUR",565.48,,,,False,100381
+100500,2023-12-01,C0002,Smart Home,NordLock Pro,214.0,1,Paid,214,214.0,,,,False,100500
+101042,,C0001,Smart Home,NordLock Pro,245.35,1,Paid,"245,35 EUR",245.35,,,,False,101042
+100926,2023-12-10,C0229,Smart Home,NordTherm,126.44,1,Paid,$126.44,126.44,,,,False,100926
+100780,2023-12-07,C0003,Accessories,Laptop Sleeve,36.14,2,Paid,"36,14 EUR",72.28,,,,False,100780
+100291,2023-11-25,C0003,Electronics,Smartphone Z,1056.7,1,Paid,1056.70,1056.7,,,,False,100291
+100389,2023-11-28,C0001,Smart Home,NordLock Pro,210.88,1,Paid,210.88,210.88,,,,False,100389
+100360,2023-11-28,C0001,Electronics,TV Pro,1020.44,1,Paid,1020.44,1020.44,,,,False,100360
+100407,2023-11-29,C0001,Electronics,Laptop X,1506.44,1,Paid,$1506.44,1506.44,,,,False,100407
+100365,2023-11-28,C0023,Electronics,TV Pro,1015.17,1,Paid,"1015,17 EUR",1015.17,R000036,1015.17,Processed,True,100365
+100525,,C0001,Electronics,Smartphone Z,899.0,1,Paid,899,899.0,,,,False,100525
+100575,2023-12-03,C0203,Electronics,TV Pro,1308.91,1,Paid,1308.91,1308.91,,,,False,100575
+100683,2023-12-05,C0187,Accessories,Accessory Bundle,87.5,1,Pending,"87,50 EUR",87.5,,,,False,100683
+101033,2023-12-12,C0002,Smart Home,NordLock Pro,208.0,2,Paid,208,416.0,R000037,416.0,Processed,True,101033
+100694,2023-12-06,C0002,Electronics,Tablet A,362.0,1,Paid,"362,00 EUR",362.0,,,,False,100694
+100705,,C0083,Smart Home,NordLock Pro,203.62,1,Paid,$203.62,203.62,,,,False,100705
+100702,2023-12-06,C0149,Electronics,NoiseCancel Headphones,203.0,1,Paid,203,203.0,,,,False,100702
+100113,2023-11-19,C0003,Accessories,Laptop Sleeve,36.03,2,Paid,36.03,72.06,,,,False,100113
+100103,,C0005,Electronics,Tablet A,647.19,1,Paid,647.19,647.19,,,,False,100103
+100415,2023-11-29,C0015,Electronics,NoiseCancel Headphones,327.37,1,Pending,327.37,327.37,,,,False,100415
+100590,2023-12-03,C0003,Electronics,Laptop X,1488.81,1,Paid,"1488,81 EUR",1488.81,,,,False,100590
+100191,2023-11-23,C0062,Electronics,Tablet A,382.77,1,Paid,"382,77 EUR",382.77,,,,False,100191
+101137,2023-12-14,C0014,Electronics,Laptop X,1653.81,1,Paid,"1653,81 EUR",1653.81,,,,False,101137
+100957,2023-12-11,C0007,Accessories,Accessory Bundle,44.45,1,Paid,"44,45 EUR",44.45,,,,False,100957
+100741,2023-12-07,C0015,Electronics,NoiseCancel Headphones,163.13,1,Paid,$163.13,163.13,,,,False,100741
+100053,2023-11-17,C0003,Electronics,NoiseCancel Headphones,266.47,1,Paid,"266,47 EUR",266.47,,,,False,100053
+100029,,C0011,Accessories,Screen Protector,8.6,1,Paid,"8,60 EUR",8.6,,,,False,100029
+100066,2023-11-17,C0048,Electronics,Laptop X,1460.0,1,Paid,1460,1460.0,,,,False,100066
+100875,2023-12-09,C0016,Electronics,Tablet A,496.6,1,Paid,"496,60 EUR",496.6,,,,False,100875
+100246,2023-11-24,C0017,Accessories,Phone Case,34.84,1,Paid,"34,84 EUR",34.84,,,,False,100246
+100803,2023-12-08,C0241,Electronics,Tablet A,474.94,1,Paid,474.94,474.94,,,,False,100803
+101078,,C0006,Accessories,Charger,25.23,1,Paid,"25,23 EUR",25.23,,,,False,101078
+101127,,C0001,Accessories,Phone Case,24.22,3,Paid,"24,22 EUR",72.66,,,,False,101127
+100844,2023-12-08,C0067,Electronics,TV Pro,1183.75,1,Paid,1183.75,1183.75,,,,False,100844
+100595,2023-12-03,C0023,Electronics,NoiseCancel Headphones,265.61,1,Paid,$265.61,265.61,,,,False,100595
+100309,2023-11-26,C0002,Accessories,Wireless Mouse,54.66,4,Paid,"54,66 EUR",218.64,,,,False,100309
+100903,2023-12-10,C0001,Smart Home,NordLock Pro,228.51,1,Paid,228.51,228.51,,,,False,100903
+100387,,C0001,Accessories,Phone Case,39.44,2,Paid,"39,44 EUR",78.88,,,,False,100387
+100872,,C0003,Electronics,Tablet A,696.0,1,Paid,696,696.0,,,,False,100872
+100355,2023-11-28,C0001,Electronics,Smartphone Z,917.35,2,Paid,917.35,1834.7,,,,False,100355
+101023,2023-12-12,C0001,Accessories,Charger,18.52,1,Paid,18.52,18.52,,,,False,101023
+100160,2023-11-21,C0001,Accessories,Screen Protector,13.38,1,Paid,13.38,13.38,,,,False,100160
+100187,2023-11-22,C0245,Accessories,USB-C Cable,7.37,3,Paid,"7,37 EUR",22.11,,,,False,100187
+100245,2023-11-24,C0041,Electronics,Laptop X,1469.0,1,Paid,1469,1469.0,,,,False,100245
+101056,2023-12-13,C0009,Electronics,Laptop X,1727.39,1,Paid,"1 727,39 EUR",1727.39,,,,False,101056
+100076,2023-11-18,C0007,Electronics,Laptop X,1388.82,1,Paid,1388.82,1388.82,,,,False,100076
+100158,,C0228,Smart Home,NordCam Mini,93.0,1,Paid,93,93.0,,,,False,100158
+100127,,C0064,Accessories,Charger,21.16,1,Paid,"21,16 EUR",21.16,,,,False,100127
+100745,,C0004,Accessories,Screen Protector,10.85,2,Paid,10.85,21.7,,,,False,100745
+100724,,C0002,Electronics,NoiseCancel Headphones,172.37,1,Paid,"172,37 EUR",172.37,,,,False,100724
+100323,2023-11-27,C0006,Accessories,Charger,34.9,1,Paid,$34.90,34.9,,,,False,100323
+100874,2023-12-09,C0001,Electronics,Laptop X,1451.05,1,Paid,"1451,05 EUR",1451.05,,,,False,100874
+101054,2023-12-13,C0114,Electronics,Laptop X,1363.58,1,Paid,1363.58,1363.58,,,,False,101054
+100805,,C0060,Electronics,TV Pro,1323.1,1,Paid,1323.10,1323.1,,,,False,100805
+100213,2023-11-23,C0135,Electronics,Tablet A,522.41,1,Paid,522.41,522.41,,,,False,100213
+100778,,C0001,Accessories,Laptop Sleeve,27.03,2,Paid,"27,03 EUR",54.06,,,,False,100778
+100104,2023-11-19,C0004,Electronics,Laptop X,1568.65,1,Paid,1568.65,1568.65,,,,False,100104
+100754,2023-12-07,C0006,Accessories,Charger,30.68,2,Paid,"30,68 EUR",61.36,,,,False,100754
+101110,2023-12-14,C0001,Electronics,Tablet A,386.48,1,Paid,386.48,386.48,,,,False,101110
+100960,2023-12-11,C0001,Electronics,TV Pro,969.19,1,Paid,$969.19,969.19,,,,False,100960
+100846,2023-12-09,C0054,Accessories,Laptop Sleeve,41.46,3,Paid,"41,46 EUR",124.38,,,,False,100846
+101194,,C0042,Electronics,TV Pro,1610.06,1,Paid,1610.06,1610.06,,,,False,101194
+100521,,C0002,Smart Home,NordPlug,16.97,1,Paid,"16,97 EUR",16.97,,,,False,100521
+101136,2023-12-14,C0007,Electronics,Smartphone Z,1070.71,2,Paid,"1070,71 EUR",2141.42,,,,False,101136
+100771,,C0030,Accessories,Laptop Sleeve,20.44,2,Paid,20.44,40.88,,,,False,100771
+100229,2023-11-24,C0002,Accessories,Phone Case,10.91,2,Paid,"10,91 EUR",21.82,,,,False,100229
+100750,2023-12-07,C0003,Smart Home,NordLock Pro,190.45,2,Paid,"190,45 EUR",380.9,R000038,380.9,Processed,True,100750
+100274,,C0012,Electronics,Laptop X,1700.98,1,Paid,"1 700,98 EUR",1700.98,,,,False,100274
+100876,2023-12-09,C0007,Accessories,USB-C Cable,16.85,3,Paid,16.85,50.550000000000004,,,,False,100876
+100183,,C0094,Smart Home,NordLock Pro,221.01,1,Paid,$221.01,221.01,,,,False,100183
+100975,,C0001,Smart Home,NordLock Pro,187.04,1,Failed,"187,04 EUR",187.04,,,,False,100975
+101016,2023-12-12,C0001,Electronics,TV Pro,1462.11,1,Paid,1462.11,1462.11,,,,False,101016
+100198,2023-11-23,C0156,Electronics,NoiseCancel Headphones,296.85,1,Paid,"296,85 EUR",296.85,,,,False,100198
+100794,,C0038,Electronics,Tablet A,588.66,1,Paid,$588.66,588.66,,,,False,100794
+100670,2023-12-05,C0024,Electronics,NoiseCancel Headphones,250.75,1,Paid,250.75,250.75,,,,False,100670
+100463,2023-11-30,C0013,Accessories,USB-C Cable,8.39,1,Paid,"8,39 EUR",8.39,,,,False,100463
+100452,,C0072,Electronics,Smartphone Z,983.68,1,Paid,983.68,983.68,,,,False,100452
+100090,,C0003,Electronics,Smartphone Z,717.75,1,Paid,"717,75 EUR",717.75,,,,False,100090
+101139,,C0044,Electronics,NoiseCancel Headphones,157.01,2,Paid,"157,01 EUR",314.02,,,,False,101139
+101096,,C0086,Smart Home,NordCam Mini,85.43,1,Paid,"85,43 EUR",85.43,,,,False,101096
+100487,2023-12-01,C0240,Accessories,Accessory Bundle,27.89,1,Paid,"27,89 EUR",27.89,R000039,27.89,Processed,True,100487
+100051,2023-11-17,C0006,Electronics,Tablet A,740.0,1,Paid,"740,00 EUR",740.0,,,,False,100051
+100700,2023-12-06,C0001,Electronics,Tablet A,549.96,1,Failed,549.96,549.96,,,,False,100700
+100854,2023-12-09,C0084,Accessories,Wireless Mouse,26.0,1,Paid,26,26.0,,,,False,100854
+100416,2023-11-29,C0125,Accessories,Laptop Sleeve,39.4,3,Paid,39.40,118.19999999999999,,,,False,100416
+100677,,C0207,Electronics,Smartphone Z,735.52,1,Paid,"735,52 EUR",735.52,,,,False,100677
+100367,,C0016,Electronics,Tablet A,740.02,1,Paid,"740,02 EUR",740.02,,,,False,100367
+100535,,C0001,Smart Home,NordLock Pro,220.39,1,Paid,"220,39 EUR",220.39,,,,False,100535
+100831,,C0042,Electronics,Laptop X,1620.72,1,Paid,1620.72,1620.72,,,,False,100831
+100235,2023-11-24,C0002,Electronics,Tablet A,386.12,1,Paid,386.12,386.12,,,,False,100235
+100490,,C0001,Accessories,Laptop Sleeve,34.29,1,Paid,34.29,34.29,,,,False,100490
+100681,2023-12-05,C0002,Electronics,Laptop X,1495.01,1,Paid,$1495.01,1495.01,,,,False,100681
+101007,2023-12-12,C0008,Electronics,Tablet A,332.54,1,Paid,"332,54 EUR",332.54,,,,False,101007
+100868,2023-12-09,C0002,Smart Home,NordLock Pro,187.0,2,Paid,187,374.0,R000040,374.0,Processed,True,100868
+100582,2023-12-03,C0257,Electronics,Laptop X,1783.31,1,Failed,1783.31,1783.31,,,,False,100582
+100402,2023-11-29,C0022,Electronics,Laptop X,1456.95,2,Paid,1456.95,2913.9,,,,False,100402
+100699,,C0057,Accessories,Screen Protector,6.05,1,Paid,"6,05 EUR",6.05,,,,False,100699
+100738,,C0138,Accessories,Charger,34.63,1,Paid,"34,63 EUR",34.63,,,,False,100738
+100439,2023-11-30,C0001,Smart Home,NordLock Pro,216.05,1,Paid,"216,05 EUR",216.05,,,,False,100439
+100528,,C0239,Accessories,Wireless Mouse,33.63,2,Paid,"33,63 EUR",67.26,,,,False,100528
+100995,,C0041,Accessories,Accessory Bundle,96.03,3,Paid,"96,03 EUR",288.09000000000003,,,,False,100995
+100369,,C0006,Electronics,Laptop X,1403.95,1,Paid,1403.95,1403.95,,,,False,100369
+100877,2023-12-09,C0002,Smart Home,NordLock Pro,218.56,1,Paid,"218,56 EUR",218.56,,,,False,100877
+100718,2023-12-06,C0109,Smart Home,NordLock Pro,195.57,1,Failed,$195.57,195.57,,,,False,100718
+100864,2023-12-09,C0001,Accessories,Laptop Sleeve,23.0,1,Paid,23,23.0,,,,False,100864
+100152,,C0056,Accessories,Laptop Sleeve,19.03,1,Paid,$19.03,19.03,,,,False,100152
+101171,,C0009,Smart Home,NordTherm,106.57,1,Failed,106.57,106.57,,,,False,101171
+100133,,C0001,Accessories,USB-C Cable,18.72,3,Paid,$18.72,56.16,,,,False,100133
+100739,2023-12-07,C0061,Electronics,Smartphone Z,1073.23,1,Paid,$1073.23,1073.23,,,,False,100739
+100030,2023-11-16,C0027,Accessories,USB-C Cable,7.17,2,Paid,$7.17,14.34,,,,False,100030
+100640,2023-12-04,C0257,Smart Home,NordLock Pro,224.35,1,Paid,"224,35 EUR",224.35,,,,False,100640
+100941,,C0004,Accessories,USB-C Cable,16.0,1,Paid,16,16.0,,,,False,100941
+100239,2023-11-24,C0126,Accessories,USB-C Cable,9.1,1,Paid,"9,10 EUR",9.1,,,,False,100239
+100674,2023-12-05,C0002,Electronics,Laptop X,1614.66,1,Paid,"1614,66 EUR",1614.66,,,,False,100674
+101170,2023-11-17,C0157,Electronics,Tablet A,479.0,1,Paid,479,479.0,,,,False,101170
+100774,2023-12-07,C0058,Smart Home,NordLock Pro,248.12,1,Paid,248.12,248.12,,,,False,100774
+101010,2023-12-12,C0016,Accessories,Laptop Sleeve,15.7,3,Paid,15.70,47.099999999999994,,,,False,101010
+100324,2023-11-27,C0002,Accessories,Screen Protector,12.57,4,Paid,12.57,50.28,,,,False,100324
+100629,,C0002,Smart Home,NordTherm,117.11,1,Paid,"117,11 EUR",117.11,,,,False,100629
+101144,2023-12-03,C0012,Accessories,Wireless Mouse,51.21,1,Pending,"51,21 EUR",51.21,,,,False,101144
+100855,2023-12-09,C0005,Electronics,NoiseCancel Headphones,190.71,1,Paid,190.71,190.71,,,,False,100855
+100770,,C0001,Accessories,Phone Case,27.76,1,Paid,27.76,27.76,,,,False,100770
+100746,2023-12-07,C0198,Smart Home,NordLock Pro,235.6,1,Paid,"235,60 EUR",235.6,,,,False,100746
+101165,2023-12-11,C0002,Accessories,Charger,38.56,1,Paid,"38,56 EUR",38.56,R000041,10.75,Rejected,True,101165
+101138,2023-11-28,C0237,Smart Home,NordLock Pro,208.61,2,Paid,$208.61,417.22,,,,False,101138
+100380,,C0031,Electronics,TV Pro,1095.55,1,Paid,$1095.55,1095.55,,,,False,100380
+100559,,C0001,Accessories,Wireless Mouse,35.34,3,Paid,35.34,106.02000000000001,,,,False,100559
+100516,2023-12-02,C0003,Accessories,Screen Protector,12.0,2,Paid,12,24.0,,,,False,100516
+100881,2023-12-09,C0267,Smart Home,NordLock Pro,228.02,1,Paid,"228,02 EUR",228.02,,,,False,100881
+100952,,C0001,Accessories,USB-C Cable,13.8,2,Paid,$13.80,27.6,,,,False,100952
+101008,,C0004,Smart Home,NordLock Pro,242.09,1,Paid,242.09,242.09,,,,False,101008
+100748,2023-12-07,C0002,Accessories,Accessory Bundle,84.53,1,Paid,$84.53,84.53,,,,False,100748
+100031,,C0001,Accessories,Charger,44.8,1,Failed,"44,80 EUR",44.8,,,,False,100031
+100667,2023-12-05,C0001,Accessories,Laptop Sleeve,26.6,1,Paid,"26,60 EUR",26.6,,,,False,100667
+101186,2023-12-12,C0001,Accessories,USB-C Cable,13.0,3,Paid,13,39.0,,,,False,101186
+100351,2023-11-27,C0002,Electronics,Laptop X,1494.48,1,Paid,$1494.48,1494.48,,,,False,100351
+101172,,C0094,Smart Home,NordLock Pro,221.01,1,Paid,$221.01,221.01,,,,False,101172
+101036,2023-12-12,C0035,Accessories,Laptop Sleeve,28.0,1,Paid,28,28.0,,,,False,101036
+100792,2023-12-07,C0003,Smart Home,NordLock Pro,246.21,1,Paid,$246.21,246.21,,,,False,100792
+100052,,C0003,Accessories,Screen Protector,12.69,1,Paid,12.69,12.69,,,,False,100052
+100508,2023-12-01,C0001,Smart Home,NordLock Pro,225.99,2,Pending,$225.99,451.98,,,,False,100508
+100037,2023-11-16,C0055,Smart Home,NordLock Pro,222.22,1,Paid,"222,22 EUR",222.22,,,,False,100037
+100610,2023-12-04,C0004,Smart Home,NordPlug,32.97,2,Paid,"32,97 EUR",65.94,,,,False,100610
+100079,,C0011,Accessories,Laptop Sleeve,44.0,1,Paid,44,44.0,,,,False,100079
+100014,2023-11-15,C0115,Accessories,Charger,19.07,1,Paid,19.07,19.07,,,,False,100014
+100676,2023-12-05,C0025,Electronics,NoiseCancel Headphones,247.0,1,Failed,247,247.0,,,,False,100676
+100059,2023-11-17,C0157,Electronics,Tablet A,479.0,1,Paid,479,479.0,,,,False,100059
+100576,,C0023,Electronics,Smartphone Z,976.35,1,Paid,976.35,976.35,,,,False,100576
+100234,2023-11-24,C0003,Electronics,Tablet A,525.74,1,Paid,"525,74 EUR",525.74,,,,False,100234
+100744,2023-12-07,C0001,Smart Home,NordCam Mini,58.18,1,Failed,"58,18 EUR",58.18,,,,False,100744
+100479,2023-11-30,C0003,Accessories,Accessory Bundle,92.28,1,Paid,$92.28,92.28,,,,False,100479
+101000,,C0009,Smart Home,NordLock Pro,191.58,1,Pending,"191,58 EUR",191.58,,,,False,101000
+100194,2023-11-23,C0055,Electronics,TV Pro,965.81,1,Pending,"965,81 EUR",965.81,,,,False,100194
+100405,2023-11-29,C0204,Accessories,Phone Case,24.0,1,Paid,24,24.0,,,,False,100405
+100884,,C0009,Electronics,TV Pro,1041.39,1,Paid,1041.39,1041.39,,,,False,100884
+100488,2023-12-01,C0003,Smart Home,NordTherm,109.04,1,Paid,"109,04 EUR",109.04,,,,False,100488
+100472,2023-11-30,C0009,Accessories,Phone Case,26.0,1,Paid,26,26.0,,,,False,100472
+100257,2023-11-24,C0013,Accessories,Accessory Bundle,40.65,3,Paid,40.65,121.94999999999999,,,,False,100257
+100895,2023-12-10,C0014,Electronics,Laptop X,1779.0,1,Paid,1779,1779.0,,,,False,100895
+101091,2023-12-14,C0001,Electronics,NoiseCancel Headphones,158.87,1,Paid,$158.87,158.87,,,,False,101091
+100139,,C0198,Electronics,Smartphone Z,798.87,1,Paid,798.87,798.87,,,,False,100139
+100492,,C0025,Electronics,TV Pro,1384.66,1,Paid,1384.66,1384.66,,,,False,100492
+100579,2023-12-03,C0045,Accessories,Accessory Bundle,86.12,2,Paid,86.12,172.24,,,,False,100579
+100707,2023-12-06,C0029,Accessories,Wireless Mouse,41.44,1,Paid,41.44,41.44,,,,False,100707
+100207,2023-11-23,C0244,Electronics,Laptop X,1442.2,1,Paid,"1 442,20 EUR",1442.2,,,,False,100207
+100849,,C0026,Accessories,Laptop Sleeve,17.69,1,Paid,"17,69 EUR",17.69,,,,False,100849
+101179,2023-11-22,C0245,Accessories,USB-C Cable,7.37,3,Paid,"7,37 EUR",22.11,,,,False,101179
+100001,,C0001,Accessories,Phone Case,13.56,2,Paid,$13.56,27.12,,,,False,100001
+100227,2023-11-24,C0015,Accessories,Screen Protector,13.01,3,Paid,"13,01 EUR",39.03,,,,False,100227
+100250,2023-11-24,C0057,Smart Home,NordLock Pro,203.53,1,Paid,203.53,203.53,,,,False,100250
+100890,2023-12-09,C0001,Smart Home,NordPlug,31.47,1,Paid,"31,47 EUR",31.47,,,,False,100890
+100706,2023-12-06,C0010,Smart Home,NordLock Pro,181.27,1,Paid,$181.27,181.27,,,,False,100706
+100980,,C0145,Accessories,Screen Protector,5.13,4,Paid,"5,13 EUR",20.52,,,,False,100980
+101030,,C0005,Electronics,Laptop X,1456.47,1,Paid,"1456,47 EUR",1456.47,,,,False,101030
+100284,2023-11-25,C0001,Electronics,Tablet A,671.18,1,Paid,$671.18,671.18,,,,False,100284
+100314,2023-11-26,C0004,Smart Home,NordCam Mini,87.73,1,Paid,$87.73,87.73,,,,False,100314
+100597,2023-12-04,C0176,Accessories,Phone Case,36.31,1,Paid,36.31,36.31,,,,False,100597
+100060,,C0048,Accessories,Phone Case,31.47,2,Paid,31.47,62.94,,,,False,100060
+100048,2023-11-17,C0068,Electronics,Laptop X,1571.0,1,Pending,1571,1571.0,,,,False,100048
+101122,2023-12-14,C0082,Electronics,Smartphone Z,700.68,1,Pending,"700,68 EUR",700.68,,,,False,101122
+101080,,C0158,Accessories,Accessory Bundle,61.58,1,Paid,61.58,61.58,,,,False,101080
+100987,,C0028,Smart Home,NordLock Pro,188.0,1,Paid,188,188.0,,,,False,100987
+100970,2023-12-11,C0001,Electronics,NoiseCancel Headphones,164.02,1,Paid,164.02,164.02,,,,False,100970
+101157,2023-12-10,C0224,Accessories,Accessory Bundle,47.39,1,Paid,47.39,47.39,,,,False,101157
+101145,2023-11-30,C0008,Electronics,Tablet A,355.2,1,Paid,$355.20,355.2,,,,False,101145
+100759,2023-12-07,C0004,Electronics,Smartphone Z,1086.15,2,Paid,$1086.15,2172.3,,,,False,100759
+100979,,C0003,Accessories,Phone Case,13.89,1,Paid,13.89,13.89,,,,False,100979
+101113,,C0074,Electronics,Laptop X,1396.43,1,Paid,"1 396,43 EUR",1396.43,,,,False,101113
+100313,2023-11-26,C0003,Electronics,Smartphone Z,955.3,1,Paid,955.30,955.3,,,,False,100313
+100092,,C0001,Electronics,TV Pro,1264.2,1,Paid,$1264.20,1264.2,,,,False,100092
+100722,2023-12-06,C0007,Accessories,USB-C Cable,12.52,4,Paid,12.52,50.08,,,,False,100722
+100735,2023-12-06,C0001,Electronics,NoiseCancel Headphones,206.95,1,Paid,"206,95 EUR",206.95,,,,False,100735
+100812,2023-12-08,C0006,Electronics,Tablet A,470.11,2,Paid,$470.11,940.22,R000042,940.22,Processed,True,100812
+100460,2023-11-30,C0002,Electronics,Smartphone Z,1062.04,1,Paid,"1 062,04 EUR",1062.04,,,,False,100460
+101125,2023-12-14,C0023,Smart Home,NordLock Pro,226.29,1,Paid,226.29,226.29,,,,False,101125
+100850,2023-12-09,C0005,Accessories,Screen Protector,6.8,2,Paid,"6,80 EUR",13.6,,,,False,100850
+100384,2023-11-28,C0051,Electronics,Tablet A,770.0,1,Paid,770,770.0,,,,False,100384
+100018,2023-11-15,C0009,Accessories,Wireless Mouse,57.97,1,Paid,57.97,57.97,,,,False,100018
+100956,,C0014,Electronics,Tablet A,743.7,1,Paid,"743,70 EUR",743.7,,,,False,100956
+101077,2023-12-13,C0001,Accessories,Charger,46.12,2,Paid,46.12,92.24,,,,False,101077
+101067,,C0003,Accessories,Charger,26.56,4,Paid,$26.56,106.24,,,,False,101067
+100988,2023-12-11,C0001,Electronics,Smartphone Z,883.0,1,Paid,883,883.0,,,,False,100988
+101015,,C0001,Smart Home,NordLock Pro,232.09,1,Paid,$232.09,232.09,,,,False,101015
+101161,,C0063,Electronics,Smartphone Z,1077.99,1,Paid,1077.99,1077.99,,,,False,101161
+101135,,C0004,Smart Home,NordCam Mini,79.06,2,Pending,"79,06 EUR",158.12,,,,False,101135
+100126,2023-11-20,C0023,Electronics,Tablet A,511.14,1,Paid,"511,14 EUR",511.14,,,,False,100126
+100512,2023-12-01,C0042,Electronics,TV Pro,1179.0,1,Paid,1179,1179.0,,,,False,100512
+100077,2023-11-18,C0004,Accessories,Wireless Mouse,57.3,1,Paid,57.30,57.3,,,,False,100077
+100931,,C0049,Electronics,Tablet A,554.07,1,Paid,"554,07 EUR",554.07,,,,False,100931
+100142,,C0004,Electronics,Tablet A,599.07,1,Paid,"599,07 EUR",599.07,,,,False,100142
+100586,,C0001,Electronics,Smartphone Z,860.95,1,Failed,"860,95 EUR",860.95,,,,False,100586
+100819,2023-12-08,C0087,Smart Home,NordPlug,17.09,1,Paid,17.09,17.09,,,,False,100819
+101162,2023-11-20,C0271,Electronics,Laptop X,1394.09,1,Paid,"1 394,09 EUR",1394.09,,,,False,101162
+100788,,C0151,Accessories,USB-C Cable,8.71,2,Paid,"8,71 EUR",17.42,,,,False,100788
+100556,2023-12-03,C0005,Electronics,Laptop X,1382.75,1,Paid,1382.75,1382.75,,,,False,100556
+101057,2023-12-13,C0004,Smart Home,NordLock Pro,223.76,1,Paid,"223,76 EUR",223.76,R000043,223.76,Processed,True,101057
+100016,2023-11-15,C0023,Electronics,TV Pro,1449.46,1,Paid,"1449,46 EUR",1449.46,,,,False,100016
+100436,2023-11-30,C0001,Electronics,Smartphone Z,759.36,1,Failed,759.36,759.36,,,,False,100436
+100499,2023-12-01,C0068,Electronics,Tablet A,461.35,1,Paid,"461,35 EUR",461.35,,,,False,100499
+100620,,C0013,Accessories,Charger,30.37,2,Pending,$30.37,60.74,,,,False,100620
+100451,2023-11-30,C0001,Electronics,Laptop X,1369.47,1,Failed,"1369,47 EUR",1369.47,,,,False,100451
+100767,2023-12-07,C0028,Accessories,Phone Case,11.57,4,Paid,"11,57 EUR",46.28,,,,False,100767
+100036,2023-11-16,C0063,Accessories,Laptop Sleeve,26.31,1,Pending,"26,31 EUR",26.31,,,,False,100036
+100948,2023-12-11,C0013,Electronics,Tablet A,635.0,1,Paid,635,635.0,,,,False,100948
+100982,2023-12-11,C0009,Electronics,Tablet A,646.0,1,Paid,646,646.0,,,,False,100982
+100242,2023-11-24,C0276,Smart Home,NordLock Pro,205.21,1,Paid,205.21,205.21,,,,False,100242
+100530,2023-12-02,C0005,Accessories,USB-C Cable,18.78,1,Paid,18.78,18.78,,,,False,100530
+100344,2023-11-27,C0013,Electronics,Tablet A,691.81,1,Paid,$691.81,691.81,,,,False,100344
+100887,,C0001,Accessories,USB-C Cable,14.0,1,Paid,14,14.0,,,,False,100887
+100507,2023-12-01,C0196,Electronics,Tablet A,376.91,1,Paid,"376,91 EUR",376.91,,,,False,100507
+101190,2023-11-27,C0001,Accessories,Phone Case,12.21,2,Paid,"12,21 EUR",24.42,,,,False,101190
+100216,2023-11-23,C0006,Smart Home,NordLock Pro,218.7,1,Paid,218.70,218.7,,,,False,100216
+100209,2023-11-23,C0007,Accessories,USB-C Cable,13.23,1,Paid,$13.23,13.23,,,,False,100209
+100946,2023-12-11,C0052,Accessories,USB-C Cable,16.38,1,Paid,16.38,16.38,,,,False,100946
+100065,2023-11-17,C0039,Accessories,Phone Case,30.02,2,Paid,$30.02,60.04,,,,False,100065
+100011,2023-11-15,C0002,Electronics,Laptop X,1491.63,1,Paid,1491.63,1491.63,,,,False,100011
+100253,2023-11-24,C0294,Accessories,Wireless Mouse,25.96,1,Paid,"25,96 EUR",25.96,,,,False,100253
+100604,2023-12-04,C0001,Electronics,Tablet A,327.65,1,Paid,327.65,327.65,,,,False,100604
+100806,,C0001,Electronics,NoiseCancel Headphones,333.3,1,Paid,$333.30,333.3,,,,False,100806
+100315,2023-11-26,C0001,Smart Home,NordLock Pro,247.46,1,Paid,"247,46 EUR",247.46,R000044,247.46,Processed,True,100315
+100519,,C0001,Accessories,USB-C Cable,9.35,3,Paid,"9,35 EUR",28.049999999999997,,,,False,100519
+100466,2023-11-30,C0002,Electronics,Smartphone Z,916.13,1,Paid,"916,13 EUR",916.13,,,,False,100466
+100932,2023-12-11,C0132,Accessories,USB-C Cable,7.4,3,Paid,"7,40 EUR",22.200000000000003,,,,False,100932
+100964,,C0003,Smart Home,NordLock Pro,227.48,1,Paid,227.48,227.48,,,,False,100964
+100843,,C0006,Accessories,Accessory Bundle,27.11,1,Paid,27.11,27.11,,,,False,100843
+100368,2023-11-28,C0029,Smart Home,NordLock Pro,231.33,1,Paid,"231,33 EUR",231.33,,,,False,100368
+100146,,C0001,Accessories,Screen Protector,12.09,1,Paid,"12,09 EUR",12.09,,,,False,100146
+100363,2023-11-28,C0020,Electronics,NoiseCancel Headphones,263.87,1,Paid,$263.87,263.87,,,,False,100363
+100631,2023-12-04,C0002,Electronics,NoiseCancel Headphones,328.0,1,Paid,328,328.0,,,,False,100631
+100091,,C0001,Accessories,Laptop Sleeve,16.45,3,Paid,"16,45 EUR",49.349999999999994,,,,False,100091
+100322,2023-11-27,C0011,Electronics,Laptop X,1704.39,1,Paid,$1704.39,1704.39,,,,False,100322
+100186,,C0041,Electronics,NoiseCancel Headphones,191.23,1,Paid,"191,23 EUR",191.23,,,,False,100186
+100925,2023-12-10,C0003,Accessories,Wireless Mouse,51.07,1,Pending,51.07,51.07,,,,False,100925
+100869,,C0056,Smart Home,NordLock Pro,192.27,1,Paid,"192,27 EUR",192.27,,,,False,100869
+100757,,C0047,Electronics,NoiseCancel Headphones,229.65,2,Paid,"229,65 EUR",459.3,,,,False,100757
+100120,,C0138,Electronics,Tablet A,374.99,1,Paid,"374,99 EUR",374.99,,,,False,100120
+101063,2023-12-13,C0037,Accessories,Charger,36.0,4,Paid,36,144.0,,,,False,101063
+100841,,C0016,Smart Home,NordLock Pro,224.32,1,Paid,224.32,224.32,,,,False,100841
+100494,,C0059,Accessories,Wireless Mouse,46.58,1,Paid,"46,58 EUR",46.58,,,,False,100494
+100444,2023-11-30,C0001,Accessories,Wireless Mouse,49.02,1,Paid,49.02,49.02,,,,False,100444
+100339,,C0002,Smart Home,NordTherm,142.29,2,Paid,142.29,284.58,,,,False,100339
+101109,2023-12-14,C0183,Smart Home,NordLock Pro,228.56,1,Paid,228.56,228.56,R000045,228.56,Processed,True,101109
+100225,2023-11-24,C0240,Accessories,Screen Protector,14.17,2,Paid,14.17,28.34,,,,False,100225
+100020,2023-11-15,C0001,Electronics,Laptop X,1645.89,1,Paid,$1645.89,1645.89,,,,False,100020
+101097,,C0276,Accessories,Phone Case,22.51,1,Paid,$22.51,22.51,,,,False,101097
+100419,,C0002,Electronics,Laptop X,1724.19,1,Paid,"1724,19 EUR",1724.19,,,,False,100419
+101100,2023-12-14,C0007,Accessories,Charger,19.64,1,Paid,19.64,19.64,,,,False,101100
+100992,,C0001,Accessories,Wireless Mouse,50.82,1,Paid,50.82,50.82,,,,False,100992
+100386,,C0069,Smart Home,NordPlug,21.62,1,Paid,"21,62 EUR",21.62,,,,False,100386
+100930,2023-12-10,C0037,Accessories,Phone Case,30.63,1,Paid,"30,63 EUR",30.63,,,,False,100930
+100453,2023-11-30,C0005,Electronics,NoiseCancel Headphones,247.94,1,Paid,247.94,247.94,,,,False,100453
+100265,2023-11-25,C0001,Electronics,Tablet A,662.2,1,Paid,662.20,662.2,,,,False,100265
+101065,2023-12-13,C0001,Smart Home,NordLock Pro,237.74,1,Paid,"237,74 EUR",237.74,R000046,237.74,Processed,True,101065
+100161,,C0318,Electronics,Smartphone Z,852.83,1,Paid,$852.83,852.83,,,,False,100161
+100111,2023-11-19,C0188,Electronics,NoiseCancel Headphones,298.0,1,Paid,298,298.0,,,,False,100111
+100304,,C0008,Electronics,Laptop X,1545.42,1,Paid,"1545,42 EUR",1545.42,,,,False,100304
+100049,,C0003,Accessories,Laptop Sleeve,24.43,1,Paid,$24.43,24.43,,,,False,100049
+100510,,C0001,Accessories,Laptop Sleeve,30.16,2,Paid,"30,16 EUR",60.32,,,,False,100510
+100019,2023-11-15,C0034,Smart Home,NordLock Pro,181.24,2,Paid,"181,24 EUR",362.48,,,,False,100019
+101068,2023-12-13,C0052,Electronics,Laptop X,1467.19,1,Paid,"1467,19 EUR",1467.19,,,,False,101068
+100935,,C0002,Accessories,USB-C Cable,15.08,1,Paid,$15.08,15.08,,,,False,100935
+101115,2023-12-14,C0307,Electronics,NoiseCancel Headphones,222.14,1,Paid,$222.14,222.14,,,,False,101115
+100886,,C0016,Accessories,Screen Protector,6.71,3,Paid,$6.71,20.13,,,,False,100886
+100276,,C0098,Accessories,Wireless Mouse,47.71,2,Paid,"47,71 EUR",95.42,,,,False,100276
+100115,,C0005,Accessories,Screen Protector,9.78,3,Paid,9.78,29.339999999999996,,,,False,100115
+100728,2023-12-06,C0052,Smart Home,NordLock Pro,209.66,1,Paid,209.66,209.66,,,,False,100728
+101156,2023-11-24,C0002,Electronics,Tablet A,386.12,1,Paid,386.12,386.12,,,,False,101156
+100002,2023-11-15,C0002,Electronics,Tablet A,488.25,1,Paid,"488,25 EUR",488.25,,,,False,100002
+100228,2023-11-24,C0147,Electronics,Smartphone Z,1055.64,1,Paid,1055.64,1055.64,,,,False,100228
+100134,,C0001,Electronics,Smartphone Z,970.64,1,Pending,"970,64 EUR",970.64,,,,False,100134
+100249,,C0060,Electronics,NoiseCancel Headphones,315.48,1,Paid,315.48,315.48,,,,False,100249
+100497,,C0224,Electronics,TV Pro,1627.15,1,Paid,1627.15,1627.15,,,,False,100497
+100961,2023-12-11,C0003,Electronics,Smartphone Z,832.85,1,Paid,"832,85 EUR",832.85,,,,False,100961
+100336,2023-11-27,C0002,Accessories,Charger,22.85,4,Paid,22.85,91.4,,,,False,100336
+100440,,C0012,Accessories,USB-C Cable,12.61,1,Paid,$12.61,12.61,,,,False,100440
+101167,2023-12-11,C0001,Electronics,TV Pro,969.19,1,Paid,$969.19,969.19,,,,False,101167
+100813,2023-12-08,C0010,Electronics,NoiseCancel Headphones,150.46,2,Paid,$150.46,300.92,,,,False,100813
+101052,,C0137,Accessories,Screen Protector,10.44,1,Paid,10.44,10.44,,,,False,101052
+100442,2023-11-30,C0001,Electronics,NoiseCancel Headphones,153.0,2,Paid,"153,00 EUR",306.0,,,,False,100442
+101163,,C0047,Electronics,Smartphone Z,712.48,1,Paid,712.48,712.48,,,,False,101163
+101114,,C0002,Accessories,Laptop Sleeve,32.82,1,Paid,32.82,32.82,,,,False,101114
+100839,,C0011,Accessories,Phone Case,24.43,1,Paid,"24,43 EUR",24.43,,,,False,100839
+101048,2023-12-13,C0014,Smart Home,NordLock Pro,183.01,1,Paid,183.01,183.01,,,,False,101048
+101104,2023-12-14,C0013,Accessories,Accessory Bundle,83.54,1,Paid,"83,54 EUR",83.54,,,,False,101104
+101150,,C0040,Smart Home,NordLock Pro,185.28,2,Paid,185.28,370.56,,,,False,101150
+100243,2023-11-24,C0026,Electronics,Laptop X,1554.67,1,Paid,$1554.67,1554.67,,,,False,100243
+100684,2023-12-05,C0001,Electronics,Tablet A,587.1,1,Paid,587.10,587.1,,,,False,100684
+100658,2023-12-05,C0002,Electronics,NoiseCancel Headphones,151.84,1,Paid,"151,84 EUR",151.84,,,,False,100658
+100505,2023-12-01,C0007,Electronics,TV Pro,1619.06,1,Paid,$1619.06,1619.06,,,,False,100505
+100409,2023-11-29,C0001,Smart Home,NordPlug,21.0,1,Paid,21,21.0,,,,False,100409
+101199,,C0001,Electronics,NoiseCancel Headphones,182.17,2,Paid,"182,17 EUR",364.34,,,,False,101199
+101106,2023-12-14,C0008,Electronics,Tablet A,635.65,1,Paid,"635,65 EUR",635.65,,,,False,101106
+101062,2023-12-13,C0019,Electronics,Smartphone Z,799.82,1,Failed,"799,82 EUR",799.82,,,,False,101062
+100141,2023-11-21,C0007,Accessories,Phone Case,23.73,1,Paid,$23.73,23.73,,,,False,100141
+100547,2023-12-02,C0038,Accessories,Charger,24.9,2,Paid,"24,90 EUR",49.8,,,,False,100547
+100901,,C0036,Accessories,Phone Case,23.08,3,Paid,"23,08 EUR",69.24,,,,False,100901
+100638,,C0005,Accessories,Phone Case,19.42,1,Paid,"19,42 EUR",19.42,,,,False,100638
+100689,2023-12-06,C0166,Electronics,Smartphone Z,963.43,1,Paid,$963.43,963.43,,,,False,100689
+100622,,C0135,Accessories,Accessory Bundle,66.41,2,Paid,66.41,132.82,,,,False,100622
+100851,2023-12-09,C0022,Accessories,USB-C Cable,15.85,3,Pending,"15,85 EUR",47.55,,,,False,100851
+100584,2023-12-03,C0013,Electronics,Tablet A,524.49,2,Paid,"524,49 EUR",1048.98,,,,False,100584
+100333,2023-11-27,C0165,Smart Home,NordTherm,83.95,1,Failed,83.95,83.95,,,,False,100333
+101116,2023-12-14,C0002,Accessories,Screen Protector,9.56,1,Paid,9.56,9.56,R000047,9.56,Processed,True,101116
+101105,2023-12-14,C0218,Smart Home,NordLock Pro,221.88,1,Paid,$221.88,221.88,,,,False,101105

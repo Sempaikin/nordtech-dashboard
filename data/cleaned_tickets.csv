@@ -1,0 +1,3811 @@
+Ticket_ID,Date_Logged,Customer_ID,Subject,Message_Body,Clean_Message,Kategorija,Linked_Order_ID
+T000201,2023-12-12,C0047,Not working as expected,"<p>The product is defective.
+Very disappointed.
+What are my options?
+Also: poor quality.
+
+—
+Regards,
+A very unhappy customer</p><br><p>This is unacceptable.</p>
+
+Order number: 100859","The product is defective.
+Very disappointed.
+What are my options?
+Also: poor quality.
+
+—
+Regards,
+A very unhappy customerThis is unacceptable.
+
+Order number: 100859",Vispārējs jautājums,100859.0
+T000007,2023-11-21,C0030,Where is my order?,My delivery is stuck.<br>Tracking shows in transit for days.<br>Please update me.<br><br><br><br>--<br>NordTech Customer,My delivery is stuck.Tracking shows in transit for days.Please update me.--NordTech Customer,Loģistika: Piegāde,
+T000288,2023-12-18,C0237,Locked out of my home,"I am locked out — the lock does not respond.
+The app shows offline.
+I can't get into my house.
+
+<p>Thanks</p><p>Customer</p>","I am locked out — the lock does not respond.
+The app shows offline.
+I can't get into my house.
+
+ThanksCustomer",Tehniskā: NordLock Pro,
+T000150,2023-12-09,C0122,I want a refund,"I want to get a refund for this product.<br>It is not as described.<br>Please send return instructions.<br><br>Sent from my iPhone
+
+Order number: 100503","I want to get a refund for this product.It is not as described.Please send return instructions.Sent from my iPhone
+
+Order number: 100503",Finanses: Atgriešana,100503.0
+T000063,2023-11-29,C0004,NordLock Pro pairing issue,"The app will not connect to WiFi.
+I tried resetting but it fails.
+It worked once and then stopped.
+Also: app won't connect.
+
+—
+Regards,
+A very unhappy customer
+
+My order #100459.","The app will not connect to WiFi.
+I tried resetting but it fails.
+It worked once and then stopped.
+Also: app won't connect.
+
+—
+Regards,
+A very unhappy customer
+
+My order #100459.",Vispārējs jautājums,100459.0
+T000113,2023-12-06,C0145,Tracking shows no updates,"<p>My delivery is delayed.
+Tracking shows in transit for days.
+Where is my order?
+Also: delivery late.
+
+Sent from my Android device</p>
+
+My order #100796.","My delivery is delayed.
+Tracking shows in transit for days.
+Where is my order?
+Also: delivery late.
+
+Sent from my Android device
+
+My order #100796.",Loģistika: Piegāde,100796.0
+T000227,2023-12-14,C0010,Battery dies in 2 days,"My smart lock battery drains in 2 days.
+I changed batteries and it still dies.
+Please help ASAP.
+
+<p>Thanks</p><p>Customer</p>
+
+Order number: 100813","My smart lock battery drains in 2 days.
+I changed batteries and it still dies.
+Please help ASAP.
+
+ThanksCustomer
+
+Order number: 100813",Tehniskā: NordLock Pro,100813.0
+T000037,2023-11-26,C0240,Where is my order?,"<p>My delivery is late.
+Tracking shows pending.
+Please update me.
+Also: courier.
+
+—
+Regards,
+A very unhappy customer</p><br><p>This is unacceptable.</p>","My delivery is late.
+Tracking shows pending.
+Please update me.
+Also: courier.
+
+—
+Regards,
+A very unhappy customerThis is unacceptable.",Loģistika: Piegāde,
+T000334,2023-12-21,C0003,NordLock Pro battery drains fast,"My NordLock Pro dies in 48 hours.
+I tried new batteries and it still dies.
+Please help ASAP.
+
+<br><br>--<br>NordTech Customer
+
+Order number: 101024","My NordLock Pro dies in 48 hours.
+I tried new batteries and it still dies.
+Please help ASAP.
+
+--NordTech Customer
+
+Order number: 101024",Tehniskā: NordLock Pro,101024.0
+T000065,2023-11-29,C0086,I want a refund,"I want to return this product.
+It is defective.
+How do I start an RMA?
+Also: return.
+
+Sent from my iPhone","I want to return this product.
+It is defective.
+How do I start an RMA?
+Also: return.
+
+Sent from my iPhone",Vispārējs jautājums,
+T000232,2023-12-15,C0042,I want a refund,"<p>I want to return this product.
+It is not working.
+I need my money back.
+
+Sent from my Android device</p>
+
+My order #100512.","I want to return this product.
+It is not working.
+I need my money back.
+
+Sent from my Android device
+
+My order #100512.",Finanses: Atgriešana,100512.0
+T000018,2023-11-24,C0082,NordLock Pro battery drains fast,"My smart lock dies in 2 days.<br>I changed batteries and it still dies.<br>This is unacceptable.<br><br>Sent from my iPhone
+
+Order number: 100292","My smart lock dies in 2 days.I changed batteries and it still dies.This is unacceptable.Sent from my iPhone
+
+Order number: 100292",Tehniskā: NordLock Pro,100292.0
+T000264,2023-12-17,C0004,Can't open the door,"<p>I am stuck outside — the lock does not respond.
+The app shows offline.
+I need immediate assistance.
+
+—
+Regards,
+A very unhappy customer</p><br><p>Please help!</p>
+
+My order #101101.","I am stuck outside — the lock does not respond.
+The app shows offline.
+I need immediate assistance.
+
+—
+Regards,
+A very unhappy customerPlease help!
+
+My order #101101.",Tehniskā: NordLock Pro,101101.0
+T000209,2023-12-13,C0042,Very disappointed,"<p>The product is broken.
+Poor quality.
+What are my options?
+
+Sent from my Android device</p>
+
+Ref: TX-100512","The product is broken.
+Poor quality.
+What are my options?
+
+Sent from my Android device
+
+Ref: TX-100512",Vispārējs jautājums,100512.0
+T000322,2023-12-20,C0034,NordLock Pro won't unlock,"I am stuck outside — the lock does not respond.
+The app shows offline.
+This is urgent.
+
+Sent from my iPhone","I am stuck outside — the lock does not respond.
+The app shows offline.
+This is urgent.
+
+Sent from my iPhone",Tehniskā: NordLock Pro,
+T000254,2023-12-16,C0017,NordLock Pro pairing issue,"<p>The app will not connect to the lock.
+I tried reinstalling the app but it fails.
+Please advise.
+
+<p>Thanks</p><p>Customer</p></p>
+
+Ref: TX-100977","The app will not connect to the lock.
+I tried reinstalling the app but it fails.
+Please advise.
+
+ThanksCustomer
+
+Ref: TX-100977",Tehniskā: NordLock Pro,100977.0
+T000130,2023-12-08,C0267,NordLock Pro won't unlock,"<p>I am stuck outside — the lock does not respond.
+The app shows offline.
+I need immediate assistance.
+
+Sent from my Android device</p>
+
+My order #100881.","I am stuck outside — the lock does not respond.
+The app shows offline.
+I need immediate assistance.
+
+Sent from my Android device
+
+My order #100881.",Tehniskā: NordLock Pro,100881.0
+T000077,2023-12-01,C0191,Tracking shows no updates,"My delivery is stuck.<br>Tracking shows in transit for days.<br>Please update me.<br><br>—<br>Regards,<br>A very unhappy customer
+
+Order number: 100311","My delivery is stuck.Tracking shows in transit for days.Please update me.—Regards,A very unhappy customer
+
+Order number: 100311",Loģistika: Piegāde,100311.0
+T000243,2023-12-15,C0026,Can't connect the app,"<p>The app cannot connect to WiFi.
+I tried pairing again but it fails.
+It worked once and then stopped.
+Also: app won't connect.
+
+<br><br>--<br>NordTech Customer</p><br><p>ASAP</p>","The app cannot connect to WiFi.
+I tried pairing again but it fails.
+It worked once and then stopped.
+Also: app won't connect.
+
+--NordTech CustomerASAP",Tehniskā: NordLock Pro,
+T000028,2023-11-25,C0122,Product defective,The product is broken.<br>Poor quality.<br>I want a replacement.<br><br>Sent from my Android device,The product is broken.Poor quality.I want a replacement.Sent from my Android device,Vispārējs jautājums,
+T000003,2023-11-21,C0148,Very disappointed,"The product is not working.
+Very disappointed.
+Please help.
+Also: broken.
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-100114","The product is not working.
+Very disappointed.
+Please help.
+Also: broken.
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-100114",Vispārējs jautājums,100114.0
+T000102,2023-12-04,C0084,Return request,I want to return this product.<br>It is not working.<br>How do I start an RMA?<br><br><p>Thanks</p><p>Customer</p>,I want to return this product.It is not working.How do I start an RMA?ThanksCustomer,Vispārējs jautājums,
+T000181,2023-12-11,C0017,Can't open the door,"I am locked out — the lock will not unlock.<br>The app shows offline.<br>This is urgent.<br><br>Sent from my Android device
+
+Ref: TX-100977","I am locked out — the lock will not unlock.The app shows offline.This is urgent.Sent from my Android device
+
+Ref: TX-100977",Tehniskā: NordLock Pro,100977.0
+T000257,2023-12-16,C0122,Battery problem with my lock,"My smart lock battery drains in 2 days.
+I changed batteries and it still dies.
+Please help ASAP.
+Also: battery life.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100503","My smart lock battery drains in 2 days.
+I changed batteries and it still dies.
+Please help ASAP.
+Also: battery life.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100503",Tehniskā: NordLock Pro,100503.0
+T000146,2023-12-09,C0115,Battery dies in 2 days,"My NordLock Pro dies in a day.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+Sent from my Android device
+
+My order #100730.","My NordLock Pro dies in a day.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+Sent from my Android device
+
+My order #100730.",Tehniskā: NordLock Pro,100730.0
+T000273,2023-12-17,C0117,Battery problem with my lock,"<p>My NordLock Pro dies in 48 hours.
+I changed batteries and it still dies.
+Please help ASAP.
+Also: 2 days.
+
+Sent from my iPhone</p>","My NordLock Pro dies in 48 hours.
+I changed batteries and it still dies.
+Please help ASAP.
+Also: 2 days.
+
+Sent from my iPhone",Tehniskā: NordLock Pro,
+T000158,2023-12-09,C0083,Tracking shows no updates,"<p>My delivery is late.
+Tracking shows in transit for days.
+Where is my order?
+Also: tracking.
+
+Sent from my Android device</p><br><p>ASAP</p>
+
+Order number: 100929","My delivery is late.
+Tracking shows in transit for days.
+Where is my order?
+Also: tracking.
+
+Sent from my Android deviceASAP
+
+Order number: 100929",Loģistika: Piegāde,100929.0
+T000066,2023-11-29,C0065,Return request,"I want to get a refund for this product.
+It is defective.
+I need my money back.
+
+Sent from my iPhone
+
+My order #101197.","I want to get a refund for this product.
+It is defective.
+I need my money back.
+
+Sent from my iPhone
+
+My order #101197.",Finanses: Atgriešana,101197.0
+T000070,2023-11-30,C0249,Return request,"I want to get a refund for this product.
+It is not as described.
+Please send return instructions.
+
+<p>Thanks</p><p>Customer</p>
+
+Ref: TX-100219","I want to get a refund for this product.
+It is not as described.
+Please send return instructions.
+
+ThanksCustomer
+
+Ref: TX-100219",Finanses: Atgriešana,100219.0
+T000263,2023-12-17,C0276,Battery problem with my lock,"My smart lock battery drains in a day.
+I changed batteries and it still dies.
+This is unacceptable.
+
+Sent from my Android device
+
+Order number: 101147","My smart lock battery drains in a day.
+I changed batteries and it still dies.
+This is unacceptable.
+
+Sent from my Android device
+
+Order number: 101147",Tehniskā: NordLock Pro,101147.0
+T000291,2023-12-18,C0076,NordLock Pro pairing issue,"The app will not connect to WiFi.
+I tried reinstalling the app but it fails.
+Please advise.
+
+Sent from my Android device
+
+My order #101022.","The app will not connect to WiFi.
+I tried reinstalling the app but it fails.
+Please advise.
+
+Sent from my Android device
+
+My order #101022.",Vispārējs jautājums,101022.0
+T000024,2023-11-24,C0158,Can't connect the app,"The app cannot connect to the lock.
+I tried resetting but it fails.
+Please advise.
+
+<br><br>--<br>NordTech Customer
+
+Ref: TX-100596","The app cannot connect to the lock.
+I tried resetting but it fails.
+Please advise.
+
+--NordTech Customer
+
+Ref: TX-100596",Tehniskā: NordLock Pro,100596.0
+T000129,2023-12-08,C0016,NordLock Pro pairing issue,"<p>The app cannot connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+
+Sent from my Android device</p><br><p>This is unacceptable.</p>
+
+My order #100830.","The app cannot connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+
+Sent from my Android deviceThis is unacceptable.
+
+My order #100830.",Vispārējs jautājums,100830.0
+T000096,2023-12-03,C0276,Where is my order?,"<p>My delivery is stuck.
+Tracking shows no updates.
+Please update me.
+Also: delivery late.
+
+Sent from my Android device</p>
+
+My order #101147.","My delivery is stuck.
+Tracking shows no updates.
+Please update me.
+Also: delivery late.
+
+Sent from my Android device
+
+My order #101147.",Loģistika: Piegāde,101147.0
+T000076,2023-12-01,C0044,NordLock Pro pairing issue,"The app will not connect to WiFi.
+I tried reinstalling the app but it fails.
+It worked once and then stopped.
+Also: bluetooth.
+
+<br><br>--<br>NordTech Customer
+
+My order #101028.","The app will not connect to WiFi.
+I tried reinstalling the app but it fails.
+It worked once and then stopped.
+Also: bluetooth.
+
+--NordTech Customer
+
+My order #101028.",Vispārējs jautājums,101028.0
+T000013,2023-11-23,C0073,Product defective,"<p>The product is not working.
+Poor quality.
+I want a replacement.
+Also: doesn't work.
+
+—
+Regards,
+A very unhappy customer</p>","The product is not working.
+Poor quality.
+I want a replacement.
+Also: doesn't work.
+
+—
+Regards,
+A very unhappy customer",Vispārējs jautājums,
+T000172,2023-12-10,C0042,Locked out of my home,"I am locked out — the lock does not respond.<br>The app shows offline.<br>I can't get into my house.<br><br>Sent from my Android device
+
+Order number: 100512","I am locked out — the lock does not respond.The app shows offline.I can't get into my house.Sent from my Android device
+
+Order number: 100512",Tehniskā: NordLock Pro,100512.0
+T000009,2023-11-21,C0057,Refund for my purchase,"<p>I want to return this product.
+It is not working.
+How do I start an RMA?
+Also: want a refund.
+
+Sent from my Android device</p>","I want to return this product.
+It is not working.
+How do I start an RMA?
+Also: want a refund.
+
+Sent from my Android device",Finanses: Atgriešana,
+T000136,2023-12-08,C0078,Can't open the door,"I am stuck outside — the lock will not unlock.<br>The app shows not responding.<br>I can't get into my house.<br><br><br><br>--<br>NordTech Customer
+
+Order number: 100417","I am stuck outside — the lock will not unlock.The app shows not responding.I can't get into my house.--NordTech Customer
+
+Order number: 100417",Tehniskā: NordLock Pro,100417.0
+T000014,2023-11-23,C0013,Where is my order?,"My delivery is delayed.
+Tracking shows no updates.
+This is taking too long.
+Also: courier.
+
+Sent from my Android device","My delivery is delayed.
+Tracking shows no updates.
+This is taking too long.
+Also: courier.
+
+Sent from my Android device",Loģistika: Piegāde,
+T000200,2023-12-12,C0042,Battery dies in 2 days,"My NordLock Pro dies in a day.
+I changed batteries and it still dies.
+This is unacceptable.
+
+<br><br>--<br>NordTech Customer
+
+Order number: 100512","My NordLock Pro dies in a day.
+I changed batteries and it still dies.
+This is unacceptable.
+
+--NordTech Customer
+
+Order number: 100512",Tehniskā: NordLock Pro,100512.0
+T000087,2023-12-03,C0057,Product defective,"The product is broken.<br>Poor quality.<br>What are my options?<br><br><br><br>--<br>NordTech Customer
+
+My order #100506.","The product is broken.Poor quality.What are my options?--NordTech Customer
+
+My order #100506.",Vispārējs jautājums,100506.0
+T000238,2023-12-15,C0054,App cannot connect to WiFi,"The app cannot connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+
+Sent from my Android device
+
+Ref: TX-100846","The app cannot connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+
+Sent from my Android device
+
+Ref: TX-100846",Vispārējs jautājums,100846.0
+T000211,2023-12-13,C0151,Tracking shows no updates,"My delivery is delayed.<br>Tracking shows pending.<br>Where is my order?<br><br>Sent from my Android device
+
+My order #100936.","My delivery is delayed.Tracking shows pending.Where is my order?Sent from my Android device
+
+My order #100936.",Loģistika: Piegāde,100936.0
+T000145,2023-12-09,C0117,NordLock Pro battery drains fast,"My NordLock Pro dies in 48 hours.<br>I changed batteries and it still drains quickly.<br>I can't rely on this.<br><br>Sent from my iPhone
+
+Order number: 100455","My NordLock Pro dies in 48 hours.I changed batteries and it still drains quickly.I can't rely on this.Sent from my iPhone
+
+Order number: 100455",Tehniskā: NordLock Pro,100455.0
+T000164,2023-12-10,C0058,NordLock Pro battery drains fast,"My NordLock Pro dies in 2 days.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+Sent from my Android device
+
+Order number: 100774","My NordLock Pro dies in 2 days.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+Sent from my Android device
+
+Order number: 100774",Tehniskā: NordLock Pro,100774.0
+T000118,2023-12-06,C0017,Delivery delay,My delivery is stuck.<br>Tracking shows no updates.<br>Where is my order?<br>Also: tracking.<br><br><br><br>--<br>NordTech Customer,My delivery is stuck.Tracking shows no updates.Where is my order?Also: tracking.--NordTech Customer,Loģistika: Piegāde,
+T000315,2023-12-20,C0004,Delivery delay,"<p>My delivery is late.
+Tracking shows in transit for days.
+Where is my order?
+
+<br><br>--<br>NordTech Customer</p>","My delivery is late.
+Tracking shows in transit for days.
+Where is my order?
+
+--NordTech Customer",Loģistika: Piegāde,
+T000328,2023-12-21,C0117,App cannot connect to WiFi,"<p>The app will not connect to WiFi.
+I tried pairing again but it fails.
+Please advise.
+
+Sent from my Android device</p>
+
+Ref: TX-100455","The app will not connect to WiFi.
+I tried pairing again but it fails.
+Please advise.
+
+Sent from my Android device
+
+Ref: TX-100455",Tehniskā: NordLock Pro,100455.0
+T000280,2023-12-18,C0200,Return request,"I want to get a refund for this product.<br>It is defective.<br>Please send return instructions.<br><br><br><br>--<br>NordTech Customer
+
+Ref: TX-100470","I want to get a refund for this product.It is defective.Please send return instructions.--NordTech Customer
+
+Ref: TX-100470",Finanses: Atgriešana,100470.0
+T000050,2023-11-28,C0169,Where is my order?,"<p>My delivery is stuck.
+Tracking shows pending.
+This is taking too long.
+Also: tracking.
+
+<br><br>--<br>NordTech Customer</p><br><p>ASAP</p>
+
+Ref: TX-100395","My delivery is stuck.
+Tracking shows pending.
+This is taking too long.
+Also: tracking.
+
+--NordTech CustomerASAP
+
+Ref: TX-100395",Loģistika: Piegāde,100395.0
+T000061,2023-11-29,C0073,Return request,"<p>I want to get a refund for this product.
+It is not as described.
+Please send return instructions.
+
+<p>Thanks</p><p>Customer</p></p>
+
+My order #100381.","I want to get a refund for this product.
+It is not as described.
+Please send return instructions.
+
+ThanksCustomer
+
+My order #100381.",Finanses: Atgriešana,100381.0
+T000138,2023-12-08,C0112,Locked out of my home,"I am locked out — the lock does not respond.<br>The app shows offline.<br>This is urgent.<br><br>Sent from my Android device
+
+My order #100786.","I am locked out — the lock does not respond.The app shows offline.This is urgent.Sent from my Android device
+
+My order #100786.",Tehniskā: NordLock Pro,100786.0
+T000002,2023-11-20,C0242,Refund for my purchase,"I want to return this product.
+It is defective.
+Please send return instructions.
+Also: want a refund.
+
+<p>Thanks</p><p>Customer</p>","I want to return this product.
+It is defective.
+Please send return instructions.
+Also: want a refund.
+
+ThanksCustomer",Finanses: Atgriešana,
+T000049,2023-11-28,C0097,Tracking shows no updates,"<p>My delivery is delayed.
+Tracking shows in transit for days.
+Please update me.
+
+<br><br>--<br>NordTech Customer</p>
+
+My order #100743.","My delivery is delayed.
+Tracking shows in transit for days.
+Please update me.
+
+--NordTech Customer
+
+My order #100743.",Loģistika: Piegāde,100743.0
+T000303,2023-12-19,C0085,Battery problem with my lock,"<p>My NordLock Pro battery drains in a day.
+I changed batteries and it still dies.
+This is unacceptable.
+Also: battery life.
+
+Sent from my iPhone</p>","My NordLock Pro battery drains in a day.
+I changed batteries and it still dies.
+This is unacceptable.
+Also: battery life.
+
+Sent from my iPhone",Tehniskā: NordLock Pro,
+T000271,2023-12-17,C0282,Product defective,"<p>The product is defective.
+Very disappointed.
+I want a replacement.
+Also: defective.
+
+Sent from my Android device</p>
+
+My order #100815.","The product is defective.
+Very disappointed.
+I want a replacement.
+Also: defective.
+
+Sent from my Android device
+
+My order #100815.",Vispārējs jautājums,100815.0
+T000294,2023-12-19,C0218,Refund for my purchase,I want to get a refund for this product.<br>It is not as described.<br>I need my money back.<br><br><p>Thanks</p><p>Customer</p>,I want to get a refund for this product.It is not as described.I need my money back.ThanksCustomer,Finanses: Atgriešana,
+T000161,2023-12-10,C0059,NordLock Pro battery drains fast,"<p>My smart lock dies in 2 days.
+I changed batteries and it still drains quickly.
+Please help ASAP.
+Also: battery dies.
+
+<br><br>--<br>NordTech Customer</p><br><p>Please help!</p>
+
+My order #100686.","My smart lock dies in 2 days.
+I changed batteries and it still drains quickly.
+Please help ASAP.
+Also: battery dies.
+
+--NordTech CustomerPlease help!
+
+My order #100686.",Tehniskā: NordLock Pro,100686.0
+T000055,2023-11-28,C0026,Product defective,"The product is not working.
+This should not happen.
+Please help.
+
+Sent from my iPhone
+
+My order #100392.","The product is not working.
+This should not happen.
+Please help.
+
+Sent from my iPhone
+
+My order #100392.",Vispārējs jautājums,100392.0
+T000330,2023-12-21,C0001,Battery dies in 2 days,"<p>My NordLock Pro battery drains in 48 hours.
+I changed batteries and it still drains quickly.
+This is unacceptable.
+
+—
+Regards,
+A very unhappy customer</p><br><p>ASAP</p>","My NordLock Pro battery drains in 48 hours.
+I changed batteries and it still drains quickly.
+This is unacceptable.
+
+—
+Regards,
+A very unhappy customerASAP",Tehniskā: NordLock Pro,
+T000011,2023-11-22,C0073,NordLock Pro won't unlock,"<p>I am stuck outside — the lock will not unlock.
+The app shows offline.
+I need immediate assistance.
+
+Sent from my iPhone</p>
+
+My order #100220.","I am stuck outside — the lock will not unlock.
+The app shows offline.
+I need immediate assistance.
+
+Sent from my iPhone
+
+My order #100220.",Tehniskā: NordLock Pro,100220.0
+T000062,2023-11-29,C0085,Product defective,"<p>The product is defective.
+Very disappointed.
+Please help.
+Also: doesn't work.
+
+Sent from my Android device</p><br><p>Please help!</p>
+
+My order #100721.","The product is defective.
+Very disappointed.
+Please help.
+Also: doesn't work.
+
+Sent from my Android devicePlease help!
+
+My order #100721.",Vispārējs jautājums,100721.0
+T000262,2023-12-17,C0122,Refund for my purchase,"<p>I want to get a refund for this product.
+It is not as described.
+How do I start an RMA?
+
+Sent from my Android device</p>
+
+Order number: 100503","I want to get a refund for this product.
+It is not as described.
+How do I start an RMA?
+
+Sent from my Android device
+
+Order number: 100503",Finanses: Atgriešana,100503.0
+T000025,2023-11-24,C0223,Not working as expected,"The product is broken.<br>Poor quality.<br>I want a replacement.<br>Also: poor quality.<br><br>Sent from my iPhone
+
+Ref: TX-100682","The product is broken.Poor quality.I want a replacement.Also: poor quality.Sent from my iPhone
+
+Ref: TX-100682",Vispārējs jautājums,100682.0
+T000016,2023-11-24,C0013,Delivery delay,"My delivery is stuck.
+Tracking shows pending.
+This is taking too long.
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-100257","My delivery is stuck.
+Tracking shows pending.
+This is taking too long.
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-100257",Loģistika: Piegāde,100257.0
+T000142,2023-12-08,C0102,I want a refund,"I want to get a refund for this product.<br>It is not as described.<br>I need my money back.<br><br><p>Thanks</p><p>Customer</p>
+
+My order #100866.","I want to get a refund for this product.It is not as described.I need my money back.ThanksCustomer
+
+My order #100866.",Finanses: Atgriešana,100866.0
+T000312,2023-12-20,C0257,NordLock Pro battery drains fast,"<p>My NordLock Pro battery drains in 48 hours.
+I changed batteries and it still drains quickly.
+Please help ASAP.
+Also: 2 days.
+
+Sent from my iPhone</p>
+
+Ref: TX-100640","My NordLock Pro battery drains in 48 hours.
+I changed batteries and it still drains quickly.
+Please help ASAP.
+Also: 2 days.
+
+Sent from my iPhone
+
+Ref: TX-100640",Tehniskā: NordLock Pro,100640.0
+T000067,2023-11-29,C0137,Where is my order?,"My delivery is late.<br>Tracking shows in transit for days.<br>Where is my order?<br><br>Sent from my iPhone
+
+Ref: TX-100484","My delivery is late.Tracking shows in transit for days.Where is my order?Sent from my iPhone
+
+Ref: TX-100484",Loģistika: Piegāde,100484.0
+T000298,2023-12-19,C0294,Battery dies in 2 days,"My smart lock dies in 48 hours.<br>I changed batteries and it still dies.<br>I can't rely on this.<br><br>—<br>Regards,<br>A very unhappy customer","My smart lock dies in 48 hours.I changed batteries and it still dies.I can't rely on this.—Regards,A very unhappy customer",Tehniskā: NordLock Pro,
+T000281,2023-12-18,C0237,Battery dies in 2 days,"My NordLock Pro dies in 2 days.
+I tried new batteries and it still dies.
+Please help ASAP.
+
+<br><br>--<br>NordTech Customer
+
+My order #100383.","My NordLock Pro dies in 2 days.
+I tried new batteries and it still dies.
+Please help ASAP.
+
+--NordTech Customer
+
+My order #100383.",Tehniskā: NordLock Pro,100383.0
+T000093,2023-12-03,C0048,Tracking shows no updates,"My delivery is late.<br>Tracking shows no updates.<br>Please update me.<br>Also: delivery late.<br><br>—<br>Regards,<br>A very unhappy customer","My delivery is late.Tracking shows no updates.Please update me.Also: delivery late.—Regards,A very unhappy customer",Loģistika: Piegāde,
+T000133,2023-12-08,C0062,NordLock Pro pairing issue,"<p>The app will not connect to WiFi.
+I tried reinstalling the app but it fails.
+Is there a fix?
+
+<p>Thanks</p><p>Customer</p></p>
+
+My order #100927.","The app will not connect to WiFi.
+I tried reinstalling the app but it fails.
+Is there a fix?
+
+ThanksCustomer
+
+My order #100927.",Vispārējs jautājums,100927.0
+T000282,2023-12-18,C0085,Battery dies in 2 days,My smart lock battery drains in a day.<br>I tried new batteries and it still dies.<br>I can't rely on this.<br>Also: battery dies.<br><br>Sent from my iPhone,My smart lock battery drains in a day.I tried new batteries and it still dies.I can't rely on this.Also: battery dies.Sent from my iPhone,Tehniskā: NordLock Pro,
+T000114,2023-12-06,C0312,Battery problem with my lock,"My NordLock Pro dies in 48 hours.<br>I changed batteries and it still dies.<br>I can't rely on this.<br><br>Sent from my iPhone
+
+Order number: 100252","My NordLock Pro dies in 48 hours.I changed batteries and it still dies.I can't rely on this.Sent from my iPhone
+
+Order number: 100252",Tehniskā: NordLock Pro,100252.0
+T000212,2023-12-13,C0199,Can't connect the app,"The app cannot connect to the lock.
+I tried pairing again but it fails.
+It worked once and then stopped.
+
+—
+Regards,
+A very unhappy customer
+
+My order #100140.","The app cannot connect to the lock.
+I tried pairing again but it fails.
+It worked once and then stopped.
+
+—
+Regards,
+A very unhappy customer
+
+My order #100140.",Tehniskā: NordLock Pro,100140.0
+T000038,2023-11-26,C0010,Tracking shows no updates,"<p>My delivery is stuck.
+Tracking shows no updates.
+Where is my order?
+
+Sent from my Android device</p>
+
+Order number: 100261","My delivery is stuck.
+Tracking shows no updates.
+Where is my order?
+
+Sent from my Android device
+
+Order number: 100261",Loģistika: Piegāde,100261.0
+T000327,2023-12-21,C0122,Tracking shows no updates,"My delivery is stuck.
+Tracking shows no updates.
+Where is my order?
+
+—
+Regards,
+A very unhappy customer
+
+My order #100503.","My delivery is stuck.
+Tracking shows no updates.
+Where is my order?
+
+—
+Regards,
+A very unhappy customer
+
+My order #100503.",Loģistika: Piegāde,100503.0
+T000224,2023-12-14,C0022,Battery problem with my lock,"My NordLock Pro dies in 48 hours.<br>I changed batteries and it still drains quickly.<br>This is unacceptable.<br>Also: dead battery.<br><br>—<br>Regards,<br>A very unhappy customer
+
+My order #100923.","My NordLock Pro dies in 48 hours.I changed batteries and it still drains quickly.This is unacceptable.Also: dead battery.—Regards,A very unhappy customer
+
+My order #100923.",Tehniskā: NordLock Pro,100923.0
+T000173,2023-12-10,C0218,App cannot connect to WiFi,"<p>The app cannot connect to WiFi.
+I tried pairing again but it fails.
+Please advise.
+
+<p>Thanks</p><p>Customer</p></p>
+
+Order number: 101105","The app cannot connect to WiFi.
+I tried pairing again but it fails.
+Please advise.
+
+ThanksCustomer
+
+Order number: 101105",Tehniskā: NordLock Pro,101105.0
+T000159,2023-12-09,C0176,Very disappointed,"<p>The product is not working.
+This should not happen.
+I want a replacement.
+
+Sent from my Android device</p>
+
+My order #100597.","The product is not working.
+This should not happen.
+I want a replacement.
+
+Sent from my Android device
+
+My order #100597.",Vispārējs jautājums,100597.0
+T000014,2023-11-23,C0013,Where is my order?,"My delivery is delayed.
+Tracking shows no updates.
+This is taking too long.
+Also: courier.
+
+Sent from my Android device","My delivery is delayed.
+Tracking shows no updates.
+This is taking too long.
+Also: courier.
+
+Sent from my Android device",Loģistika: Piegāde,
+T000174,2023-12-10,C0199,Battery problem with my lock,"My NordLock Pro battery drains in 48 hours.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+Sent from my Android device
+
+My order #100140.","My NordLock Pro battery drains in 48 hours.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+Sent from my Android device
+
+My order #100140.",Tehniskā: NordLock Pro,100140.0
+T000121,2023-12-07,C0013,Tracking shows no updates,"<p>My delivery is stuck.
+Tracking shows no updates.
+Please update me.
+Also: where is my order.
+
+<br><br>--<br>NordTech Customer</p><br><p>This is unacceptable.</p>
+
+Order number: 100829","My delivery is stuck.
+Tracking shows no updates.
+Please update me.
+Also: where is my order.
+
+--NordTech CustomerThis is unacceptable.
+
+Order number: 100829",Loģistika: Piegāde,100829.0
+T000143,2023-12-08,C0066,NordLock Pro won't unlock,"<p>I am locked out — the lock will not unlock.
+The app shows offline.
+This is urgent.
+
+<p>Thanks</p><p>Customer</p></p><br><p>ASAP</p>
+
+My order #100663.","I am locked out — the lock will not unlock.
+The app shows offline.
+This is urgent.
+
+ThanksCustomerASAP
+
+My order #100663.",Tehniskā: NordLock Pro,100663.0
+T000300,2023-12-19,C0160,Product defective,"<p>The product is not working.
+This should not happen.
+I want a replacement.
+
+Sent from my Android device</p>
+
+My order #100305.","The product is not working.
+This should not happen.
+I want a replacement.
+
+Sent from my Android device
+
+My order #100305.",Vispārējs jautājums,100305.0
+T000169,2023-12-10,C0025,Can't open the door,"I am stuck outside — the lock does not respond.<br>The app shows not responding.<br>I can't get into my house.<br><br>Sent from my Android device
+
+My order #100523.","I am stuck outside — the lock does not respond.The app shows not responding.I can't get into my house.Sent from my Android device
+
+My order #100523.",Tehniskā: NordLock Pro,100523.0
+T000099,2023-12-04,C0225,Not working as expected,"The product is not working.
+This should not happen.
+Please help.
+
+Sent from my Android device","The product is not working.
+This should not happen.
+Please help.
+
+Sent from my Android device",Vispārējs jautājums,
+T000091,2023-12-03,C0224,Locked out of my home,"<p>I am locked out — the lock will not unlock.
+The app shows not responding.
+I need immediate assistance.
+Also: can't unlock.
+
+Sent from my Android device</p>
+
+My order #101157.","I am locked out — the lock will not unlock.
+The app shows not responding.
+I need immediate assistance.
+Also: can't unlock.
+
+Sent from my Android device
+
+My order #101157.",Tehniskā: NordLock Pro,101157.0
+T000308,2023-12-19,C0054,Not working as expected,"The product is broken.<br>This should not happen.<br>I want a replacement.<br><br>—<br>Regards,<br>A very unhappy customer
+
+My order #100846.","The product is broken.This should not happen.I want a replacement.—Regards,A very unhappy customer
+
+My order #100846.",Vispārējs jautājums,100846.0
+T000217,2023-12-13,C0081,App cannot connect to WiFi,"The app cannot connect to the lock.
+I tried reinstalling the app but it fails.
+Please advise.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100162","The app cannot connect to the lock.
+I tried reinstalling the app but it fails.
+Please advise.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100162",Tehniskā: NordLock Pro,100162.0
+T000097,2023-12-04,C0005,Return request,"I want to get a refund for this product.
+It is not as described.
+Please send return instructions.
+Also: refund.
+
+<p>Thanks</p><p>Customer</p>
+
+My order #100643.","I want to get a refund for this product.
+It is not as described.
+Please send return instructions.
+Also: refund.
+
+ThanksCustomer
+
+My order #100643.",Finanses: Atgriešana,100643.0
+T000258,2023-12-16,C0030,Very disappointed,"The product is not working.
+Poor quality.
+What are my options?
+Also: poor quality.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 101094","The product is not working.
+Poor quality.
+What are my options?
+Also: poor quality.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 101094",Vispārējs jautājums,101094.0
+T000148,2023-12-09,C0301,App cannot connect to WiFi,"The app cannot connect to the lock.<br>I tried reinstalling the app but it fails.<br>It worked once and then stopped.<br><br>Sent from my Android device
+
+Ref: TX-100644","The app cannot connect to the lock.I tried reinstalling the app but it fails.It worked once and then stopped.Sent from my Android device
+
+Ref: TX-100644",Tehniskā: NordLock Pro,100644.0
+T000325,2023-12-20,C0198,Tracking shows no updates,"<p>My delivery is stuck.
+Tracking shows in transit for days.
+Please update me.
+Also: courier.
+
+Sent from my iPhone</p>","My delivery is stuck.
+Tracking shows in transit for days.
+Please update me.
+Also: courier.
+
+Sent from my iPhone",Loģistika: Piegāde,
+T000080,2023-12-01,C0031,Product defective,"The product is broken.
+This should not happen.
+What are my options?
+Also: broken.
+
+Sent from my Android device","The product is broken.
+This should not happen.
+What are my options?
+Also: broken.
+
+Sent from my Android device",Vispārējs jautājums,
+T000144,2023-12-08,C0003,Not working as expected,"The product is broken.<br>This should not happen.<br>What are my options?<br><br><br><br>--<br>NordTech Customer
+
+Order number: 100838","The product is broken.This should not happen.What are my options?--NordTech Customer
+
+Order number: 100838",Vispārējs jautājums,100838.0
+T000302,2023-12-19,C0008,Refund for my purchase,"I want to return this product.<br>It is not working.<br>I need my money back.<br><br>Sent from my Android device
+
+My order #101131.","I want to return this product.It is not working.I need my money back.Sent from my Android device
+
+My order #101131.",Finanses: Atgriešana,101131.0
+T000021,2023-11-24,C0238,Tracking shows no updates,"My delivery is delayed.<br>Tracking shows no updates.<br>Please update me.<br>Also: courier.<br><br>Sent from my Android device
+
+My order #100393.","My delivery is delayed.Tracking shows no updates.Please update me.Also: courier.Sent from my Android device
+
+My order #100393.",Loģistika: Piegāde,100393.0
+T000286,2023-12-18,C0031,Battery dies in 2 days,"My NordLock Pro battery drains in a day.<br>I changed batteries and it still drains quickly.<br>This is unacceptable.<br>Also: battery dies.<br><br>—<br>Regards,<br>A very unhappy customer
+
+My order #100974.","My NordLock Pro battery drains in a day.I changed batteries and it still drains quickly.This is unacceptable.Also: battery dies.—Regards,A very unhappy customer
+
+My order #100974.",Tehniskā: NordLock Pro,100974.0
+T000256,2023-12-16,C0055,App cannot connect to WiFi,"<p>The app will not connect to the lock.
+I tried resetting but it fails.
+Is there a fix?
+
+Sent from my Android device</p>
+
+Order number: 100865","The app will not connect to the lock.
+I tried resetting but it fails.
+Is there a fix?
+
+Sent from my Android device
+
+Order number: 100865",Tehniskā: NordLock Pro,100865.0
+T000120,2023-12-06,C0052,Battery dies in 2 days,"My smart lock battery drains in 48 hours.
+I tried new batteries and it still drains quickly.
+This is unacceptable.
+
+Sent from my Android device
+
+My order #100728.","My smart lock battery drains in 48 hours.
+I tried new batteries and it still drains quickly.
+This is unacceptable.
+
+Sent from my Android device
+
+My order #100728.",Tehniskā: NordLock Pro,100728.0
+T000022,2023-11-24,C0160,Where is my order?,"<p>My delivery is stuck.
+Tracking shows pending.
+Please update me.
+
+<br><br>--<br>NordTech Customer</p>
+
+My order #100305.","My delivery is stuck.
+Tracking shows pending.
+Please update me.
+
+--NordTech Customer
+
+My order #100305.",Loģistika: Piegāde,100305.0
+T000122,2023-12-07,C0006,Very disappointed,"The product is defective.
+This should not happen.
+Please help.
+Also: broken.
+
+Sent from my iPhone
+
+Ref: TX-100754","The product is defective.
+This should not happen.
+Please help.
+Also: broken.
+
+Sent from my iPhone
+
+Ref: TX-100754",Vispārējs jautājums,100754.0
+T000205,2023-12-13,C0026,NordLock Pro battery drains fast,"My NordLock Pro dies in 48 hours.
+I changed batteries and it still dies.
+I can't rely on this.
+
+Sent from my Android device
+
+My order #100446.","My NordLock Pro dies in 48 hours.
+I changed batteries and it still dies.
+I can't rely on this.
+
+Sent from my Android device
+
+My order #100446.",Tehniskā: NordLock Pro,100446.0
+T000104,2023-12-05,C0106,Refund for my purchase,"<p>I want to get a refund for this product.
+It is defective.
+I need my money back.
+Also: want a refund.
+
+Sent from my Android device</p>
+
+My order #100968.","I want to get a refund for this product.
+It is defective.
+I need my money back.
+Also: want a refund.
+
+Sent from my Android device
+
+My order #100968.",Finanses: Atgriešana,100968.0
+T000233,2023-12-15,C0208,Not working as expected,"The product is broken.<br>Poor quality.<br>I want a replacement.<br><br><br><br>--<br>NordTech Customer
+
+My order #100357.","The product is broken.Poor quality.I want a replacement.--NordTech Customer
+
+My order #100357.",Vispārējs jautājums,100357.0
+T000277,2023-12-18,C0008,Battery dies in 2 days,"My smart lock dies in 48 hours.<br>I changed batteries and it still dies.<br>This is unacceptable.<br>Also: dead battery.<br><br>Sent from my iPhone
+
+My order #101131.","My smart lock dies in 48 hours.I changed batteries and it still dies.This is unacceptable.Also: dead battery.Sent from my iPhone
+
+My order #101131.",Tehniskā: NordLock Pro,101131.0
+T000182,2023-12-11,C0276,Can't connect the app,"The app will not connect to WiFi.
+I tried reinstalling the app but it fails.
+It worked once and then stopped.
+
+<br><br>--<br>NordTech Customer
+
+Order number: 101147","The app will not connect to WiFi.
+I tried reinstalling the app but it fails.
+It worked once and then stopped.
+
+--NordTech Customer
+
+Order number: 101147",Vispārējs jautājums,101147.0
+T000226,2023-12-14,C0085,Can't open the door,"I am stuck outside — the lock will not unlock.
+The app shows not responding.
+I can't get into my house.
+
+<br><br>--<br>NordTech Customer
+
+Order number: 100721","I am stuck outside — the lock will not unlock.
+The app shows not responding.
+I can't get into my house.
+
+--NordTech Customer
+
+Order number: 100721",Tehniskā: NordLock Pro,100721.0
+T000085,2023-12-02,C0191,Battery problem with my lock,"My smart lock battery drains in 2 days.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+<p>Thanks</p><p>Customer</p>
+
+My order #100311.","My smart lock battery drains in 2 days.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+ThanksCustomer
+
+My order #100311.",Tehniskā: NordLock Pro,100311.0
+T000141,2023-12-08,C0026,I want a refund,"I want to return this product.<br>It is defective.<br>I need my money back.<br><br>—<br>Regards,<br>A very unhappy customer","I want to return this product.It is defective.I need my money back.—Regards,A very unhappy customer",Finanses: Atgriešana,
+T000215,2023-12-13,C0006,Return request,"<p>I want to get a refund for this product.
+It is defective.
+I need my money back.
+
+<p>Thanks</p><p>Customer</p></p>
+
+My order #101088.","I want to get a refund for this product.
+It is defective.
+I need my money back.
+
+ThanksCustomer
+
+My order #101088.",Finanses: Atgriešana,101088.0
+T000301,2023-12-19,C0017,NordLock Pro pairing issue,"<p>The app will not connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+
+<p>Thanks</p><p>Customer</p></p>","The app will not connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+
+ThanksCustomer",Vispārējs jautājums,
+T000157,2023-12-09,C0271,App cannot connect to WiFi,"<p>The app cannot connect to the lock.
+I tried resetting but it fails.
+It worked once and then stopped.
+
+Sent from my iPhone</p>
+
+Order number: 100752","The app cannot connect to the lock.
+I tried resetting but it fails.
+It worked once and then stopped.
+
+Sent from my iPhone
+
+Order number: 100752",Tehniskā: NordLock Pro,100752.0
+T000290,2023-12-18,C0058,App cannot connect to WiFi,"The app cannot connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+Also: connectivity.
+
+<p>Thanks</p><p>Customer</p>
+
+My order #100774.","The app cannot connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+Also: connectivity.
+
+ThanksCustomer
+
+My order #100774.",Vispārējs jautājums,100774.0
+T000178,2023-12-11,C0023,Product defective,"<p>The product is not working.
+Poor quality.
+What are my options?
+Also: defective.
+
+Sent from my Android device</p><br><p>This is unacceptable.</p>
+
+Order number: 101047","The product is not working.
+Poor quality.
+What are my options?
+Also: defective.
+
+Sent from my Android deviceThis is unacceptable.
+
+Order number: 101047",Vispārējs jautājums,101047.0
+T000149,2023-12-09,C0240,Battery problem with my lock,"<p>My NordLock Pro dies in a day.
+I tried new batteries and it still drains quickly.
+This is unacceptable.
+Also: dead battery.
+
+Sent from my iPhone</p><br><p>This is unacceptable.</p>
+
+My order #100487.","My NordLock Pro dies in a day.
+I tried new batteries and it still drains quickly.
+This is unacceptable.
+Also: dead battery.
+
+Sent from my iPhoneThis is unacceptable.
+
+My order #100487.",Tehniskā: NordLock Pro,100487.0
+T000048,2023-11-28,C0064,Battery problem with my lock,"My NordLock Pro battery drains in 48 hours.
+I changed batteries and it still drains quickly.
+I can't rely on this.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100566","My NordLock Pro battery drains in 48 hours.
+I changed batteries and it still drains quickly.
+I can't rely on this.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100566",Tehniskā: NordLock Pro,100566.0
+T000041,2023-11-27,C0010,Very disappointed,"The product is not working.
+Very disappointed.
+Please help.
+
+Sent from my Android device
+
+Order number: 100261","The product is not working.
+Very disappointed.
+Please help.
+
+Sent from my Android device
+
+Order number: 100261",Vispārējs jautājums,100261.0
+T000017,2023-11-24,C0033,NordLock Pro won't unlock,"I am stuck outside — the lock will not unlock.
+The app shows offline.
+This is urgent.
+Also: can't get in.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 101185","I am stuck outside — the lock will not unlock.
+The app shows offline.
+This is urgent.
+Also: can't get in.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 101185",Tehniskā: NordLock Pro,101185.0
+T000206,2023-12-13,C0135,Where is my order?,"My delivery is late.
+Tracking shows in transit for days.
+Where is my order?
+
+—
+Regards,
+A very unhappy customer
+
+My order #100696.","My delivery is late.
+Tracking shows in transit for days.
+Where is my order?
+
+—
+Regards,
+A very unhappy customer
+
+My order #100696.",Loģistika: Piegāde,100696.0
+T000137,2023-12-08,C0145,Not working as expected,"<p>The product is not working.
+This should not happen.
+What are my options?
+
+<br><br>--<br>NordTech Customer</p>
+
+Order number: 100796","The product is not working.
+This should not happen.
+What are my options?
+
+--NordTech Customer
+
+Order number: 100796",Vispārējs jautājums,100796.0
+T000231,2023-12-15,C0271,Can't connect the app,"<p>The app will not connect to the lock.
+I tried reinstalling the app but it fails.
+Please advise.
+
+—
+Regards,
+A very unhappy customer</p><br><p>ASAP</p>
+
+My order #100752.","The app will not connect to the lock.
+I tried reinstalling the app but it fails.
+Please advise.
+
+—
+Regards,
+A very unhappy customerASAP
+
+My order #100752.",Tehniskā: NordLock Pro,100752.0
+T000147,2023-12-09,C0019,Very disappointed,"The product is broken.<br>Poor quality.<br>What are my options?<br><br><br><br>--<br>NordTech Customer
+
+Order number: 100784","The product is broken.Poor quality.What are my options?--NordTech Customer
+
+Order number: 100784",Vispārējs jautājums,100784.0
+T000187,2023-12-11,C0307,Battery problem with my lock,"<p>My NordLock Pro dies in a day.
+I changed batteries and it still dies.
+This is unacceptable.
+
+Sent from my iPhone</p><br><p>ASAP</p>
+
+My order #101115.","My NordLock Pro dies in a day.
+I changed batteries and it still dies.
+This is unacceptable.
+
+Sent from my iPhoneASAP
+
+My order #101115.",Tehniskā: NordLock Pro,101115.0
+T000310,2023-12-20,C0253,Battery dies in 2 days,"My smart lock dies in a day.
+I tried new batteries and it still drains quickly.
+Please help ASAP.
+
+Sent from my Android device
+
+My order #100028.","My smart lock dies in a day.
+I tried new batteries and it still drains quickly.
+Please help ASAP.
+
+Sent from my Android device
+
+My order #100028.",Tehniskā: NordLock Pro,100028.0
+T000191,2023-12-12,C0122,App cannot connect to WiFi,"The app will not connect to the lock.
+I tried pairing again but it fails.
+It worked once and then stopped.
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-100503","The app will not connect to the lock.
+I tried pairing again but it fails.
+It worked once and then stopped.
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-100503",Tehniskā: NordLock Pro,100503.0
+T000088,2023-12-03,C0022,Not working as expected,"The product is broken.
+This should not happen.
+Please help.
+
+—
+Regards,
+A very unhappy customer
+
+My order #100627.","The product is broken.
+This should not happen.
+Please help.
+
+—
+Regards,
+A very unhappy customer
+
+My order #100627.",Vispārējs jautājums,100627.0
+T000293,2023-12-18,C0029,NordLock Pro battery drains fast,"My smart lock battery drains in 48 hours.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+<br><br>--<br>NordTech Customer","My smart lock battery drains in 48 hours.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+--NordTech Customer",Tehniskā: NordLock Pro,
+T000276,2023-12-18,C0282,NordLock Pro pairing issue,"The app cannot connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100815","The app cannot connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100815",Vispārējs jautājums,100815.0
+T000079,2023-12-01,C0015,Where is my order?,"My delivery is stuck.<br>Tracking shows pending.<br>Where is my order?<br><br>Sent from my Android device
+
+My order #100509.","My delivery is stuck.Tracking shows pending.Where is my order?Sent from my Android device
+
+My order #100509.",Loģistika: Piegāde,100509.0
+T000166,2023-12-10,C0229,Battery problem with my lock,"My NordLock Pro battery drains in 2 days.<br>I changed batteries and it still dies.<br>This is unacceptable.<br><br><p>Thanks</p><p>Customer</p>
+
+Order number: 100926","My NordLock Pro battery drains in 2 days.I changed batteries and it still dies.This is unacceptable.ThanksCustomer
+
+Order number: 100926",Tehniskā: NordLock Pro,100926.0
+T000075,2023-12-01,C0037,Delivery delay,"My delivery is stuck.<br>Tracking shows in transit for days.<br>This is taking too long.<br>Also: still not received.<br><br>Sent from my Android device
+
+Order number: 100504","My delivery is stuck.Tracking shows in transit for days.This is taking too long.Also: still not received.Sent from my Android device
+
+Order number: 100504",Loģistika: Piegāde,100504.0
+T000140,2023-12-08,C0106,Can't connect the app,"The app cannot connect to the lock.
+I tried reinstalling the app but it fails.
+It worked once and then stopped.
+Also: pairing.
+
+<p>Thanks</p><p>Customer</p>
+
+My order #100968.","The app cannot connect to the lock.
+I tried reinstalling the app but it fails.
+It worked once and then stopped.
+Also: pairing.
+
+ThanksCustomer
+
+My order #100968.",Tehniskā: NordLock Pro,100968.0
+T000223,2023-12-14,C0010,Return request,"<p>I want to return this product.
+It is defective.
+I need my money back.
+Also: return.
+
+Sent from my iPhone</p><br><p>This is unacceptable.</p>
+
+Ref: TX-100813","I want to return this product.
+It is defective.
+I need my money back.
+Also: return.
+
+Sent from my iPhoneThis is unacceptable.
+
+Ref: TX-100813",Finanses: Atgriešana,100813.0
+T000151,2023-12-09,C0122,NordLock Pro pairing issue,"<p>The app will not connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+
+Sent from my iPhone</p>
+
+Order number: 100503","The app will not connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+
+Sent from my iPhone
+
+Order number: 100503",Vispārējs jautājums,100503.0
+T000175,2023-12-11,C0025,Battery dies in 2 days,"<p>My smart lock dies in 2 days.
+I changed batteries and it still dies.
+Please help ASAP.
+Also: battery drains.
+
+<p>Thanks</p><p>Customer</p></p>
+
+My order #100523.","My smart lock dies in 2 days.
+I changed batteries and it still dies.
+Please help ASAP.
+Also: battery drains.
+
+ThanksCustomer
+
+My order #100523.",Tehniskā: NordLock Pro,100523.0
+T000186,2023-12-11,C0002,Delivery delay,"My delivery is late.
+Tracking shows in transit for days.
+This is taking too long.
+
+—
+Regards,
+A very unhappy customer
+
+My order #101165.","My delivery is late.
+Tracking shows in transit for days.
+This is taking too long.
+
+—
+Regards,
+A very unhappy customer
+
+My order #101165.",Loģistika: Piegāde,101165.0
+T000285,2023-12-18,C0070,Locked out of my home,"I am stuck outside — the lock will not unlock.<br>The app shows not responding.<br>I need immediate assistance.<br><br>Sent from my Android device
+
+My order #100598.","I am stuck outside — the lock will not unlock.The app shows not responding.I need immediate assistance.Sent from my Android device
+
+My order #100598.",Tehniskā: NordLock Pro,100598.0
+T000176,2023-12-11,C0183,NordLock Pro battery drains fast,"<p>My NordLock Pro dies in 48 hours.
+I tried new batteries and it still dies.
+I can't rely on this.
+Also: 2 days.
+
+Sent from my iPhone</p><br><p>This is unacceptable.</p>
+
+Order number: 100802","My NordLock Pro dies in 48 hours.
+I tried new batteries and it still dies.
+I can't rely on this.
+Also: 2 days.
+
+Sent from my iPhoneThis is unacceptable.
+
+Order number: 100802",Tehniskā: NordLock Pro,100802.0
+T000275,2023-12-18,C0005,Locked out of my home,"I am stuck outside — the lock will not unlock.<br>The app shows offline.<br>This is urgent.<br><br>—<br>Regards,<br>A very unhappy customer
+
+My order #101076.","I am stuck outside — the lock will not unlock.The app shows offline.This is urgent.—Regards,A very unhappy customer
+
+My order #101076.",Tehniskā: NordLock Pro,101076.0
+T000251,2023-12-16,C0008,Can't connect the app,"<p>The app cannot connect to the lock.
+I tried resetting but it fails.
+Please advise.
+
+Sent from my iPhone</p>
+
+Order number: 101131","The app cannot connect to the lock.
+I tried resetting but it fails.
+Please advise.
+
+Sent from my iPhone
+
+Order number: 101131",Tehniskā: NordLock Pro,101131.0
+T000034,2023-11-25,C0020,Product defective,"<p>The product is defective.
+Poor quality.
+Please help.
+
+—
+Regards,
+A very unhappy customer</p>
+
+My order #100285.","The product is defective.
+Poor quality.
+Please help.
+
+—
+Regards,
+A very unhappy customer
+
+My order #100285.",Vispārējs jautājums,100285.0
+T000139,2023-12-08,C0052,Battery problem with my lock,"<p>My NordLock Pro battery drains in 2 days.
+I changed batteries and it still drains quickly.
+This is unacceptable.
+Also: battery drains.
+
+Sent from my iPhone</p>","My NordLock Pro battery drains in 2 days.
+I changed batteries and it still drains quickly.
+This is unacceptable.
+Also: battery drains.
+
+Sent from my iPhone",Tehniskā: NordLock Pro,
+T000225,2023-12-14,C0187,Can't open the door,"<p>I am locked out — the lock does not respond.
+The app shows not responding.
+I need immediate assistance.
+
+Sent from my Android device</p><br><p>ASAP</p>","I am locked out — the lock does not respond.
+The app shows not responding.
+I need immediate assistance.
+
+Sent from my Android deviceASAP",Tehniskā: NordLock Pro,
+T000283,2023-12-18,C0058,Battery dies in 2 days,"<p>My NordLock Pro dies in 48 hours.
+I tried new batteries and it still drains quickly.
+This is unacceptable.
+
+Sent from my iPhone</p>","My NordLock Pro dies in 48 hours.
+I tried new batteries and it still drains quickly.
+This is unacceptable.
+
+Sent from my iPhone",Tehniskā: NordLock Pro,
+T000317,2023-12-20,C0016,Battery problem with my lock,"My smart lock dies in 2 days.
+I changed batteries and it still dies.
+I can't rely on this.
+Also: 2 days.
+
+<br><br>--<br>NordTech Customer
+
+Order number: 101010","My smart lock dies in 2 days.
+I changed batteries and it still dies.
+I can't rely on this.
+Also: 2 days.
+
+--NordTech Customer
+
+Order number: 101010",Tehniskā: NordLock Pro,101010.0
+T000177,2023-12-11,C0008,Battery problem with my lock,"My smart lock dies in 48 hours.
+I tried new batteries and it still dies.
+This is unacceptable.
+
+Sent from my iPhone
+
+Ref: TX-100976","My smart lock dies in 48 hours.
+I tried new batteries and it still dies.
+This is unacceptable.
+
+Sent from my iPhone
+
+Ref: TX-100976",Tehniskā: NordLock Pro,100976.0
+T000235,2023-12-15,C0282,Battery problem with my lock,"My NordLock Pro dies in 48 hours.
+I changed batteries and it still drains quickly.
+I can't rely on this.
+
+Sent from my Android device","My NordLock Pro dies in 48 hours.
+I changed batteries and it still drains quickly.
+I can't rely on this.
+
+Sent from my Android device",Tehniskā: NordLock Pro,
+T000012,2023-11-22,C0244,NordLock Pro pairing issue,"<p>The app cannot connect to the lock.
+I tried resetting but it fails.
+Please advise.
+Also: wifi.
+
+Sent from my Android device</p><br><p>ASAP</p>
+
+Ref: TX-100207","The app cannot connect to the lock.
+I tried resetting but it fails.
+Please advise.
+Also: wifi.
+
+Sent from my Android deviceASAP
+
+Ref: TX-100207",Tehniskā: NordLock Pro,100207.0
+T000046,2023-11-28,C0118,Return request,"<p>I want to return this product.
+It is not as described.
+Please send return instructions.
+Also: money back.
+
+<br><br>--<br>NordTech Customer</p>
+
+Order number: 100914","I want to return this product.
+It is not as described.
+Please send return instructions.
+Also: money back.
+
+--NordTech Customer
+
+Order number: 100914",Finanses: Atgriešana,100914.0
+T000042,2023-11-27,C0182,Delivery delay,"<p>My delivery is stuck.
+Tracking shows pending.
+Where is my order?
+Also: courier.
+
+<p>Thanks</p><p>Customer</p></p><br><p>This is unacceptable.</p>
+
+My order #100267.","My delivery is stuck.
+Tracking shows pending.
+Where is my order?
+Also: courier.
+
+ThanksCustomerThis is unacceptable.
+
+My order #100267.",Loģistika: Piegāde,100267.0
+T000027,2023-11-25,C0187,Very disappointed,"<p>The product is broken.
+Poor quality.
+I want a replacement.
+
+<br><br>--<br>NordTech Customer</p>
+
+My order #100628.","The product is broken.
+Poor quality.
+I want a replacement.
+
+--NordTech Customer
+
+My order #100628.",Vispārējs jautājums,100628.0
+T000032,2023-11-25,C0014,Delivery delay,"My delivery is stuck.
+Tracking shows pending.
+This is taking too long.
+
+<p>Thanks</p><p>Customer</p>","My delivery is stuck.
+Tracking shows pending.
+This is taking too long.
+
+ThanksCustomer",Loģistika: Piegāde,
+T000179,2023-12-11,C0075,Battery dies in 2 days,"My NordLock Pro dies in 2 days.
+I tried new batteries and it still drains quickly.
+Please help ASAP.
+
+Sent from my Android device
+
+Ref: TX-100871","My NordLock Pro dies in 2 days.
+I tried new batteries and it still drains quickly.
+Please help ASAP.
+
+Sent from my Android device
+
+Ref: TX-100871",Tehniskā: NordLock Pro,100871.0
+T000035,2023-11-25,C0157,NordLock Pro battery drains fast,"<p>My NordLock Pro dies in 48 hours.
+I tried new batteries and it still dies.
+This is unacceptable.
+Also: dead battery.
+
+—
+Regards,
+A very unhappy customer</p><br><p>This is unacceptable.</p>
+
+Order number: 100059","My NordLock Pro dies in 48 hours.
+I tried new batteries and it still dies.
+This is unacceptable.
+Also: dead battery.
+
+—
+Regards,
+A very unhappy customerThis is unacceptable.
+
+Order number: 100059",Tehniskā: NordLock Pro,100059.0
+T000198,2023-12-12,C0052,NordLock Pro battery drains fast,"<p>My smart lock dies in 2 days.
+I changed batteries and it still dies.
+I can't rely on this.
+
+Sent from my iPhone</p>
+
+My order #100999.","My smart lock dies in 2 days.
+I changed batteries and it still dies.
+I can't rely on this.
+
+Sent from my iPhone
+
+My order #100999.",Tehniskā: NordLock Pro,100999.0
+T000092,2023-12-03,C0059,Battery problem with my lock,"<p>My NordLock Pro dies in 2 days.
+I changed batteries and it still dies.
+This is unacceptable.
+
+<br><br>--<br>NordTech Customer</p>
+
+Order number: 100686","My NordLock Pro dies in 2 days.
+I changed batteries and it still dies.
+This is unacceptable.
+
+--NordTech Customer
+
+Order number: 100686",Tehniskā: NordLock Pro,100686.0
+T000185,2023-12-11,C0066,Can't connect the app,"<p>The app cannot connect to WiFi.
+I tried pairing again but it fails.
+It worked once and then stopped.
+
+—
+Regards,
+A very unhappy customer</p><br><p>This is unacceptable.</p>
+
+My order #100663.","The app cannot connect to WiFi.
+I tried pairing again but it fails.
+It worked once and then stopped.
+
+—
+Regards,
+A very unhappy customerThis is unacceptable.
+
+My order #100663.",Tehniskā: NordLock Pro,100663.0
+T000058,2023-11-29,C0038,App cannot connect to WiFi,"<p>The app cannot connect to the lock.
+I tried reinstalling the app but it fails.
+Please advise.
+
+<p>Thanks</p><p>Customer</p></p>
+
+My order #100350.","The app cannot connect to the lock.
+I tried reinstalling the app but it fails.
+Please advise.
+
+ThanksCustomer
+
+My order #100350.",Tehniskā: NordLock Pro,100350.0
+T000265,2023-12-17,C0301,Can't open the door,"<p>I am stuck outside — the lock does not respond.
+The app shows not responding.
+I need immediate assistance.
+
+—
+Regards,
+A very unhappy customer</p>
+
+Ref: TX-100644","I am stuck outside — the lock does not respond.
+The app shows not responding.
+I need immediate assistance.
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-100644",Tehniskā: NordLock Pro,100644.0
+T000109,2023-12-05,C0064,Product defective,"<p>The product is defective.
+This should not happen.
+What are my options?
+
+<p>Thanks</p><p>Customer</p></p>","The product is defective.
+This should not happen.
+What are my options?
+
+ThanksCustomer",Vispārējs jautājums,
+T000072,2023-11-30,C0005,Not working as expected,"The product is defective.
+Very disappointed.
+What are my options?
+
+Sent from my iPhone
+
+Order number: 100453","The product is defective.
+Very disappointed.
+What are my options?
+
+Sent from my iPhone
+
+Order number: 100453",Vispārējs jautājums,100453.0
+T000188,2023-12-11,C0029,Battery dies in 2 days,"My NordLock Pro battery drains in a day.
+I changed batteries and it still dies.
+Please help ASAP.
+Also: battery life.
+
+Sent from my Android device","My NordLock Pro battery drains in a day.
+I changed batteries and it still dies.
+Please help ASAP.
+Also: battery life.
+
+Sent from my Android device",Tehniskā: NordLock Pro,
+T000208,2023-12-13,C0011,Battery problem with my lock,"<p>My smart lock battery drains in 48 hours.
+I changed batteries and it still drains quickly.
+Please help ASAP.
+
+Sent from my iPhone</p>
+
+Ref: TX-100799","My smart lock battery drains in 48 hours.
+I changed batteries and it still drains quickly.
+Please help ASAP.
+
+Sent from my iPhone
+
+Ref: TX-100799",Tehniskā: NordLock Pro,100799.0
+T000162,2023-12-10,C0129,Battery dies in 2 days,"My smart lock dies in a day.<br>I changed batteries and it still dies.<br>I can't rely on this.<br>Also: dead battery.<br><br>Sent from my iPhone
+
+Ref: TX-100074","My smart lock dies in a day.I changed batteries and it still dies.I can't rely on this.Also: dead battery.Sent from my iPhone
+
+Ref: TX-100074",Tehniskā: NordLock Pro,100074.0
+T000116,2023-12-06,C0084,NordLock Pro battery drains fast,"<p>My smart lock battery drains in 48 hours.
+I tried new batteries and it still drains quickly.
+Please help ASAP.
+
+Sent from my Android device</p><br><p>This is unacceptable.</p>
+
+My order #100854.","My smart lock battery drains in 48 hours.
+I tried new batteries and it still drains quickly.
+Please help ASAP.
+
+Sent from my Android deviceThis is unacceptable.
+
+My order #100854.",Tehniskā: NordLock Pro,100854.0
+T000155,2023-12-09,C0158,Battery problem with my lock,"My smart lock battery drains in 48 hours.<br>I tried new batteries and it still dies.<br>I can't rely on this.<br><br>—<br>Regards,<br>A very unhappy customer","My smart lock battery drains in 48 hours.I tried new batteries and it still dies.I can't rely on this.—Regards,A very unhappy customer",Tehniskā: NordLock Pro,
+T000031,2023-11-25,C0224,Refund for my purchase,I want to return this product.<br>It is defective.<br>I need my money back.<br>Also: want a refund.<br><br>Sent from my Android device,I want to return this product.It is defective.I need my money back.Also: want a refund.Sent from my Android device,Finanses: Atgriešana,
+T000036,2023-11-25,C0203,Refund for my purchase,"I want to get a refund for this product.
+It is not as described.
+Please send return instructions.
+
+Sent from my Android device","I want to get a refund for this product.
+It is not as described.
+Please send return instructions.
+
+Sent from my Android device",Finanses: Atgriešana,
+T000073,2023-11-30,C0135,Not working as expected,"<p>The product is not working.
+Poor quality.
+I want a replacement.
+
+<p>Thanks</p><p>Customer</p></p><br><p>Please help!</p>
+
+My order #100696.","The product is not working.
+Poor quality.
+I want a replacement.
+
+ThanksCustomerPlease help!
+
+My order #100696.",Vispārējs jautājums,100696.0
+T000240,2023-12-15,C0035,Battery dies in 2 days,"My NordLock Pro dies in a day.
+I tried new batteries and it still drains quickly.
+Please help ASAP.
+
+Sent from my iPhone","My NordLock Pro dies in a day.
+I tried new batteries and it still drains quickly.
+Please help ASAP.
+
+Sent from my iPhone",Tehniskā: NordLock Pro,
+T000318,2023-12-20,C0010,App cannot connect to WiFi,The app cannot connect to WiFi.<br>I tried resetting but it fails.<br>It worked once and then stopped.<br>Also: app won't connect.<br><br>Sent from my iPhone,The app cannot connect to WiFi.I tried resetting but it fails.It worked once and then stopped.Also: app won't connect.Sent from my iPhone,Vispārējs jautājums,
+T000326,2023-12-21,C0058,Delivery delay,"My delivery is delayed.
+Tracking shows pending.
+Where is my order?
+
+<p>Thanks</p><p>Customer</p>
+
+Ref: TX-100774","My delivery is delayed.
+Tracking shows pending.
+Where is my order?
+
+ThanksCustomer
+
+Ref: TX-100774",Loģistika: Piegāde,100774.0
+T000051,2023-11-28,C0125,Where is my order?,"My delivery is late.<br>Tracking shows pending.<br>This is taking too long.<br><br><p>Thanks</p><p>Customer</p>
+
+My order #100325.","My delivery is late.Tracking shows pending.This is taking too long.ThanksCustomer
+
+My order #100325.",Loģistika: Piegāde,100325.0
+T000316,2023-12-20,C0042,Where is my order?,"My delivery is late.<br>Tracking shows in transit for days.<br>Please update me.<br>Also: still not received.<br><br><br><br>--<br>NordTech Customer
+
+My order #100512.","My delivery is late.Tracking shows in transit for days.Please update me.Also: still not received.--NordTech Customer
+
+My order #100512.",Loģistika: Piegāde,100512.0
+T000319,2023-12-20,C0316,Can't open the door,"I am locked out — the lock will not unlock.
+The app shows offline.
+This is urgent.
+
+<p>Thanks</p><p>Customer</p>","I am locked out — the lock will not unlock.
+The app shows offline.
+This is urgent.
+
+ThanksCustomer",Tehniskā: NordLock Pro,
+T000083,2023-12-02,C0023,Tracking shows no updates,"<p>My delivery is late.
+Tracking shows in transit for days.
+This is taking too long.
+Also: tracking.
+
+Sent from my Android device</p>
+
+My order #100571.","My delivery is late.
+Tracking shows in transit for days.
+This is taking too long.
+Also: tracking.
+
+Sent from my Android device
+
+My order #100571.",Loģistika: Piegāde,100571.0
+T000008,2023-11-21,C0166,Tracking shows no updates,My delivery is stuck.<br>Tracking shows pending.<br>Please update me.<br><br>Sent from my Android device,My delivery is stuck.Tracking shows pending.Please update me.Sent from my Android device,Loģistika: Piegāde,
+T000241,2023-12-15,C0218,Can't open the door,"<p>I am stuck outside — the lock will not unlock.
+The app shows not responding.
+I can't get into my house.
+
+<p>Thanks</p><p>Customer</p></p>
+
+Ref: TX-101105","I am stuck outside — the lock will not unlock.
+The app shows not responding.
+I can't get into my house.
+
+ThanksCustomer
+
+Ref: TX-101105",Tehniskā: NordLock Pro,101105.0
+T000043,2023-11-27,C0307,Product defective,"The product is broken.
+This should not happen.
+I want a replacement.
+
+<br><br>--<br>NordTech Customer","The product is broken.
+This should not happen.
+I want a replacement.
+
+--NordTech Customer",Vispārējs jautājums,
+T000059,2023-11-29,C0012,Not working as expected,"The product is not working.
+Poor quality.
+Please help.
+
+Sent from my iPhone
+
+Order number: 100306","The product is not working.
+Poor quality.
+Please help.
+
+Sent from my iPhone
+
+Order number: 100306",Vispārējs jautājums,100306.0
+T000255,2023-12-16,C0046,Very disappointed,"<p>The product is defective.
+This should not happen.
+Please help.
+
+—
+Regards,
+A very unhappy customer</p>
+
+My order #100861.","The product is defective.
+This should not happen.
+Please help.
+
+—
+Regards,
+A very unhappy customer
+
+My order #100861.",Vispārējs jautājums,100861.0
+T000015,2023-11-23,C0065,Refund for my purchase,"I want to return this product.
+It is not working.
+I need my money back.
+Also: RMA.
+
+<p>Thanks</p><p>Customer</p>
+
+My order #101197.","I want to return this product.
+It is not working.
+I need my money back.
+Also: RMA.
+
+ThanksCustomer
+
+My order #101197.",Finanses: Atgriešana,101197.0
+T000323,2023-12-20,C0099,Delivery delay,"My delivery is late.<br>Tracking shows no updates.<br>Please update me.<br><br>Sent from my Android device
+
+My order #100258.","My delivery is late.Tracking shows no updates.Please update me.Sent from my Android device
+
+My order #100258.",Loģistika: Piegāde,100258.0
+T000284,2023-12-18,C0307,I want a refund,"I want to get a refund for this product.<br>It is defective.<br>How do I start an RMA?<br><br><p>Thanks</p><p>Customer</p>
+
+Ref: TX-101115","I want to get a refund for this product.It is defective.How do I start an RMA?ThanksCustomer
+
+Ref: TX-101115",Finanses: Atgriešana,101115.0
+T000131,2023-12-08,C0023,Battery problem with my lock,"My smart lock battery drains in a day.<br>I tried new batteries and it still dies.<br>This is unacceptable.<br><br>Sent from my iPhone
+
+Order number: 100655","My smart lock battery drains in a day.I tried new batteries and it still dies.This is unacceptable.Sent from my iPhone
+
+Order number: 100655",Tehniskā: NordLock Pro,100655.0
+T000193,2023-12-12,C0238,I want a refund,I want to get a refund for this product.<br>It is not working.<br>How do I start an RMA?<br>Also: refund.<br><br>Sent from my Android device,I want to get a refund for this product.It is not working.How do I start an RMA?Also: refund.Sent from my Android device,Finanses: Atgriešana,
+T000203,2023-12-13,C0030,Can't connect the app,"The app will not connect to WiFi.<br>I tried reinstalling the app but it fails.<br>Please advise.<br><br><p>Thanks</p><p>Customer</p>
+
+Order number: 101094","The app will not connect to WiFi.I tried reinstalling the app but it fails.Please advise.ThanksCustomer
+
+Order number: 101094",Vispārējs jautājums,101094.0
+T000218,2023-12-13,C0031,NordLock Pro battery drains fast,"<p>My NordLock Pro battery drains in 48 hours.
+I tried new batteries and it still dies.
+I can't rely on this.
+Also: battery dies.
+
+<p>Thanks</p><p>Customer</p></p><br><p>Please help!</p>","My NordLock Pro battery drains in 48 hours.
+I tried new batteries and it still dies.
+I can't rely on this.
+Also: battery dies.
+
+ThanksCustomerPlease help!",Tehniskā: NordLock Pro,
+T000060,2023-11-29,C0039,I want a refund,"I want to get a refund for this product.
+It is defective.
+How do I start an RMA?
+
+—
+Regards,
+A very unhappy customer","I want to get a refund for this product.
+It is defective.
+How do I start an RMA?
+
+—
+Regards,
+A very unhappy customer",Finanses: Atgriešana,
+T000236,2023-12-15,C0090,NordLock Pro battery drains fast,"<p>My NordLock Pro dies in 48 hours.
+I tried new batteries and it still drains quickly.
+Please help ASAP.
+
+<br><br>--<br>NordTech Customer</p><br><p>This is unacceptable.</p>
+
+Ref: TX-100171","My NordLock Pro dies in 48 hours.
+I tried new batteries and it still drains quickly.
+Please help ASAP.
+
+--NordTech CustomerThis is unacceptable.
+
+Ref: TX-100171",Tehniskā: NordLock Pro,100171.0
+T000304,2023-12-19,C0182,NordLock Pro pairing issue,"The app cannot connect to the lock.<br>I tried reinstalling the app but it fails.<br>Is there a fix?<br><br>Sent from my Android device
+
+My order #100267.","The app cannot connect to the lock.I tried reinstalling the app but it fails.Is there a fix?Sent from my Android device
+
+My order #100267.",Tehniskā: NordLock Pro,100267.0
+T000071,2023-11-30,C0178,Where is my order?,"My delivery is delayed.
+Tracking shows no updates.
+This is taking too long.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100986","My delivery is delayed.
+Tracking shows no updates.
+This is taking too long.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100986",Loģistika: Piegāde,100986.0
+T000082,2023-12-02,C0103,Very disappointed,"The product is not working.<br>Poor quality.<br>What are my options?<br><br>—<br>Regards,<br>A very unhappy customer
+
+Order number: 101103","The product is not working.Poor quality.What are my options?—Regards,A very unhappy customer
+
+Order number: 101103",Vispārējs jautājums,101103.0
+T000190,2023-12-11,C0041,Delivery delay,"<p>My delivery is delayed.
+Tracking shows in transit for days.
+Where is my order?
+
+—
+Regards,
+A very unhappy customer</p>
+
+My order #100790.","My delivery is delayed.
+Tracking shows in transit for days.
+Where is my order?
+
+—
+Regards,
+A very unhappy customer
+
+My order #100790.",Loģistika: Piegāde,100790.0
+T000171,2023-12-10,C0075,Battery problem with my lock,"<p>My NordLock Pro battery drains in 2 days.
+I changed batteries and it still dies.
+I can't rely on this.
+Also: battery dies.
+
+—
+Regards,
+A very unhappy customer</p><br><p>ASAP</p>","My NordLock Pro battery drains in 2 days.
+I changed batteries and it still dies.
+I can't rely on this.
+Also: battery dies.
+
+—
+Regards,
+A very unhappy customerASAP",Tehniskā: NordLock Pro,
+T000180,2023-12-11,C0187,Where is my order?,"My delivery is stuck.
+Tracking shows no updates.
+This is taking too long.
+
+Sent from my Android device
+
+My order #100954.","My delivery is stuck.
+Tracking shows no updates.
+This is taking too long.
+
+Sent from my Android device
+
+My order #100954.",Loģistika: Piegāde,100954.0
+T000214,2023-12-13,C0135,Not working as expected,"<p>The product is defective.
+This should not happen.
+I want a replacement.
+Also: defective.
+
+Sent from my iPhone</p>
+
+My order #100696.","The product is defective.
+This should not happen.
+I want a replacement.
+Also: defective.
+
+Sent from my iPhone
+
+My order #100696.",Vispārējs jautājums,100696.0
+T000084,2023-12-02,C0081,Delivery delay,"<p>My delivery is late.
+Tracking shows in transit for days.
+Please update me.
+Also: where is my order.
+
+—
+Regards,
+A very unhappy customer</p><br><p>This is unacceptable.</p>
+
+My order #100162.","My delivery is late.
+Tracking shows in transit for days.
+Please update me.
+Also: where is my order.
+
+—
+Regards,
+A very unhappy customerThis is unacceptable.
+
+My order #100162.",Loģistika: Piegāde,100162.0
+T000165,2023-12-10,C0271,NordLock Pro battery drains fast,"My NordLock Pro dies in 48 hours.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+Sent from my iPhone","My NordLock Pro dies in 48 hours.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+Sent from my iPhone",Tehniskā: NordLock Pro,
+T000270,2023-12-17,C0085,Can't connect the app,The app will not connect to the lock.<br>I tried pairing again but it fails.<br>Is there a fix?<br><br><p>Thanks</p><p>Customer</p>,The app will not connect to the lock.I tried pairing again but it fails.Is there a fix?ThanksCustomer,Tehniskā: NordLock Pro,
+T000156,2023-12-09,C0066,Battery problem with my lock,"My NordLock Pro dies in a day.
+I changed batteries and it still drains quickly.
+This is unacceptable.
+
+<p>Thanks</p><p>Customer</p>
+
+My order #100663.","My NordLock Pro dies in a day.
+I changed batteries and it still drains quickly.
+This is unacceptable.
+
+ThanksCustomer
+
+My order #100663.",Tehniskā: NordLock Pro,100663.0
+T000090,2023-12-03,C0035,Battery dies in 2 days,"My NordLock Pro battery drains in 48 hours.<br>I tried new batteries and it still dies.<br>Please help ASAP.<br>Also: battery drains.<br><br><br><br>--<br>NordTech Customer
+
+My order #100918.","My NordLock Pro battery drains in 48 hours.I tried new batteries and it still dies.Please help ASAP.Also: battery drains.--NordTech Customer
+
+My order #100918.",Tehniskā: NordLock Pro,100918.0
+T000237,2023-12-15,C0028,App cannot connect to WiFi,"The app cannot connect to the lock.<br>I tried resetting but it fails.<br>Is there a fix?<br><br><br><br>--<br>NordTech Customer
+
+Order number: 100959","The app cannot connect to the lock.I tried resetting but it fails.Is there a fix?--NordTech Customer
+
+Order number: 100959",Tehniskā: NordLock Pro,100959.0
+T000220,2023-12-14,C0126,NordLock Pro battery drains fast,"<p>My NordLock Pro battery drains in 2 days.
+I changed batteries and it still dies.
+This is unacceptable.
+
+<br><br>--<br>NordTech Customer</p><br><p>Please help!</p>
+
+My order #100239.","My NordLock Pro battery drains in 2 days.
+I changed batteries and it still dies.
+This is unacceptable.
+
+--NordTech CustomerPlease help!
+
+My order #100239.",Tehniskā: NordLock Pro,100239.0
+T000004,2023-11-21,C0143,App cannot connect to WiFi,"<p>The app will not connect to WiFi.
+I tried pairing again but it fails.
+It worked once and then stopped.
+
+Sent from my Android device</p>","The app will not connect to WiFi.
+I tried pairing again but it fails.
+It worked once and then stopped.
+
+Sent from my Android device",Tehniskā: NordLock Pro,
+T000105,2023-12-05,C0042,Where is my order?,"<p>My delivery is late.
+Tracking shows no updates.
+This is taking too long.
+Also: still not received.
+
+Sent from my Android device</p>
+
+Ref: TX-100512","My delivery is late.
+Tracking shows no updates.
+This is taking too long.
+Also: still not received.
+
+Sent from my Android device
+
+Ref: TX-100512",Loģistika: Piegāde,100512.0
+T000152,2023-12-09,C0024,Very disappointed,"The product is not working.<br>Very disappointed.<br>Please help.<br><br>Sent from my iPhone
+
+Order number: 101200","The product is not working.Very disappointed.Please help.Sent from my iPhone
+
+Order number: 101200",Vispārējs jautājums,101200.0
+T000253,2023-12-16,C0198,NordLock Pro battery drains fast,"My smart lock dies in a day.<br>I changed batteries and it still drains quickly.<br>I can't rely on this.<br><br><p>Thanks</p><p>Customer</p>
+
+My order #100746.","My smart lock dies in a day.I changed batteries and it still drains quickly.I can't rely on this.ThanksCustomer
+
+My order #100746.",Tehniskā: NordLock Pro,100746.0
+T000207,2023-12-13,C0004,Return request,I want to get a refund for this product.<br>It is defective.<br>Please send return instructions.<br><br><p>Thanks</p><p>Customer</p>,I want to get a refund for this product.It is defective.Please send return instructions.ThanksCustomer,Finanses: Atgriešana,
+T000026,2023-11-25,C0249,Delivery delay,"My delivery is late.
+Tracking shows pending.
+Please update me.
+
+Sent from my Android device
+
+Order number: 100219","My delivery is late.
+Tracking shows pending.
+Please update me.
+
+Sent from my Android device
+
+Order number: 100219",Loģistika: Piegāde,100219.0
+T000153,2023-12-09,C0057,Battery dies in 2 days,"My NordLock Pro dies in 2 days.<br>I tried new batteries and it still drains quickly.<br>This is unacceptable.<br><br>Sent from my iPhone
+
+Order number: 100758","My NordLock Pro dies in 2 days.I tried new batteries and it still drains quickly.This is unacceptable.Sent from my iPhone
+
+Order number: 100758",Tehniskā: NordLock Pro,100758.0
+T000001,2023-11-20,C0200,Delivery delay,"My delivery is late.
+Tracking shows no updates.
+Where is my order?
+Also: where is my order.
+
+<br><br>--<br>NordTech Customer
+
+Ref: TX-100470","My delivery is late.
+Tracking shows no updates.
+Where is my order?
+Also: where is my order.
+
+--NordTech Customer
+
+Ref: TX-100470",Loģistika: Piegāde,100470.0
+T000106,2023-12-05,C0047,NordLock Pro won't unlock,"I am locked out — the lock does not respond.
+The app shows not responding.
+I can't get into my house.
+Also: locked out.
+
+Sent from my Android device
+
+Order number: 100859","I am locked out — the lock does not respond.
+The app shows not responding.
+I can't get into my house.
+Also: locked out.
+
+Sent from my Android device
+
+Order number: 100859",Tehniskā: NordLock Pro,100859.0
+T000313,2023-12-20,C0030,I want a refund,"<p>I want to get a refund for this product.
+It is defective.
+I need my money back.
+
+Sent from my Android device</p><br><p>Please help!</p>","I want to get a refund for this product.
+It is defective.
+I need my money back.
+
+Sent from my Android devicePlease help!",Finanses: Atgriešana,
+T000132,2023-12-08,C0057,Locked out of my home,"I am stuck outside — the lock does not respond.<br>The app shows not responding.<br>I can't get into my house.<br>Also: stuck outside.<br><br>—<br>Regards,<br>A very unhappy customer
+
+Order number: 100758","I am stuck outside — the lock does not respond.The app shows not responding.I can't get into my house.Also: stuck outside.—Regards,A very unhappy customer
+
+Order number: 100758",Tehniskā: NordLock Pro,100758.0
+T000039,2023-11-26,C0042,Delivery delay,"<p>My delivery is late.
+Tracking shows no updates.
+Where is my order?
+
+—
+Regards,
+A very unhappy customer</p>
+
+Order number: 100512","My delivery is late.
+Tracking shows no updates.
+Where is my order?
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100512",Loģistika: Piegāde,100512.0
+T000259,2023-12-16,C0003,Locked out of my home,"<p>I am stuck outside — the lock will not unlock.
+The app shows offline.
+This is urgent.
+Also: can't unlock.
+
+—
+Regards,
+A very unhappy customer</p><br><p>ASAP</p>
+
+My order #101005.","I am stuck outside — the lock will not unlock.
+The app shows offline.
+This is urgent.
+Also: can't unlock.
+
+—
+Regards,
+A very unhappy customerASAP
+
+My order #101005.",Tehniskā: NordLock Pro,101005.0
+T000239,2023-12-15,C0129,Battery problem with my lock,My NordLock Pro battery drains in a day.<br>I tried new batteries and it still dies.<br>Please help ASAP.<br><br><p>Thanks</p><p>Customer</p>,My NordLock Pro battery drains in a day.I tried new batteries and it still dies.Please help ASAP.ThanksCustomer,Tehniskā: NordLock Pro,
+T000249,2023-12-16,C0282,NordLock Pro pairing issue,"The app will not connect to WiFi.<br>I tried resetting but it fails.<br>Is there a fix?<br><br>Sent from my Android device
+
+My order #100815.","The app will not connect to WiFi.I tried resetting but it fails.Is there a fix?Sent from my Android device
+
+My order #100815.",Vispārējs jautājums,100815.0
+T000019,2023-11-24,C0083,Battery problem with my lock,"<p>My smart lock battery drains in a day.
+I changed batteries and it still dies.
+This is unacceptable.
+
+Sent from my Android device</p><br><p>This is unacceptable.</p>
+
+My order #100568.","My smart lock battery drains in a day.
+I changed batteries and it still dies.
+This is unacceptable.
+
+Sent from my Android deviceThis is unacceptable.
+
+My order #100568.",Tehniskā: NordLock Pro,100568.0
+T000117,2023-12-06,C0103,NordLock Pro pairing issue,"The app will not connect to WiFi.<br>I tried reinstalling the app but it fails.<br>It worked once and then stopped.<br><br><br><br>--<br>NordTech Customer
+
+My order #101103.","The app will not connect to WiFi.I tried reinstalling the app but it fails.It worked once and then stopped.--NordTech Customer
+
+My order #101103.",Vispārējs jautājums,101103.0
+T000322,2023-12-20,C0034,NordLock Pro won't unlock,"I am stuck outside — the lock does not respond.
+The app shows offline.
+This is urgent.
+
+Sent from my iPhone","I am stuck outside — the lock does not respond.
+The app shows offline.
+This is urgent.
+
+Sent from my iPhone",Tehniskā: NordLock Pro,
+T000017,2023-11-24,C0033,NordLock Pro won't unlock,"I am stuck outside — the lock will not unlock.
+The app shows offline.
+This is urgent.
+Also: can't get in.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 101185","I am stuck outside — the lock will not unlock.
+The app shows offline.
+This is urgent.
+Also: can't get in.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 101185",Tehniskā: NordLock Pro,101185.0
+T000134,2023-12-08,C0199,NordLock Pro battery drains fast,"<p>My smart lock dies in a day.
+I tried new batteries and it still dies.
+This is unacceptable.
+
+Sent from my iPhone</p>
+
+Ref: TX-100140","My smart lock dies in a day.
+I tried new batteries and it still dies.
+This is unacceptable.
+
+Sent from my iPhone
+
+Ref: TX-100140",Tehniskā: NordLock Pro,100140.0
+T000069,2023-11-30,C0018,Not working as expected,"The product is defective.
+This should not happen.
+Please help.
+
+Sent from my Android device
+
+Ref: TX-100534","The product is defective.
+This should not happen.
+Please help.
+
+Sent from my Android device
+
+Ref: TX-100534",Vispārējs jautājums,100534.0
+T000152,2023-12-09,C0024,Very disappointed,"The product is not working.<br>Very disappointed.<br>Please help.<br><br>Sent from my iPhone
+
+Order number: 101200","The product is not working.Very disappointed.Please help.Sent from my iPhone
+
+Order number: 101200",Vispārējs jautājums,101200.0
+T000095,2023-12-03,C0064,Return request,"I want to return this product.<br>It is defective.<br>How do I start an RMA?<br>Also: want a refund.<br><br>—<br>Regards,<br>A very unhappy customer
+
+My order #100566.","I want to return this product.It is defective.How do I start an RMA?Also: want a refund.—Regards,A very unhappy customer
+
+My order #100566.",Finanses: Atgriešana,100566.0
+T000301,2023-12-19,C0017,NordLock Pro pairing issue,"<p>The app will not connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+
+<p>Thanks</p><p>Customer</p></p>","The app will not connect to WiFi.
+I tried resetting but it fails.
+Please advise.
+
+ThanksCustomer",Vispārējs jautājums,
+T000289,2023-12-18,C0183,I want a refund,"I want to get a refund for this product.
+It is not as described.
+How do I start an RMA?
+Also: refund.
+
+<br><br>--<br>NordTech Customer","I want to get a refund for this product.
+It is not as described.
+How do I start an RMA?
+Also: refund.
+
+--NordTech Customer",Finanses: Atgriešana,
+T000119,2023-12-06,C0166,Not working as expected,"The product is defective.
+Poor quality.
+What are my options?
+Also: defective.
+
+<br><br>--<br>NordTech Customer
+
+Order number: 100689","The product is defective.
+Poor quality.
+What are my options?
+Also: defective.
+
+--NordTech Customer
+
+Order number: 100689",Vispārējs jautājums,100689.0
+T000112,2023-12-06,C0097,Product defective,The product is defective.<br>Poor quality.<br>What are my options?<br><br><br><br>--<br>NordTech Customer,The product is defective.Poor quality.What are my options?--NordTech Customer,Vispārējs jautājums,
+T000287,2023-12-18,C0048,NordLock Pro pairing issue,"The app will not connect to the lock.<br>I tried reinstalling the app but it fails.<br>Is there a fix?<br>Also: connectivity.<br><br>Sent from my Android device
+
+My order #100066.","The app will not connect to the lock.I tried reinstalling the app but it fails.Is there a fix?Also: connectivity.Sent from my Android device
+
+My order #100066.",Tehniskā: NordLock Pro,100066.0
+T000110,2023-12-05,C0113,Battery problem with my lock,"<p>My smart lock dies in 2 days.
+I changed batteries and it still dies.
+This is unacceptable.
+
+—
+Regards,
+A very unhappy customer</p>
+
+My order #100122.","My smart lock dies in 2 days.
+I changed batteries and it still dies.
+This is unacceptable.
+
+—
+Regards,
+A very unhappy customer
+
+My order #100122.",Tehniskā: NordLock Pro,100122.0
+T000057,2023-11-29,C0118,Very disappointed,"The product is defective.
+Poor quality.
+I want a replacement.
+
+Sent from my iPhone
+
+My order #100914.","The product is defective.
+Poor quality.
+I want a replacement.
+
+Sent from my iPhone
+
+My order #100914.",Vispārējs jautājums,100914.0
+T000128,2023-12-08,C0002,Can't connect the app,"<p>The app will not connect to WiFi.
+I tried pairing again but it fails.
+Is there a fix?
+
+—
+Regards,
+A very unhappy customer</p><br><p>This is unacceptable.</p>
+
+Order number: 100748","The app will not connect to WiFi.
+I tried pairing again but it fails.
+Is there a fix?
+
+—
+Regards,
+A very unhappy customerThis is unacceptable.
+
+Order number: 100748",Tehniskā: NordLock Pro,100748.0
+T000305,2023-12-19,C0244,Battery problem with my lock,"My smart lock dies in 2 days.<br>I changed batteries and it still dies.<br>I can't rely on this.<br><br><p>Thanks</p><p>Customer</p>
+
+My order #100207.","My smart lock dies in 2 days.I changed batteries and it still dies.I can't rely on this.ThanksCustomer
+
+My order #100207.",Tehniskā: NordLock Pro,100207.0
+T000183,2023-12-11,C0010,NordLock Pro won't unlock,"<p>I am locked out — the lock will not unlock.
+The app shows not responding.
+This is urgent.
+
+Sent from my iPhone</p><br><p>This is unacceptable.</p>
+
+Ref: TX-100813","I am locked out — the lock will not unlock.
+The app shows not responding.
+This is urgent.
+
+Sent from my iPhoneThis is unacceptable.
+
+Ref: TX-100813",Tehniskā: NordLock Pro,100813.0
+T000228,2023-12-14,C0282,Battery dies in 2 days,"<p>My smart lock battery drains in a day.
+I changed batteries and it still drains quickly.
+This is unacceptable.
+
+<br><br>--<br>NordTech Customer</p>
+
+My order #100815.","My smart lock battery drains in a day.
+I changed batteries and it still drains quickly.
+This is unacceptable.
+
+--NordTech Customer
+
+My order #100815.",Tehniskā: NordLock Pro,100815.0
+T000210,2023-12-13,C0019,Very disappointed,"The product is not working.<br>This should not happen.<br>Please help.<br><br><p>Thanks</p><p>Customer</p>
+
+Order number: 100784","The product is not working.This should not happen.Please help.ThanksCustomer
+
+Order number: 100784",Vispārējs jautājums,100784.0
+T000124,2023-12-07,C0124,Return request,"<p>I want to return this product.
+It is not working.
+Please send return instructions.
+Also: want a refund.
+
+<p>Thanks</p><p>Customer</p></p><br><p>This is unacceptable.</p>
+
+Order number: 100070","I want to return this product.
+It is not working.
+Please send return instructions.
+Also: want a refund.
+
+ThanksCustomerThis is unacceptable.
+
+Order number: 100070",Finanses: Atgriešana,100070.0
+T000040,2023-11-26,C0069,Tracking shows no updates,"My delivery is late.<br>Tracking shows no updates.<br>Please update me.<br><br>—<br>Regards,<br>A very unhappy customer","My delivery is late.Tracking shows no updates.Please update me.—Regards,A very unhappy customer",Loģistika: Piegāde,
+T000044,2023-11-27,C0135,Locked out of my home,"I am locked out — the lock will not unlock.<br>The app shows not responding.<br>This is urgent.<br>Also: door won't open.<br><br><p>Thanks</p><p>Customer</p>
+
+Order number: 100213","I am locked out — the lock will not unlock.The app shows not responding.This is urgent.Also: door won't open.ThanksCustomer
+
+Order number: 100213",Tehniskā: NordLock Pro,100213.0
+T000006,2023-11-21,C0018,Where is my order?,"My delivery is stuck.
+Tracking shows pending.
+This is taking too long.
+
+<br><br>--<br>NordTech Customer
+
+Order number: 100240","My delivery is stuck.
+Tracking shows pending.
+This is taking too long.
+
+--NordTech Customer
+
+Order number: 100240",Loģistika: Piegāde,100240.0
+T000299,2023-12-19,C0033,NordLock Pro pairing issue,"The app cannot connect to the lock.
+I tried resetting but it fails.
+Please advise.
+
+<br><br>--<br>NordTech Customer
+
+My order #100818.","The app cannot connect to the lock.
+I tried resetting but it fails.
+Please advise.
+
+--NordTech Customer
+
+My order #100818.",Tehniskā: NordLock Pro,100818.0
+T000230,2023-12-15,C0014,NordLock Pro battery drains fast,"<p>My NordLock Pro dies in a day.
+I tried new batteries and it still drains quickly.
+Please help ASAP.
+
+—
+Regards,
+A very unhappy customer</p>
+
+My order #101137.","My NordLock Pro dies in a day.
+I tried new batteries and it still drains quickly.
+Please help ASAP.
+
+—
+Regards,
+A very unhappy customer
+
+My order #101137.",Tehniskā: NordLock Pro,101137.0
+T000243,2023-12-15,C0026,Can't connect the app,"<p>The app cannot connect to WiFi.
+I tried pairing again but it fails.
+It worked once and then stopped.
+Also: app won't connect.
+
+<br><br>--<br>NordTech Customer</p><br><p>ASAP</p>","The app cannot connect to WiFi.
+I tried pairing again but it fails.
+It worked once and then stopped.
+Also: app won't connect.
+
+--NordTech CustomerASAP",Tehniskā: NordLock Pro,
+T000324,2023-12-20,C0025,NordLock Pro won't unlock,"<p>I am locked out — the lock does not respond.
+The app shows offline.
+I need immediate assistance.
+
+<p>Thanks</p><p>Customer</p></p><br><p>This is unacceptable.</p>
+
+Ref: TX-100523","I am locked out — the lock does not respond.
+The app shows offline.
+I need immediate assistance.
+
+ThanksCustomerThis is unacceptable.
+
+Ref: TX-100523",Tehniskā: NordLock Pro,100523.0
+T000320,2023-12-20,C0125,I want a refund,"I want to return this product.
+It is not as described.
+I need my money back.
+
+—
+Regards,
+A very unhappy customer","I want to return this product.
+It is not as described.
+I need my money back.
+
+—
+Regards,
+A very unhappy customer",Finanses: Atgriešana,
+T000329,2023-12-21,C0057,Where is my order?,"<p>My delivery is delayed.
+Tracking shows pending.
+Where is my order?
+
+<p>Thanks</p><p>Customer</p></p>","My delivery is delayed.
+Tracking shows pending.
+Where is my order?
+
+ThanksCustomer",Loģistika: Piegāde,
+T000135,2023-12-08,C0125,Battery dies in 2 days,"My NordLock Pro dies in a day.
+I tried new batteries and it still dies.
+This is unacceptable.
+Also: dead battery.
+
+<p>Thanks</p><p>Customer</p>
+
+My order #101032.","My NordLock Pro dies in a day.
+I tried new batteries and it still dies.
+This is unacceptable.
+Also: dead battery.
+
+ThanksCustomer
+
+My order #101032.",Tehniskā: NordLock Pro,101032.0
+T000081,2023-12-02,C0126,Very disappointed,"The product is broken.
+Poor quality.
+What are my options?
+
+<br><br>--<br>NordTech Customer
+
+Order number: 100239","The product is broken.
+Poor quality.
+What are my options?
+
+--NordTech Customer
+
+Order number: 100239",Vispārējs jautājums,100239.0
+T000242,2023-12-15,C0125,Return request,"<p>I want to return this product.
+It is not working.
+I need my money back.
+
+<p>Thanks</p><p>Customer</p></p><br><p>This is unacceptable.</p>","I want to return this product.
+It is not working.
+I need my money back.
+
+ThanksCustomerThis is unacceptable.",Finanses: Atgriešana,
+T000194,2023-12-12,C0042,Battery problem with my lock,"<p>My smart lock battery drains in a day.
+I tried new batteries and it still drains quickly.
+This is unacceptable.
+Also: battery drains.
+
+<br><br>--<br>NordTech Customer</p><br><p>Please help!</p>
+
+Order number: 100512","My smart lock battery drains in a day.
+I tried new batteries and it still drains quickly.
+This is unacceptable.
+Also: battery drains.
+
+--NordTech CustomerPlease help!
+
+Order number: 100512",Tehniskā: NordLock Pro,100512.0
+T000052,2023-11-28,C0030,Tracking shows no updates,"<p>My delivery is delayed.
+Tracking shows pending.
+This is taking too long.
+
+Sent from my Android device</p>","My delivery is delayed.
+Tracking shows pending.
+This is taking too long.
+
+Sent from my Android device",Loģistika: Piegāde,
+T000167,2023-12-10,C0085,Return request,"I want to return this product.
+It is not as described.
+How do I start an RMA?
+
+<br><br>--<br>NordTech Customer","I want to return this product.
+It is not as described.
+How do I start an RMA?
+
+--NordTech Customer",Vispārējs jautājums,
+T000030,2023-11-25,C0279,Where is my order?,"My delivery is late.
+Tracking shows in transit for days.
+Please update me.
+Also: tracking.
+
+Sent from my Android device
+
+My order #100965.","My delivery is late.
+Tracking shows in transit for days.
+Please update me.
+Also: tracking.
+
+Sent from my Android device
+
+My order #100965.",Loģistika: Piegāde,100965.0
+T000252,2023-12-16,C0034,NordLock Pro won't unlock,"I am stuck outside — the lock will not unlock.
+The app shows not responding.
+This is urgent.
+
+<p>Thanks</p><p>Customer</p>","I am stuck outside — the lock will not unlock.
+The app shows not responding.
+This is urgent.
+
+ThanksCustomer",Tehniskā: NordLock Pro,
+T000100,2023-12-04,C0028,Not working as expected,"The product is defective.<br>Poor quality.<br>I want a replacement.<br><br>Sent from my Android device
+
+Ref: TX-100767","The product is defective.Poor quality.I want a replacement.Sent from my Android device
+
+Ref: TX-100767",Vispārējs jautājums,100767.0
+T000074,2023-12-01,C0203,Where is my order?,"<p>My delivery is late.
+Tracking shows no updates.
+This is taking too long.
+
+Sent from my Android device</p>
+
+Order number: 100575","My delivery is late.
+Tracking shows no updates.
+This is taking too long.
+
+Sent from my Android device
+
+Order number: 100575",Loģistika: Piegāde,100575.0
+T000078,2023-12-01,C0054,Return request,"I want to get a refund for this product.<br>It is not as described.<br>I need my money back.<br>Also: money back.<br><br>Sent from my iPhone
+
+My order #100607.","I want to get a refund for this product.It is not as described.I need my money back.Also: money back.Sent from my iPhone
+
+My order #100607.",Finanses: Atgriešana,100607.0
+T000260,2023-12-16,C0218,NordLock Pro pairing issue,"The app cannot connect to WiFi.
+I tried resetting but it fails.
+It worked once and then stopped.
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-101105","The app cannot connect to WiFi.
+I tried resetting but it fails.
+It worked once and then stopped.
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-101105",Vispārējs jautājums,101105.0
+T000295,2023-12-19,C0017,Tracking shows no updates,"<p>My delivery is delayed.
+Tracking shows pending.
+Please update me.
+
+Sent from my iPhone</p><br><p>Please help!</p>
+
+Order number: 100977","My delivery is delayed.
+Tracking shows pending.
+Please update me.
+
+Sent from my iPhonePlease help!
+
+Order number: 100977",Loģistika: Piegāde,100977.0
+T000229,2023-12-14,C0042,NordLock Pro battery drains fast,"<p>My NordLock Pro battery drains in 48 hours.
+I changed batteries and it still drains quickly.
+Please help ASAP.
+Also: battery drains.
+
+—
+Regards,
+A very unhappy customer</p>","My NordLock Pro battery drains in 48 hours.
+I changed batteries and it still drains quickly.
+Please help ASAP.
+Also: battery drains.
+
+—
+Regards,
+A very unhappy customer",Tehniskā: NordLock Pro,
+T000244,2023-12-15,C0117,Battery problem with my lock,"My NordLock Pro battery drains in a day.
+I changed batteries and it still dies.
+Please help ASAP.
+
+<br><br>--<br>NordTech Customer
+
+My order #100455.","My NordLock Pro battery drains in a day.
+I changed batteries and it still dies.
+Please help ASAP.
+
+--NordTech Customer
+
+My order #100455.",Tehniskā: NordLock Pro,100455.0
+T000126,2023-12-07,C0028,Locked out of my home,"<p>I am stuck outside — the lock will not unlock.
+The app shows offline.
+This is urgent.
+Also: can't get in.
+
+Sent from my Android device</p><br><p>Please help!</p>
+
+Order number: 100767","I am stuck outside — the lock will not unlock.
+The app shows offline.
+This is urgent.
+Also: can't get in.
+
+Sent from my Android devicePlease help!
+
+Order number: 100767",Tehniskā: NordLock Pro,100767.0
+T000250,2023-12-16,C0042,Locked out of my home,"<p>I am stuck outside — the lock will not unlock.
+The app shows offline.
+I need immediate assistance.
+
+—
+Regards,
+A very unhappy customer</p>
+
+Ref: TX-100512","I am stuck outside — the lock will not unlock.
+The app shows offline.
+I need immediate assistance.
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-100512",Tehniskā: NordLock Pro,100512.0
+T000005,2023-11-21,C0114,Battery dies in 2 days,"My NordLock Pro dies in 48 hours.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+<br><br>--<br>NordTech Customer
+
+My order #100223.","My NordLock Pro dies in 48 hours.
+I tried new batteries and it still dies.
+I can't rely on this.
+
+--NordTech Customer
+
+My order #100223.",Tehniskā: NordLock Pro,100223.0
+T000047,2023-11-28,C0020,Tracking shows no updates,"My delivery is delayed.
+Tracking shows in transit for days.
+Please update me.
+Also: courier.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100363","My delivery is delayed.
+Tracking shows in transit for days.
+Please update me.
+Also: courier.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100363",Loģistika: Piegāde,100363.0
+T000154,2023-12-09,C0276,I want a refund,"I want to get a refund for this product.
+It is not as described.
+I need my money back.
+
+Sent from my iPhone
+
+Order number: 101147","I want to get a refund for this product.
+It is not as described.
+I need my money back.
+
+Sent from my iPhone
+
+Order number: 101147",Finanses: Atgriešana,101147.0
+T000029,2023-11-25,C0071,App cannot connect to WiFi,"The app will not connect to the lock.
+I tried pairing again but it fails.
+It worked once and then stopped.
+Also: connectivity.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100574","The app will not connect to the lock.
+I tried pairing again but it fails.
+It worked once and then stopped.
+Also: connectivity.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100574",Tehniskā: NordLock Pro,100574.0
+T000245,2023-12-16,C0126,NordLock Pro battery drains fast,"My NordLock Pro battery drains in 2 days.<br>I changed batteries and it still drains quickly.<br>This is unacceptable.<br><br>—<br>Regards,<br>A very unhappy customer
+
+Ref: TX-100239","My NordLock Pro battery drains in 2 days.I changed batteries and it still drains quickly.This is unacceptable.—Regards,A very unhappy customer
+
+Ref: TX-100239",Tehniskā: NordLock Pro,100239.0
+T000297,2023-12-19,C0267,Delivery delay,"My delivery is stuck.<br>Tracking shows pending.<br>Where is my order?<br>Also: courier.<br><br>—<br>Regards,<br>A very unhappy customer
+
+My order #100881.","My delivery is stuck.Tracking shows pending.Where is my order?Also: courier.—Regards,A very unhappy customer
+
+My order #100881.",Loģistika: Piegāde,100881.0
+T000010,2023-11-21,C0013,NordLock Pro battery drains fast,"<p>My NordLock Pro battery drains in a day.
+I tried new batteries and it still dies.
+Please help ASAP.
+
+<p>Thanks</p><p>Customer</p></p><br><p>ASAP</p>
+
+Ref: TX-100257","My NordLock Pro battery drains in a day.
+I tried new batteries and it still dies.
+Please help ASAP.
+
+ThanksCustomerASAP
+
+Ref: TX-100257",Tehniskā: NordLock Pro,100257.0
+T000279,2023-12-18,C0042,App cannot connect to WiFi,"The app cannot connect to the lock.<br>I tried pairing again but it fails.<br>Is there a fix?<br><br>—<br>Regards,<br>A very unhappy customer
+
+Ref: TX-100512","The app cannot connect to the lock.I tried pairing again but it fails.Is there a fix?—Regards,A very unhappy customer
+
+Ref: TX-100512",Tehniskā: NordLock Pro,100512.0
+T000219,2023-12-13,C0013,NordLock Pro won't unlock,"<p>I am stuck outside — the lock will not unlock.
+The app shows offline.
+I need immediate assistance.
+Also: locked out.
+
+—
+Regards,
+A very unhappy customer</p><br><p>ASAP</p>
+
+Order number: 101071","I am stuck outside — the lock will not unlock.
+The app shows offline.
+I need immediate assistance.
+Also: locked out.
+
+—
+Regards,
+A very unhappy customerASAP
+
+Order number: 101071",Tehniskā: NordLock Pro,101071.0
+T000199,2023-12-12,C0005,Battery dies in 2 days,"My smart lock dies in a day.
+I tried new batteries and it still dies.
+This is unacceptable.
+
+Sent from my Android device","My smart lock dies in a day.
+I tried new batteries and it still dies.
+This is unacceptable.
+
+Sent from my Android device",Tehniskā: NordLock Pro,
+T000068,2023-11-29,C0051,Return request,"<p>I want to return this product.
+It is not as described.
+How do I start an RMA?
+
+—
+Regards,
+A very unhappy customer</p>
+
+Ref: TX-100384","I want to return this product.
+It is not as described.
+How do I start an RMA?
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-100384",Vispārējs jautājums,100384.0
+T000113,2023-12-06,C0145,Tracking shows no updates,"<p>My delivery is delayed.
+Tracking shows in transit for days.
+Where is my order?
+Also: delivery late.
+
+Sent from my Android device</p>
+
+My order #100796.","My delivery is delayed.
+Tracking shows in transit for days.
+Where is my order?
+Also: delivery late.
+
+Sent from my Android device
+
+My order #100796.",Loģistika: Piegāde,100796.0
+T000248,2023-12-16,C0058,Where is my order?,"My delivery is stuck.<br>Tracking shows pending.<br>Please update me.<br><br>—<br>Regards,<br>A very unhappy customer","My delivery is stuck.Tracking shows pending.Please update me.—Regards,A very unhappy customer",Loģistika: Piegāde,
+T000053,2023-11-28,C0242,Product defective,"<p>The product is not working.
+Very disappointed.
+Please help.
+
+Sent from my Android device</p>","The product is not working.
+Very disappointed.
+Please help.
+
+Sent from my Android device",Vispārējs jautājums,
+T000311,2023-12-20,C0052,NordLock Pro battery drains fast,"<p>My NordLock Pro battery drains in a day.
+I changed batteries and it still dies.
+I can't rely on this.
+Also: battery drains.
+
+<p>Thanks</p><p>Customer</p></p>
+
+Order number: 101068","My NordLock Pro battery drains in a day.
+I changed batteries and it still dies.
+I can't rely on this.
+Also: battery drains.
+
+ThanksCustomer
+
+Order number: 101068",Tehniskā: NordLock Pro,101068.0
+T000332,2023-12-21,C0182,Locked out of my home,"I am stuck outside — the lock will not unlock.
+The app shows offline.
+This is urgent.
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-100267","I am stuck outside — the lock will not unlock.
+The app shows offline.
+This is urgent.
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-100267",Tehniskā: NordLock Pro,100267.0
+T000103,2023-12-05,C0037,Delivery delay,"<p>My delivery is stuck.
+Tracking shows no updates.
+Please update me.
+Also: courier.
+
+Sent from my Android device</p>","My delivery is stuck.
+Tracking shows no updates.
+Please update me.
+Also: courier.
+
+Sent from my Android device",Loģistika: Piegāde,
+T000108,2023-12-05,C0223,Product defective,"The product is not working.
+This should not happen.
+What are my options?
+
+Sent from my Android device
+
+Order number: 100682","The product is not working.
+This should not happen.
+What are my options?
+
+Sent from my Android device
+
+Order number: 100682",Vispārējs jautājums,100682.0
+T000127,2023-12-08,C0199,Delivery delay,"My delivery is late.
+Tracking shows in transit for days.
+Where is my order?
+
+<br><br>--<br>NordTech Customer
+
+My order #100140.","My delivery is late.
+Tracking shows in transit for days.
+Where is my order?
+
+--NordTech Customer
+
+My order #100140.",Loģistika: Piegāde,100140.0
+T000123,2023-12-07,C0035,Return request,"I want to get a refund for this product.<br>It is defective.<br>Please send return instructions.<br>Also: RMA.<br><br><br><br>--<br>NordTech Customer
+
+Ref: TX-100918","I want to get a refund for this product.It is defective.Please send return instructions.Also: RMA.--NordTech Customer
+
+Ref: TX-100918",Finanses: Atgriešana,100918.0
+T000089,2023-12-03,C0030,Tracking shows no updates,"My delivery is delayed.<br>Tracking shows pending.<br>Where is my order?<br><br>Sent from my Android device
+
+Order number: 100537","My delivery is delayed.Tracking shows pending.Where is my order?Sent from my Android device
+
+Order number: 100537",Loģistika: Piegāde,100537.0
+T000170,2023-12-10,C0147,App cannot connect to WiFi,"<p>The app will not connect to WiFi.
+I tried reinstalling the app but it fails.
+Please advise.
+
+—
+Regards,
+A very unhappy customer</p>
+
+My order #100594.","The app will not connect to WiFi.
+I tried reinstalling the app but it fails.
+Please advise.
+
+—
+Regards,
+A very unhappy customer
+
+My order #100594.",Vispārējs jautājums,100594.0
+T000086,2023-12-02,C0182,Delivery delay,"<p>My delivery is delayed.
+Tracking shows in transit for days.
+Please update me.
+Also: still not received.
+
+<p>Thanks</p><p>Customer</p></p><br><p>ASAP</p>","My delivery is delayed.
+Tracking shows in transit for days.
+Please update me.
+Also: still not received.
+
+ThanksCustomerASAP",Loģistika: Piegāde,
+T000196,2023-12-12,C0006,NordLock Pro pairing issue,"<p>The app cannot connect to the lock.
+I tried pairing again but it fails.
+Please advise.
+Also: pairing.
+
+Sent from my Android device</p>
+
+My order #100969.","The app cannot connect to the lock.
+I tried pairing again but it fails.
+Please advise.
+Also: pairing.
+
+Sent from my Android device
+
+My order #100969.",Tehniskā: NordLock Pro,100969.0
+T000278,2023-12-18,C0237,Locked out of my home,"I am locked out — the lock will not unlock.
+The app shows not responding.
+I need immediate assistance.
+
+<p>Thanks</p><p>Customer</p>
+
+Order number: 100383","I am locked out — the lock will not unlock.
+The app shows not responding.
+I need immediate assistance.
+
+ThanksCustomer
+
+Order number: 100383",Tehniskā: NordLock Pro,100383.0
+T000045,2023-11-27,C0033,Return request,"<p>I want to get a refund for this product.
+It is not as described.
+How do I start an RMA?
+Also: refund.
+
+Sent from my Android device</p><br><p>ASAP</p>","I want to get a refund for this product.
+It is not as described.
+How do I start an RMA?
+Also: refund.
+
+Sent from my Android deviceASAP",Finanses: Atgriešana,
+T000107,2023-12-05,C0040,Battery dies in 2 days,"<p>My smart lock dies in a day.
+I changed batteries and it still drains quickly.
+Please help ASAP.
+
+Sent from my iPhone</p>
+
+My order #101158.","My smart lock dies in a day.
+I changed batteries and it still drains quickly.
+Please help ASAP.
+
+Sent from my iPhone
+
+My order #101158.",Tehniskā: NordLock Pro,101158.0
+T000216,2023-12-13,C0051,Where is my order?,"My delivery is stuck.
+Tracking shows pending.
+Please update me.
+
+Sent from my iPhone
+
+Order number: 100384","My delivery is stuck.
+Tracking shows pending.
+Please update me.
+
+Sent from my iPhone
+
+Order number: 100384",Loģistika: Piegāde,100384.0
+T000333,2023-12-21,C0183,Refund for my purchase,"I want to return this product.
+It is not working.
+Please send return instructions.
+Also: return.
+
+—
+Regards,
+A very unhappy customer
+
+My order #101109.","I want to return this product.
+It is not working.
+Please send return instructions.
+Also: return.
+
+—
+Regards,
+A very unhappy customer
+
+My order #101109.",Vispārējs jautājums,101109.0
+T000064,2023-11-29,C0191,Product defective,"<p>The product is broken.
+Poor quality.
+Please help.
+
+—
+Regards,
+A very unhappy customer</p><br><p>Please help!</p>","The product is broken.
+Poor quality.
+Please help.
+
+—
+Regards,
+A very unhappy customerPlease help!",Vispārējs jautājums,
+T000033,2023-11-25,C0017,Tracking shows no updates,"<p>My delivery is stuck.
+Tracking shows no updates.
+This is taking too long.
+
+—
+Regards,
+A very unhappy customer</p><br><p>Please help!</p>","My delivery is stuck.
+Tracking shows no updates.
+This is taking too long.
+
+—
+Regards,
+A very unhappy customerPlease help!",Loģistika: Piegāde,
+T000223,2023-12-14,C0010,Return request,"<p>I want to return this product.
+It is defective.
+I need my money back.
+Also: return.
+
+Sent from my iPhone</p><br><p>This is unacceptable.</p>
+
+Ref: TX-100813","I want to return this product.
+It is defective.
+I need my money back.
+Also: return.
+
+Sent from my iPhoneThis is unacceptable.
+
+Ref: TX-100813",Finanses: Atgriešana,100813.0
+T000125,2023-12-07,C0312,App cannot connect to WiFi,"<p>The app cannot connect to WiFi.
+I tried pairing again but it fails.
+Please advise.
+
+Sent from my Android device</p>
+
+Order number: 100252","The app cannot connect to WiFi.
+I tried pairing again but it fails.
+Please advise.
+
+Sent from my Android device
+
+Order number: 100252",Tehniskā: NordLock Pro,100252.0
+T000192,2023-12-12,C0001,Tracking shows no updates,"<p>My delivery is delayed.
+Tracking shows no updates.
+Where is my order?
+
+<p>Thanks</p><p>Customer</p></p><br><p>This is unacceptable.</p>
+
+Order number: 101035","My delivery is delayed.
+Tracking shows no updates.
+Where is my order?
+
+ThanksCustomerThis is unacceptable.
+
+Order number: 101035",Loģistika: Piegāde,101035.0
+T000115,2023-12-06,C0122,I want a refund,"<p>I want to get a refund for this product.
+It is not as described.
+Please send return instructions.
+Also: RMA.
+
+<p>Thanks</p><p>Customer</p></p>","I want to get a refund for this product.
+It is not as described.
+Please send return instructions.
+Also: RMA.
+
+ThanksCustomer",Finanses: Atgriešana,
+T000321,2023-12-20,C0064,Battery dies in 2 days,"<p>My smart lock dies in a day.
+I tried new batteries and it still drains quickly.
+This is unacceptable.
+Also: 2 days.
+
+<br><br>--<br>NordTech Customer</p>
+
+Order number: 100566","My smart lock dies in a day.
+I tried new batteries and it still drains quickly.
+This is unacceptable.
+Also: 2 days.
+
+--NordTech Customer
+
+Order number: 100566",Tehniskā: NordLock Pro,100566.0
+T000234,2023-12-15,C0076,Return request,"<p>I want to get a refund for this product.
+It is defective.
+How do I start an RMA?
+
+—
+Regards,
+A very unhappy customer</p><br><p>This is unacceptable.</p>
+
+Order number: 101022","I want to get a refund for this product.
+It is defective.
+How do I start an RMA?
+
+—
+Regards,
+A very unhappy customerThis is unacceptable.
+
+Order number: 101022",Finanses: Atgriešana,101022.0
+T000247,2023-12-16,C0301,Battery problem with my lock,"My smart lock dies in a day.
+I changed batteries and it still drains quickly.
+This is unacceptable.
+
+<br><br>--<br>NordTech Customer
+
+My order #100644.","My smart lock dies in a day.
+I changed batteries and it still drains quickly.
+This is unacceptable.
+
+--NordTech Customer
+
+My order #100644.",Tehniskā: NordLock Pro,100644.0
+T000101,2023-12-04,C0073,Tracking shows no updates,"My delivery is stuck.
+Tracking shows no updates.
+This is taking too long.
+
+Sent from my Android device","My delivery is stuck.
+Tracking shows no updates.
+This is taking too long.
+
+Sent from my Android device",Loģistika: Piegāde,
+T000222,2023-12-14,C0015,Battery dies in 2 days,"<p>My NordLock Pro dies in 48 hours.
+I tried new batteries and it still dies.
+This is unacceptable.
+
+Sent from my iPhone</p><br><p>ASAP</p>
+
+Ref: TX-101073","My NordLock Pro dies in 48 hours.
+I tried new batteries and it still dies.
+This is unacceptable.
+
+Sent from my iPhoneASAP
+
+Ref: TX-101073",Tehniskā: NordLock Pro,101073.0
+T000268,2023-12-17,C0157,Delivery delay,"<p>My delivery is delayed.
+Tracking shows no updates.
+Please update me.
+Also: still not received.
+
+<p>Thanks</p><p>Customer</p></p>
+
+Ref: TX-100990","My delivery is delayed.
+Tracking shows no updates.
+Please update me.
+Also: still not received.
+
+ThanksCustomer
+
+Ref: TX-100990",Loģistika: Piegāde,100990.0
+T000184,2023-12-11,C0046,I want a refund,"<p>I want to get a refund for this product.
+It is not as described.
+I need my money back.
+Also: return.
+
+<br><br>--<br>NordTech Customer</p><br><p>Please help!</p>","I want to get a refund for this product.
+It is not as described.
+I need my money back.
+Also: return.
+
+--NordTech CustomerPlease help!",Finanses: Atgriešana,
+T000274,2023-12-17,C0004,Battery problem with my lock,"My NordLock Pro dies in a day.<br>I changed batteries and it still drains quickly.<br>Please help ASAP.<br>Also: battery drains.<br><br>Sent from my iPhone
+
+Order number: 101101","My NordLock Pro dies in a day.I changed batteries and it still drains quickly.Please help ASAP.Also: battery drains.Sent from my iPhone
+
+Order number: 101101",Tehniskā: NordLock Pro,101101.0
+T000213,2023-12-13,C0019,App cannot connect to WiFi,"<p>The app will not connect to WiFi.
+I tried pairing again but it fails.
+Please advise.
+
+Sent from my iPhone</p>
+
+Order number: 100784","The app will not connect to WiFi.
+I tried pairing again but it fails.
+Please advise.
+
+Sent from my iPhone
+
+Order number: 100784",Tehniskā: NordLock Pro,100784.0
+T000269,2023-12-17,C0046,Battery problem with my lock,"My smart lock battery drains in a day.<br>I changed batteries and it still dies.<br>Please help ASAP.<br><br>Sent from my iPhone
+
+Order number: 100861","My smart lock battery drains in a day.I changed batteries and it still dies.Please help ASAP.Sent from my iPhone
+
+Order number: 100861",Tehniskā: NordLock Pro,100861.0
+T000221,2023-12-14,C0151,Battery dies in 2 days,"<p>My smart lock dies in 2 days.
+I tried new batteries and it still dies.
+Please help ASAP.
+
+Sent from my iPhone</p><br><p>ASAP</p>
+
+My order #100936.","My smart lock dies in 2 days.
+I tried new batteries and it still dies.
+Please help ASAP.
+
+Sent from my iPhoneASAP
+
+My order #100936.",Tehniskā: NordLock Pro,100936.0
+T000197,2023-12-12,C0006,Where is my order?,"My delivery is late.
+Tracking shows no updates.
+Please update me.
+Also: delivery late.
+
+—
+Regards,
+A very unhappy customer","My delivery is late.
+Tracking shows no updates.
+Please update me.
+Also: delivery late.
+
+—
+Regards,
+A very unhappy customer",Loģistika: Piegāde,
+T000306,2023-12-19,C0054,I want a refund,"<p>I want to return this product.
+It is not working.
+I need my money back.
+Also: refund.
+
+Sent from my iPhone</p>
+
+My order #100846.","I want to return this product.
+It is not working.
+I need my money back.
+Also: refund.
+
+Sent from my iPhone
+
+My order #100846.",Finanses: Atgriešana,100846.0
+T000189,2023-12-11,C0282,NordLock Pro won't unlock,"I am locked out — the lock does not respond.<br>The app shows offline.<br>I need immediate assistance.<br><br>Sent from my Android device
+
+My order #100815.","I am locked out — the lock does not respond.The app shows offline.I need immediate assistance.Sent from my Android device
+
+My order #100815.",Tehniskā: NordLock Pro,100815.0
+T000056,2023-11-28,C0022,NordLock Pro battery drains fast,My smart lock dies in 48 hours.<br>I tried new batteries and it still dies.<br>Please help ASAP.<br>Also: battery drains.<br><br><p>Thanks</p><p>Customer</p>,My smart lock dies in 48 hours.I tried new batteries and it still dies.Please help ASAP.Also: battery drains.ThanksCustomer,Tehniskā: NordLock Pro,
+T000314,2023-12-20,C0015,Battery dies in 2 days,"<p>My smart lock dies in 2 days.
+I changed batteries and it still dies.
+I can't rely on this.
+Also: battery drains.
+
+—
+Regards,
+A very unhappy customer</p>
+
+Ref: TX-101073","My smart lock dies in 2 days.
+I changed batteries and it still dies.
+I can't rely on this.
+Also: battery drains.
+
+—
+Regards,
+A very unhappy customer
+
+Ref: TX-101073",Tehniskā: NordLock Pro,101073.0
+T000292,2023-12-18,C0257,Refund for my purchase,"<p>I want to return this product.
+It is not working.
+I need my money back.
+
+<p>Thanks</p><p>Customer</p></p>
+
+My order #100640.","I want to return this product.
+It is not working.
+I need my money back.
+
+ThanksCustomer
+
+My order #100640.",Finanses: Atgriešana,100640.0
+T000054,2023-11-28,C0307,Product defective,"The product is broken.<br>Poor quality.<br>I want a replacement.<br><br>Sent from my iPhone
+
+Ref: TX-101115","The product is broken.Poor quality.I want a replacement.Sent from my iPhone
+
+Ref: TX-101115",Vispārējs jautājums,101115.0
+T000195,2023-12-12,C0093,Return request,"I want to get a refund for this product.
+It is not as described.
+I need my money back.
+
+Sent from my iPhone","I want to get a refund for this product.
+It is not as described.
+I need my money back.
+
+Sent from my iPhone",Finanses: Atgriešana,
+T000261,2023-12-17,C0271,App cannot connect to WiFi,"<p>The app will not connect to the lock.
+I tried reinstalling the app but it fails.
+It worked once and then stopped.
+Also: app won't connect.
+
+Sent from my Android device</p>","The app will not connect to the lock.
+I tried reinstalling the app but it fails.
+It worked once and then stopped.
+Also: app won't connect.
+
+Sent from my Android device",Tehniskā: NordLock Pro,
+T000202,2023-12-13,C0015,NordLock Pro battery drains fast,My NordLock Pro battery drains in 48 hours.<br>I tried new batteries and it still drains quickly.<br>This is unacceptable.<br>Also: battery life.<br><br><br><br>--<br>NordTech Customer,My NordLock Pro battery drains in 48 hours.I tried new batteries and it still drains quickly.This is unacceptable.Also: battery life.--NordTech Customer,Tehniskā: NordLock Pro,
+T000204,2023-12-13,C0018,Battery problem with my lock,"My smart lock battery drains in 48 hours.<br>I changed batteries and it still drains quickly.<br>Please help ASAP.<br><br>—<br>Regards,<br>A very unhappy customer","My smart lock battery drains in 48 hours.I changed batteries and it still drains quickly.Please help ASAP.—Regards,A very unhappy customer",Tehniskā: NordLock Pro,
+T000266,2023-12-17,C0199,Battery dies in 2 days,"My NordLock Pro battery drains in 48 hours.
+I changed batteries and it still drains quickly.
+Please help ASAP.
+Also: 2 days.
+
+Sent from my Android device","My NordLock Pro battery drains in 48 hours.
+I changed batteries and it still drains quickly.
+Please help ASAP.
+Also: 2 days.
+
+Sent from my Android device",Tehniskā: NordLock Pro,
+T000296,2023-12-19,C0013,NordLock Pro won't unlock,"I am stuck outside — the lock will not unlock.
+The app shows not responding.
+I need immediate assistance.
+Also: can't get in.
+
+—
+Regards,
+A very unhappy customer","I am stuck outside — the lock will not unlock.
+The app shows not responding.
+I need immediate assistance.
+Also: can't get in.
+
+—
+Regards,
+A very unhappy customer",Tehniskā: NordLock Pro,
+T000232,2023-12-15,C0042,I want a refund,"<p>I want to return this product.
+It is not working.
+I need my money back.
+
+Sent from my Android device</p>
+
+My order #100512.","I want to return this product.
+It is not working.
+I need my money back.
+
+Sent from my Android device
+
+My order #100512.",Finanses: Atgriešana,100512.0
+T000272,2023-12-17,C0200,I want a refund,"I want to get a refund for this product.<br>It is defective.<br>Please send return instructions.<br>Also: return.<br><br><p>Thanks</p><p>Customer</p>
+
+Order number: 100470","I want to get a refund for this product.It is defective.Please send return instructions.Also: return.ThanksCustomer
+
+Order number: 100470",Finanses: Atgriešana,100470.0
+T000168,2023-12-10,C0001,Battery dies in 2 days,"<p>My smart lock battery drains in a day.
+I changed batteries and it still dies.
+Please help ASAP.
+Also: dead battery.
+
+Sent from my Android device</p>
+
+Ref: TX-100913","My smart lock battery drains in a day.
+I changed batteries and it still dies.
+Please help ASAP.
+Also: dead battery.
+
+Sent from my Android device
+
+Ref: TX-100913",Tehniskā: NordLock Pro,100913.0
+T000307,2023-12-19,C0031,Return request,"<p>I want to return this product.
+It is not working.
+Please send return instructions.
+
+Sent from my Android device</p>
+
+My order #100974.","I want to return this product.
+It is not working.
+Please send return instructions.
+
+Sent from my Android device
+
+My order #100974.",Vispārējs jautājums,100974.0
+T000267,2023-12-17,C0030,NordLock Pro battery drains fast,"My smart lock dies in a day.
+I changed batteries and it still dies.
+This is unacceptable.
+
+Sent from my iPhone
+
+Order number: 101094","My smart lock dies in a day.
+I changed batteries and it still dies.
+This is unacceptable.
+
+Sent from my iPhone
+
+Order number: 101094",Tehniskā: NordLock Pro,101094.0
+T000098,2023-12-04,C0031,Delivery delay,"<p>My delivery is delayed.
+Tracking shows no updates.
+Please update me.
+
+—
+Regards,
+A very unhappy customer</p><br><p>ASAP</p>
+
+My order #100816.","My delivery is delayed.
+Tracking shows no updates.
+Please update me.
+
+—
+Regards,
+A very unhappy customerASAP
+
+My order #100816.",Loģistika: Piegāde,100816.0
+T000163,2023-12-10,C0137,Can't open the door,"<p>I am stuck outside — the lock will not unlock.
+The app shows offline.
+This is urgent.
+
+Sent from my iPhone</p><br><p>Please help!</p>","I am stuck outside — the lock will not unlock.
+The app shows offline.
+This is urgent.
+
+Sent from my iPhonePlease help!",Tehniskā: NordLock Pro,
+T000023,2023-11-24,C0069,App cannot connect to WiFi,"<p>The app will not connect to the lock.
+I tried reinstalling the app but it fails.
+Is there a fix?
+Also: app won't connect.
+
+—
+Regards,
+A very unhappy customer</p>
+
+Order number: 100630","The app will not connect to the lock.
+I tried reinstalling the app but it fails.
+Is there a fix?
+Also: app won't connect.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100630",Tehniskā: NordLock Pro,100630.0
+T000323,2023-12-20,C0099,Delivery delay,"My delivery is late.<br>Tracking shows no updates.<br>Please update me.<br><br>Sent from my Android device
+
+My order #100258.","My delivery is late.Tracking shows no updates.Please update me.Sent from my Android device
+
+My order #100258.",Loģistika: Piegāde,100258.0
+T000160,2023-12-09,C0033,Refund for my purchase,"<p>I want to return this product.
+It is not working.
+I need my money back.
+
+—
+Regards,
+A very unhappy customer</p>
+
+Order number: 100818","I want to return this product.
+It is not working.
+I need my money back.
+
+—
+Regards,
+A very unhappy customer
+
+Order number: 100818",Finanses: Atgriešana,100818.0
+T000331,2023-12-21,C0008,NordLock Pro battery drains fast,"<p>My NordLock Pro dies in 2 days.
+I changed batteries and it still drains quickly.
+I can't rely on this.
+
+Sent from my iPhone</p>
+
+My order #101131.","My NordLock Pro dies in 2 days.
+I changed batteries and it still drains quickly.
+I can't rely on this.
+
+Sent from my iPhone
+
+My order #101131.",Tehniskā: NordLock Pro,101131.0
+T000309,2023-12-19,C0040,Battery dies in 2 days,"My smart lock battery drains in a day.
+I changed batteries and it still dies.
+I can't rely on this.
+Also: 2 days.
+
+Sent from my Android device
+
+Ref: TX-100753","My smart lock battery drains in a day.
+I changed batteries and it still dies.
+I can't rely on this.
+Also: 2 days.
+
+Sent from my Android device
+
+Ref: TX-100753",Tehniskā: NordLock Pro,100753.0
+T000020,2023-11-24,C0126,Tracking shows no updates,"<p>My delivery is delayed.
+Tracking shows no updates.
+Please update me.
+
+<p>Thanks</p><p>Customer</p></p>
+
+My order #100239.","My delivery is delayed.
+Tracking shows no updates.
+Please update me.
+
+ThanksCustomer
+
+My order #100239.",Loģistika: Piegāde,100239.0
+T000246,2023-12-16,C0075,NordLock Pro pairing issue,"The app will not connect to WiFi.
+I tried pairing again but it fails.
+Is there a fix?
+
+<p>Thanks</p><p>Customer</p>
+
+My order #100871.","The app will not connect to WiFi.
+I tried pairing again but it fails.
+Is there a fix?
+
+ThanksCustomer
+
+My order #100871.",Tehniskā: NordLock Pro,100871.0
+T000111,2023-12-05,C0039,Tracking shows no updates,"My delivery is late.
+Tracking shows in transit for days.
+This is taking too long.
+Also: delivery late.
+
+<br><br>--<br>NordTech Customer","My delivery is late.
+Tracking shows in transit for days.
+This is taking too long.
+Also: delivery late.
+
+--NordTech Customer",Loģistika: Piegāde,
+T000094,2023-12-03,C0198,Delivery delay,"My delivery is late.
+Tracking shows in transit for days.
+Where is my order?
+
+<br><br>--<br>NordTech Customer","My delivery is late.
+Tracking shows in transit for days.
+Where is my order?
+
+--NordTech Customer",Loģistika: Piegāde,
